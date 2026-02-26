@@ -105,7 +105,8 @@ class SDAMatchApp(tk.Tk):
         # ── État ────────────────────────────────────────────────────
         self.en_catalog: list[dict] = []
         self.fr_catalog: list[dict] = []
-        self._playing_item = None
+        self._playing_item: str | None = None   # iid de l'item en lecture
+        self._playing_lang: str | None = None   # "en" ou "fr"
 
         # Variables de paramètres
         self.output_var = tk.StringVar(value=DEFAULT_OUTPUT)
@@ -115,6 +116,7 @@ class SDAMatchApp(tk.Tk):
         self.top_k_var = tk.IntVar(value=TOP_K)
         self.status_var = tk.StringVar(value="Prêt.")
         self.progress_var = tk.DoubleVar(value=0.0)
+        self.progress_pct_var = tk.StringVar(value="0%")
 
         # Variables de recherche
         self.en_search_var = tk.StringVar()
@@ -329,11 +331,21 @@ class SDAMatchApp(tk.Tk):
         # ── Progression ─────────────────────────────────────────────
         prog_frame = tk.Frame(parent, bg=BG)
         prog_frame.pack(fill="x", padx=10)
+
+        prog_inner = tk.Frame(prog_frame, bg=BG)
+        prog_inner.pack(fill="x")
+
         self.progress_bar = ttk.Progressbar(
-            prog_frame, variable=self.progress_var, maximum=100,
+            prog_inner, variable=self.progress_var, maximum=100,
             style="Dark.Horizontal.TProgressbar",
         )
-        self.progress_bar.pack(fill="x")
+        self.progress_bar.pack(side="left", fill="x", expand=True)
+
+        self.pct_label = tk.Label(
+            prog_inner, textvariable=self.progress_pct_var, font=FONT_BOLD,
+            bg=BG, fg=ACCENT, width=6, anchor="e",
+        )
+        self.pct_label.pack(side="right", padx=(8, 0))
 
         # ── Résultats ───────────────────────────────────────────────
         results_outer = tk.Frame(parent, bg=BG)
@@ -472,9 +484,17 @@ class SDAMatchApp(tk.Tk):
         self.lyrics_text.configure(state="disabled")
 
     def _on_play_click(self, lang: str):
-        """Joue le MIDI de l'hymne sélectionné (double-clic)."""
+        """Toggle lecture/arrêt du MIDI de l'hymne sélectionné."""
         hymn = self._get_selected_hymn(lang)
         if not hymn:
+            return
+
+        tree: ttk.Treeview = getattr(self, f"{lang}_tree")
+        item_id = f"{lang}_{hymn['number']}"
+
+        # ── Si on clique sur l'hymne déjà en lecture → STOP ─────────
+        if self._playing_item == item_id:
+            self._stop_playback()
             return
 
         midi_path = hymn.get("midi_path")
@@ -484,23 +504,77 @@ class SDAMatchApp(tk.Tk):
 
         try:
             from sda_match.midi_player import play, stop
-            stop()
+
+            # Arrêter toute lecture précédente et restaurer son icône
+            self._stop_playback()
+
+            # Lancer la nouvelle lecture
             play(midi_path)
+
+            # Mettre l'icône ⏹ sur cet item
+            tree.set(item_id, "play", "⏹")
+            self._playing_item = item_id
+            self._playing_lang = lang
+
             lang_label = "EN" if lang == "en" else "FR"
             self.status_var.set(
                 f"🎵 Lecture : [{lang_label} {hymn['number']}] {hymn['title']}"
             )
+
+            # Lancer un poll pour détecter la fin de lecture
+            self._poll_playback()
+
         except Exception as exc:
             self.status_var.set(f"❌ Erreur lecture : {exc}")
 
-    def _on_stop(self):
-        """Arrête la lecture MIDI."""
+    def _stop_playback(self):
+        """Arrête la lecture en cours et restaure l'icône ▶."""
         try:
             from sda_match.midi_player import stop
             stop()
-            self.status_var.set("⏹ Lecture arrêtée.")
         except Exception:
             pass
+
+        # Restaurer l'icône ▶ de l'item précédent
+        if self._playing_item and self._playing_lang:
+            try:
+                tree: ttk.Treeview = getattr(self, f"{self._playing_lang}_tree")
+                if tree.exists(self._playing_item):
+                    tree.set(self._playing_item, "play", "▶")
+            except Exception:
+                pass
+
+        self._playing_item = None
+        self._playing_lang = None
+        self.status_var.set("⏹ Lecture arrêtée.")
+
+    def _poll_playback(self):
+        """Vérifie périodiquement si la lecture MIDI est terminée."""
+        if not self._playing_item:
+            return
+        try:
+            from sda_match.midi_player import is_playing
+            if is_playing():
+                self.after(500, self._poll_playback)
+            else:
+                # Lecture terminée naturellement
+                if self._playing_item and self._playing_lang:
+                    try:
+                        tree: ttk.Treeview = getattr(self, f"{self._playing_lang}_tree")
+                        if tree.exists(self._playing_item):
+                            tree.set(self._playing_item, "play", "▶")
+                    except Exception:
+                        pass
+                    self._playing_item = None
+                    self._playing_lang = None
+                    self.status_var.set("✅ Lecture terminée.")
+        except Exception:
+            self._playing_item = None
+            self._playing_lang = None
+
+    def _on_stop(self):
+        """Arrête la lecture MIDI (bouton global)."""
+        self._stop_playback()
 
     # ════════════════════════════════════════════════════════════════
     #  WIDGETS HELPERS
@@ -528,6 +602,7 @@ class SDAMatchApp(tk.Tk):
         self.open_btn.configure(state="disabled")
         self.result_tree.delete(*self.result_tree.get_children())
         self.progress_var.set(0)
+        self.progress_pct_var.set("0%")
         self.status_var.set("Démarrage de l'analyse …")
 
         # Basculer sur l'onglet Matching
@@ -565,7 +640,7 @@ class SDAMatchApp(tk.Tk):
                     pct = done[0] / max(total_steps, 1) * 100
                     self._set_progress(pct)
                     name = fp.name if hasattr(fp, 'name') else str(fp)
-                    self._set_status(f"{label} {name}")
+                    self._set_status(f"{label} {name}  ({pct:.0f}%)")
                 return _cb
 
             # ── 2. Extraction audio (Chroma depuis MIDI) ────────────
@@ -630,7 +705,10 @@ class SDAMatchApp(tk.Tk):
         self.after(0, lambda: self.status_var.set(msg))
 
     def _set_progress(self, val: float):
-        self.after(0, lambda: self.progress_var.set(val))
+        def _update():
+            self.progress_var.set(val)
+            self.progress_pct_var.set(f"{val:.0f}%")
+        self.after(0, _update)
 
     def _populate_result_tree(self, results):
         """Remplit le tableau de résultats."""
