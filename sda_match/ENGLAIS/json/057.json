@@ -1,0 +1,45 @@
+{
+  "number": "057",
+  "title": "Now All the Woods Are Sleeping",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Now all the woods are sleeping,",
+        "And night and stillness creeping",
+        "O\u0027er city, man, and beast;",
+        "But thou, my heart, awake thee,",
+        "To pray\u0027r awhile be take thee,",
+        "And praise thy Maker ere thou rest."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My Jesus, stay Thou by me,",
+        "And let no foe come nigh me,",
+        "Safe sheltered by Thy wing;",
+        "But would the foe alarm me,",
+        "O let him never harm me,",
+        "But still Thine angels round me sing!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "My loved ones, rest securely,",
+        "From every peril surely",
+        "Our God will guard your heads;",
+        "And happy slumbers send you,",
+        "And bid His hosts attend you,",
+        "And golden armed watch o\u0027er your beds."
+      ]
+    }
+  ]
+}

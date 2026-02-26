@@ -1,0 +1,50 @@
+{
+  "number": "077",
+  "title": "O Love of God Most Full",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O love of God most full,",
+        "O love of God most free,",
+        "Come warm my heart,come fill my soul,",
+        "Come lead me unto Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Warm as the glowing sun",
+        "So shines Thy love on me,",
+        "It wraps me \u0027round with kindly care,",
+        "It draws me unto Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The wildest sea is calm,",
+        "The tempest brings no fear,",
+        "The darkest night is full of light,",
+        "Because Thy love is near."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O love of God most full,",
+        "O love of God most free,",
+        "It warms my heart, it fills my soul,",
+        "With might it strengthens me."
+      ]
+    }
+  ]
+}

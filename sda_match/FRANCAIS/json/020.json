@@ -1,0 +1,72 @@
+{
+  "number": "020",
+  "title": "Grand Dieu, nous te louons",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Grand Dieu, nous te louons, nous t\u0027adorons, Seigneur,",
+        "Et nous voulons chanter un hymne en ton honneur.",
+        "Éternel, l\u0027univers te craint et te révère",
+        "Comme son Créateur, son Monarque et son Père."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tous prêchent ta puissance et ta fidélité,",
+        "Ta sagesse infinie et ta grande bonté :",
+        "Tes apôtres, tes saints, tes martyrs, tes prophètes,",
+        "Tes ministres sacrés, tes divins interprètes."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tous exaltent le nom de notre Rédempteur",
+        "Et célèbrent l\u0027Esprit, notre Consolateur.",
+        "Ô Roi de gloire, ô Christ, unique Fils du Père,",
+        "Pour nous unir à toi, tu t\u0027es fait notre frère!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tu t\u0027es anéanti, toi, puissant Roi des rois,",
+        "Jusqu\u0027à souffrir la mort sur un infâme bois;",
+        "Mais, brisant l\u0027aiguillon de cette mort cruelle,",
+        "Tu rentras en vainqueur dans la gloire éternelle."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est toi qui nous ouvris le royaume des cieux,",
+        "Où régnant à jamais, puissant et glorieux,",
+        "Tu sièges sur ton trône, à la droite du Père,",
+        "Toujours environné des saints, dans la lumière."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Veuille par ton Esprit diriger tes enfants",
+        "Et répandre sur eux tes bienfaits en tout temps :",
+        "Nous voulons désormais employer notre vie",
+        "À louer hautement ta grandeur infinie."
+      ]
+    }
+  ]
+}

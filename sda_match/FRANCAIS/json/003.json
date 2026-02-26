@@ -1,0 +1,45 @@
+{
+  "number": "003",
+  "title": "Dieu me conduit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu me conduit, par sa bonté suprême;",
+        "C\u0027est mon berger qui me garde et qui m\u0027aime",
+        "Rien ne me manque en ses gras pâturages,",
+        "Des clairs ruisseaux je suis les verts rivages,",
+        "Et pour l\u0027amour de son nom adorable,",
+        "Il me protège et rend ma paix durable."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand il faudrait marcher dans la nuit sombre,",
+        "Quand de la mort je traverserais l\u0027ombre,",
+        "Je n\u0027en aurais ni terreur, ni détresse,",
+        "Car tute tiens auprès de moi sans cesse;",
+        "Même au travers de la vallée obscure,",
+        "C\u0027est ta houlette, ô Dieu qui me rassure."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dressant ma table ainsi qu\u0027aux jours de fête,",
+        "Dans ta bonté tu répands sur ma tête",
+        "L\u0027huile odorante et ma coupe déborde;",
+        "Par tes bienfaits et ta miséricorde",
+        "Accompagné jusqu\u0027à ma dernière heure,",
+        "Dans ta maison je ferai ma demeure."
+      ]
+    }
+  ]
+}

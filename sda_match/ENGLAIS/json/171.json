@@ -1,0 +1,48 @@
+{
+  "number": "171",
+  "title": "Thine Is the Glory",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Thine is the glory, Risen, conquering Son;",
+        "Endless is the victory thou o\u0027er death hast won.",
+        "Angels in bright raiment rolled the stone away,",
+        "Kept the folded grave-clothes where Thy body lay."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Thine is the glory, Risen, conquering Son;",
+        "Endless is the victory thou o\u0027er death hast won."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lo! Jesus meets us. Risen from the tomb,",
+        "Lovingly He greets us, Scatters fear and gloom;",
+        "Let His Church with gladness hymns of triumph sing,",
+        "For her Lord now liveth; Death has lost its sting."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "No more we doubt Thee, Glorious Prince of life!",
+        "Life is nought without Thee; Aid us in our strife;",
+        "Make us more than conquerors through Thy deathless love",
+        "Bring us safe through Jordan to Thy home above."
+      ]
+    }
+  ]
+}

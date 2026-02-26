@@ -1,0 +1,58 @@
+{
+  "number": "314",
+  "title": "Quand le ciel s\u0027ouvre...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le ciel s\u0027ouvre à ta prière",
+        "Et que t\u0027élevant de la terre,",
+        "Tu t\u0027approches du divin Roi,",
+        "De Jésus crois au sacrifice;",
+        "Dans sa justice,",
+        "Réjouis-toi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mais dès que l\u0027épreuve cruelle",
+        "Succède à cette heure si belle,",
+        "Et dès que vacille ta foi,",
+        "Courage! Dieu voit tes détresses;",
+        "Sur ses promesses,",
+        "Repose-toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Son grand amour calme et console;",
+        "Il est partout dans sa Parole,",
+        "Immuable comme sa loi.",
+        "Du salut saisis l\u0027assurance;",
+        "Dans l\u0027espérance,",
+        "Ranime-toi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt ton dur pélerinage",
+        "S\u0027achèvera malgré l\u0027orage",
+        "À la rencontre de ton Roi,",
+        "Refoulant tes vaines alarmes,",
+        "Séchant tes larmes,",
+        "Prépare-toi!"
+      ]
+    }
+  ]
+}

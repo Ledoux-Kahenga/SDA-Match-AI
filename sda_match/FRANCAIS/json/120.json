@@ -1,0 +1,61 @@
+{
+  "number": "120",
+  "title": "Tenons nos lampes prêtes",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tenons nos lampes prêtes,",
+        "Chrétiens, préparons-nous.",
+        "Pour l\u0027heure où les trompettes",
+        "Annonceront l\u0027Époux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Qu\u0027à répondre on s\u0027empresse,",
+        "Hosanna! Hosanna!",
+        "Et qu\u0027avec allégresse",
+        "On chante Alléluia (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Voici déjà les anges,",
+        "Avec eux les élus",
+        "Unissent leurs louanges",
+        "En l\u0027honneur de Jésus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Voici Jésus lui-même,",
+        "Puissant, victorieux!",
+        "De son pur diadème",
+        "L\u0027éclat remplit les cieux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Venez, bénis du Père,",
+        "Qui m\u0027avez atttendu;",
+        "Entrez dans la lumière,",
+        "Le ciel vous est rendu."
+      ]
+    }
+  ]
+}

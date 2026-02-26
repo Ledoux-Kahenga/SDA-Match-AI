@@ -1,0 +1,48 @@
+{
+  "number": "508",
+  "title": "Anywhere With Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Anywhere with Jesus I can safely go,",
+        "Anywhere He leads me in this world below;",
+        "Anywhere without Him dearest joys would fade;",
+        "Anywhere with Jesus I am not afraid."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Anywhere, anywhere! Fear I cannot know;",
+        "Anywhere with Jesus I can safely go."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Anywhere with Jesus I am not alone;",
+        "Other friends may fail me, He is still my own;",
+        "Though His hand may lead me over dreary ways,",
+        "Anywhere with Jesus is a house of praise."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Anywhere with Jesus I can go to sleep,",
+        "When the gloomy shadows round about me creep,",
+        "Knowing I shall waken nevermore to roam;",
+        "Anywhere with Jesus will be home, sweet home."
+      ]
+    }
+  ]
+}

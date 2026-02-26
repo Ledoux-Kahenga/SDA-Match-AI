@@ -1,0 +1,51 @@
+{
+  "number": "191",
+  "title": "Quelle est douce la prière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quelle est douce la prière",
+        "Qui jaillit d\u0027un coeur sincère :",
+        "Onde fraîche et salutaire,",
+        "Parfum suave du ciel!",
+        "Feu divin qui purifie,",
+        "Vrai baume où l\u0027âme meurtrie",
+        "Trouve la force et la vie,",
+        "Nectar plus doux que le miel!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À genoux devant ta face,",
+        "Ô Dieu! je sens de ta grâce",
+        "Cette influence efficace",
+        "Promise au cri de la foi;",
+        "Et dès que je te réclame,",
+        "Tu fais descendre en mon âme",
+        "L\u0027Esprit, cette pure flamme",
+        "Qui me rend zélé pour toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si, fatigué de ma route",
+        "Et consumé par le doute,",
+        "Mon sang coule goutte à goutte",
+        "Dans des combats dévorants;",
+        "Je regarde à Dieu, je prie,",
+        "Et, dans mon âme ravie,",
+        "Soudain des flots d\u0027harmonie",
+        "Ruissellent comme à torrents..."
+      ]
+    }
+  ]
+}

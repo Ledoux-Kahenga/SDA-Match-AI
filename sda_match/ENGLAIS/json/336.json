@@ -1,0 +1,72 @@
+{
+  "number": "336",
+  "title": "There Is a Fountain",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There is a fountain filled with blood drawn from Emmanuel\u0027s veins;",
+        "And sinners plunged beneath that flood lose all their guilty stains.",
+        "Lose all their guilty stains, lose all their guilty stains;",
+        "And sinners plunged beneath that flood lose all their guilty stains."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The dying thief rejoiced to see that fountain in his day;",
+        "And there may I, though vile as he, wash all my sins away.",
+        "Wash all my sins away, wash all my sins away;",
+        "And there may I, though vile as he, wash all my sins away."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thou dying Lamb, Thy precious blood shall never lose its power",
+        "Till all the ransomed church of God are saved, to sin no more.",
+        "Are saved, to sin no more, are saved, to sin no more;",
+        "Till all the ransomed church of God are saved, to sin no more."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "E\u0027er since, by faith, I saw the stream Thy flowing wounds supply,",
+        "Redeeming love has been my theme, and shall be till I die.",
+        "And shall be till I die, and shall be till I die;",
+        "Redeeming love has been my theme, and shall be till I die."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I believe Thou hast prepared, unworthy though I be,",
+        "For me a blood-bought free reward, a golden harp for me!",
+        "A golden harp for me! A golden harp for me!",
+        "For me a blood-bought free reward, a golden harp for me!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "There in a nobler, sweeter song, I\u0027ll sing Thy power to save,",
+        "When this poor lisping, stammering tongue is ransomed from the the grave.",
+        "Is ransomed from the grave, is ransomed from the grace;",
+        "When this poor lisping, stammering tongue is ransomed from the the grave."
+      ]
+    }
+  ]
+}

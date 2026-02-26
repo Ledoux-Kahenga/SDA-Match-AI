@@ -1,0 +1,62 @@
+{
+  "number": "504",
+  "title": "Oh!  quel beau jour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! quel beau jour, où, devant ta face,",
+        "Tous tes rachetés apparaîtront,",
+        "En célébrant ta gloire et ta grâce!",
+        "De leurs chants, les cieux retentiront."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Nombreux comme le sable des plages!",
+        "Nombreux comme le sable des plages!",
+        "Oh! que ce sera beau,",
+        "Lorsque nous irons là-haut,",
+        "Aussi nombreux que le sable des plages."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je la vois, cette armée innombrable,",
+        "Ses rangs reflétant l\u0027éclat des cieux",
+        "Tressaillant d\u0027un bonheur ineffable,",
+        "Sur le seuil du séjour radieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De son trône éclatant de lumière,",
+        "J\u0027entends la douce voix du Seigneur :",
+        "«Venez, vous, bien-aimés de mon Père,",
+        "La couronne est à chaque vainqueur»."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Puis au sein du vaste océan d\u0027anges,",
+        "Nos cohortes déversent leurs flots;",
+        "L\u0027univers tremble au son des louanges;",
+        "Plus de combats, de pleurs, de sanglots."
+      ]
+    }
+  ]
+}

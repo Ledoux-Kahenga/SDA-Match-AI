@@ -1,0 +1,51 @@
+{
+  "number": "487",
+  "title": "Choisir Jésus dès la jeunesse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Choisir Jésus dès la jeunesse",
+        "Pour son maître, pour son ami;",
+        "L\u0027aimer et le suivre sans cesse,",
+        "Chercher en lui seul son appui;",
+        "À cet âge où la vie est belle,",
+        "Chercher l\u0027éternelle beauté;",
+        "C\u0027est déjà la vie éternelle",
+        "Dans notre terrestre cité."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Fuyons le mal : il détruit l\u0027âme.",
+        "Le bien seul peut nous ennoblir.",
+        "Livrons-nous sans peur à la flamme",
+        "De l\u0027amour vrai qui veut agir.",
+        "À notre Sauveur qui nous aime",
+        "Offrons notre printemps en fleur;",
+        "Lorsqu\u0027on ne vit plus pour soi-même",
+        "On est heureux dans le Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lutter contre le mal sans crainte,",
+        "Affrontant gaîment le péril;",
+        "Suivre toujours la route sainte",
+        "Les yeux en haut, le coeur viril,",
+        "C\u0027est le bonheur et c\u0027est la vie.",
+        "La jeunesse a soif de bonheur :",
+        "Par Jésus elle est assouvie,",
+        "L\u0027ardente soif de notre coeur."
+      ]
+    }
+  ]
+}

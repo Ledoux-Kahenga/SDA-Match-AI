@@ -1,0 +1,50 @@
+{
+  "number": "588",
+  "title": "Si du nid tombe l\u0027oisillon",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Si du nid tombe l\u0027oisillon",
+        "Dieu répond à son cri;",
+        "Et quand survient le tourbillon,",
+        "Il lui fait un abri."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Il m\u0027aime aussi, il m\u0027aime aussi,",
+        "Je sais qu\u0027il m\u0027aime aussi :",
+        "Jésus m\u0027aime, bien que petit,",
+        "La bible me le dit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il a fait le muguet des bois,",
+        "Parfumé les taillis;",
+        "À la source il prête une voix,",
+        "Aux fleurs leur coloris."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le Seigneur nourrit les oiseaux,",
+        "Il aime la fourmi.",
+        "Celui qui dit: Pais mes agneaux,",
+        "Est aussi leur ami."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "287",
+  "title": "Softly and Tenderly",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Softly and tenderly Jesus is calling,",
+        "Calling for you and for me;",
+        "See, on the portals He\u0027s waiting and watching,",
+        "Watching for you and for me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Come home, come home;",
+        "Ye who are weary come home;",
+        "Earnestly, tenderly, Jesus is calling,",
+        "Calling, O sinner, come home!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Why should we tary when Jesus is pleading,",
+        "Pleading for you and for me?",
+        "Why should we linger and heed not His mercies,",
+        "Mercies for you and for me?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Think of the wonderful love He has promised,",
+        "Promised for you and for me!",
+        "Though we have sinned, He has mercy and pardon,",
+        "Pardon for you and for me."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "053",
+  "title": "All Praise to Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "All praise to thee, my God, this night,",
+        "For all the blessings of the light!",
+        "Keep me, O keep me, King of kings,",
+        "Beneath thine own almighty wings."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Forgive me, Lord, for thy dear Son,",
+        "The ill that I this day have done,",
+        "That with the world, myself, and thee,",
+        "I, ere I sleep, at peace may be."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O may my soul on Thee repose,",
+        "And with sweet sleep mine eyelids close,",
+        "Sleep that may me more vigorous make",
+        "To serve my God when I awake."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Praise God, from whom all blessings flow;",
+        "Praise Him , all creatures here below;",
+        "Praise Him above, ye heavenly host;",
+        "Praise Father, Son, and Holy Ghost."
+      ]
+    }
+  ]
+}

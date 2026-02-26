@@ -1,0 +1,68 @@
+{
+  "number": "647",
+  "title": "Le Seigneur nous appelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le Seigneur nous appelle,",
+        "Il nous veut pour messagers,",
+        "Travaillons avec zèle,",
+        "Ne craignons aucuns dangers."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Allons, messagers du grand Roi.",
+        "En tous lieux révéler sa loi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, publions l\u0027histoire",
+        "De ce divin Roi d\u0027amour,",
+        "Et proclamons sa gloire",
+        "Avant le déclin du jour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que sur tous les rivages",
+        "Résonne le tendre appel,",
+        "Les glorieux messages",
+        "De l\u0027Évangile éternel."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Répandons l\u0027éloquente",
+        "Et sublime vérité.",
+        "La moisson éclatante",
+        "Mûrit pour l\u0027éternité."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Hâtons-nous, messagers pieux,",
+        "Voici le Roi qui vient des cieux."
+      ]
+    }
+  ]
+}

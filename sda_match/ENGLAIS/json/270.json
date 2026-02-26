@@ -1,0 +1,50 @@
+{
+  "number": "270",
+  "title": "O Holy Dove of God Descending",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O holy Dove of God descending,",
+        "You are the love that knows no ending.",
+        "All of our shattered dreams You\u0027re mending:",
+        "Spirit, now live in me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O holy Wind of God now blowing,",
+        "You are the seed that God is sowing.",
+        "You are the life that starts us growing:",
+        "Spirit, now live in me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O holy Rain of God now falling,",
+        "You make the Word of God enthralling,",
+        "You are that inner voice now calling:",
+        "Spirit, now live in me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O holy Flame of God now burning,",
+        "You are the power of Christ returning.",
+        "You are the answer to our yearning:",
+        "Spirit, now live in me."
+      ]
+    }
+  ]
+}

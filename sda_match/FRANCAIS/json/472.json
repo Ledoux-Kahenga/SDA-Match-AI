@@ -1,0 +1,50 @@
+{
+  "number": "472",
+  "title": "Sur le seuil",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur le seuil le Roi s\u0027arrête;",
+        "Il désire entrer chez toi.",
+        "Pour ton coeur, oh! quelle fête",
+        "D\u0027accueillir enfin ton Roi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "As-tu peur de sa présence?",
+        "Ne vois-tu pas ce rayon",
+        "De bonheur et d\u0027espérance",
+        "Qui se glisse en ta maison?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sa présence, c\u0027est la joie,",
+        "C\u0027est le pardon, c\u0027est la paix,",
+        "C\u0027est le ciel que Dieu t\u0027envoie,",
+        "Qui ne finira jamais."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sur le seuil le Roi s\u0027arrête;",
+        "Il désire entrer chez toi.",
+        "Pour ton coeur, oh! quelle fête",
+        "S\u0027il devient enfin ton Roi!"
+      ]
+    }
+  ]
+}

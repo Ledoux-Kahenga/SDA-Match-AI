@@ -1,0 +1,48 @@
+{
+  "number": "444",
+  "title": "I\u0027m a Pilgrim",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027m a pilgrim, and I\u0027m a stranger;",
+        "I can tarry, I can tarry but a night;",
+        "Do not detain me, for I am going",
+        "To where the fountains are ever flowing."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I\u0027m a pilgrim, and I\u0027m a stranger;",
+        "I can tarry, I can tarry but a night."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There the glory is ever shining!",
+        "O, my longing heart, my longing heart is there;",
+        "Here in this country so dark and dreary,",
+        "I long have wandered forlorn and weary."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s the city to which I journey;",
+        "My Redeemer, my Redeemer is its light!",
+        "There is no sorrow, nor any sighing,",
+        "Nor any tears there, or any dying."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": "265",
+  "title": "Dans ma misère",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans ma misère et mon péché,",
+        "Ô mon Sauveur, tu m\u0027as cherché!",
+        "Tel que je suis, je viens à toi.",
+        "Seigneur, accepte-moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai faim, j\u0027ai soif de ton pardon",
+        "Et je l\u0027implore comme un don.",
+        "Tel que je suis, je viens à toi.",
+        "Seigneur, pardonne-moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne saurais, Jésus, t\u0027offrir",
+        "Qu\u0027un pauvre coeur, las de souffrir.",
+        "Tel que je suis, je viens à toi.",
+        "Seigneur, enrichis-moi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai trop longtemps, loin du bonheur,",
+        "Erré sans but et sans Sauveur,",
+        "Tel que je suis, je viens à toi.",
+        "Seigneur, dirige-moi."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Pour que je reste en ton chemin,",
+        "Prends-moi toi-même par la main.",
+        "Tel que je suis, je viens à toi.",
+        "Jésus, reste avec moi."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Et pour qu\u0027un jour, en ton palais,",
+        "Roi de justice, Roi de paix,",
+        "Tu m\u0027introduises près de toi:",
+        "Jésus, demeure en moi."
+      ]
+    }
+  ]
+}

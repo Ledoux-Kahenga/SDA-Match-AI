@@ -1,0 +1,50 @@
+{
+  "number": "208",
+  "title": "There\u0027ll Be No Dark Valley",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027ll be no dark valleys when Jesus comes,",
+        "There\u0027ll be no dark valleys when Jesus comes,",
+        "There\u0027ll be no dark valleys when Jesus comes,",
+        "To gather His loved ones home."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "To gather His loved ones home,",
+        "To gather His loved ones home.",
+        "There\u0027ll be no dark valleys when Jesus comes,",
+        "To gather His loved ones home."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027ll be no more sorrow when Jesus comes,",
+        "There\u0027ll be no more sorrow when Jesus comes,",
+        "There\u0027ll be a happy tomorrow when Jesus comes,",
+        "To gather His loved ones home."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027ll be songs of greeting when Jesus comes,",
+        "There\u0027ll be songs of greeting when Jesus comes,",
+        "There\u0027ll be songs of greeting when Jesus comes,",
+        "To gather His loved ones home."
+      ]
+    }
+  ]
+}

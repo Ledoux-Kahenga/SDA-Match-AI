@@ -1,0 +1,50 @@
+{
+  "number": "087",
+  "title": "Qu\u0027elle est douce...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027elle est douce, qu\u0027elle est bonne,",
+        "Cette paix qui vient du ciel!",
+        "C\u0027est Jésus qui nous la donne,",
+        "Dans son amour éternel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Au jour de sa mort cruelle,",
+        "Ce bon Sauveur nous l\u0027acquit,",
+        "Et dans nos coeurs il la scelle",
+        "Par le don dde son Esprit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cette paix. rien ne la trouble,",
+        "Dangers, douleurs ni travaux.",
+        "Dans le combat qui redouble,",
+        "Elle fait notre repos."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! que notre coeur l\u0027éprouve!",
+        "Qu\u0027il en sente la douceur!",
+        "Que toujours il la retrouve,",
+        "Sous le regard du Sauveur!"
+      ]
+    }
+  ]
+}

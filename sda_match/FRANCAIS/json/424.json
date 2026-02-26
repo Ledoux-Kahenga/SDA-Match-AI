@@ -1,0 +1,45 @@
+{
+  "number": "424",
+  "title": "Nos figitives années",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nos figitives années",
+        "Disparaissent sans retour,",
+        "Comme autant de fleurs fanées",
+        "Qui n\u0027ont vécu qu\u0027un seul jour.",
+        "Voyageur, hâte le pas :",
+        "Le temps presse et n\u0027attend pas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le vent d\u0027heure en heure efface,",
+        "Comme en des sables mouvants,",
+        "Notre passagère trace",
+        "Sur la terre des vivants.",
+        "Use de moments si courts :",
+        "Voyageur, marche toujours."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Prends courage et marche encore,",
+        "Car la patrie est ailleurs.",
+        "Là, dans l\u0027immortelle aurore,",
+        "Plus d\u0027angoisse, plus de pleurs.",
+        "Marche, voyageur d\u0027un jour,",
+        "Jusqu\u0027à l\u0027éternel séjour."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "158",
+  "title": "Devant le Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Devant le Seigneur, courbez-vous;",
+        "Adorez, peuples, à genoux,",
+        "Votre Dieu, votre Créateur.",
+        "Rendez hommage à sa grandeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ses lois régissent l\u0027univers,",
+        "Et tout, jusques aux vastes mers,",
+        "Vibre à son amour merveilleux",
+        "Qui remplit la terre et les cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il est le Maître souverain;",
+        "De l\u0027argile il fit l\u0027être humain.",
+        "Puis il pourvut à son bonheur,",
+        "Le couvrant de gloire et d\u0027honneur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsqu\u0027il sombra dans le péché",
+        "C\u0027est son amour qui l\u0027a cherché.",
+        "Pour lui Jésus vainquit la mort,",
+        "Et le conduisit au Dieu fort."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Devant le Seigneur, courbez-vous,",
+        "O peuples, priez à genoux!",
+        "Apprenez que lui seul est Dieu,",
+        "Et rendez-lui gloire en tout lieu."
+      ]
+    }
+  ]
+}

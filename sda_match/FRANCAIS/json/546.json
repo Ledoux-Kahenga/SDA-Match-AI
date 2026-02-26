@@ -1,0 +1,78 @@
+{
+  "number": "546",
+  "title": "Il faut cueillir les fleurs!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut cueillir les fleurs",
+        "Lorsque Dieu nous les donne!",
+        "Il faut avant l\u0027automne,",
+        "Avant le temps des pleurs,",
+        "Il faut cueillir les fleurs!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut rire et chanter",
+        "Avant les vieux jours sombres,",
+        "Avant qu\u0027au champ des ombres",
+        "On aille nous porter...",
+        "Il faut rire et chanter."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oui nous devons aimer",
+        "La vie et la jeunesse!",
+        "Le coeur de cette ivresse",
+        "Ne doit pas se fermer!",
+        "Oui nous devons aimer"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et vive l\u0027amitié,",
+        "L\u0027amitié douce et sage!",
+        "Dès notre plus jeune âge",
+        "Tous nos coeurs ont crié :",
+        "«Et vive l\u0027amitié!»"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027elle vive entre nous,",
+        "Tout sans elle est si fade!",
+        "Demande, camarade,",
+        "Demande à deux genoux",
+        "Qu\u0027elle vive entre nous!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Serrons-nous tous la main!",
+        "Notre devise est sainte,",
+        "C\u0027est l\u0027amour vrai, sans feinte,",
+        "Qui chasse le chagrin.",
+        "Serrons-nous tous la main."
+      ]
+    }
+  ]
+}

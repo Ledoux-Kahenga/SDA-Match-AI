@@ -1,0 +1,61 @@
+{
+  "number": "343",
+  "title": "Toujours avec Jésus!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toujours avec Jésus! c\u0027est pour l\u0027âme chrétienne,",
+        "Le seul voeu d\u0027ici-bas qui ne trompera plus.",
+        "Que la vie ait son cours, que la mort intervienne,",
+        "Oh! oui, toujours avec Jésus! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Toujours avec Jésus! dans la jeunesse ardente;",
+        "À l\u0027âge où les soucis menacent le bon grain,",
+        "À l\u0027âge où la vieillesse est morne et décevante,",
+        "Pour conserver un front serein. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Toujours avec Jésus! même au sein de la joie",
+        "Que le Seigneur permet sous un ciel étoilé,",
+        "Cueillant le doux bonheur que sa main nous envoie",
+        "Sans rien d\u0027impur ni de trouble. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Toujours avec Jésus! si la douleur nous plie,",
+        "Au moment des adieux, quand notre espoir a fui;",
+        "À l\u0027heure du danger ou de la maladie,",
+        "Oh! que sa croix soit notre appui! (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Toujours avec Jésus! dans ce monde où tout passe,",
+        "Afin d\u0027entrer bientôt au séjour des élus,",
+        "Et qu\u0027au milieu des siens il nous donne une place...",
+        "Oh! oui, toujours avec Jésus! (bis)"
+      ]
+    }
+  ]
+}

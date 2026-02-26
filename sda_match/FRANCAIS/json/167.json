@@ -1,0 +1,50 @@
+{
+  "number": "167",
+  "title": "Monarque souverain",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Monarque souverain des hommes et des anges,",
+        "Maître de I\u0027univers et notre Rédempteur,",
+        "Nous voulons entonner aujourd\u0027hui tes louanges,",
+        "Et célébrer ton nom, ta gloire et ta grandeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tes bontés envers nous ne se peuvent comprendre :",
+        "Qu\u0027avons-nous à t\u0027offrir, ô puissant protecteur?",
+        "Et pour tant de faveurs, que pourrions-nous te rendre?",
+        "Nos corps et nos erprits t\u0027appartiennent, Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nous redirons toujours, en nos pieux cantiques,",
+        "Ton pouvoir infini, ton immense bonté,",
+        "Tes merveilleux exploits, tes oeuvres magnifiques,",
+        "Ta suprême sagesse et ta fidélité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tout l\u0027univers saura notre reconnaissance;",
+        "Nous voulons désormais ne vivre que pour toi :",
+        "Veuille incliner nos coeurs à ton obéissance,",
+        "Et conduire nos pas aux sentiers de ta loi."
+      ]
+    }
+  ]
+}

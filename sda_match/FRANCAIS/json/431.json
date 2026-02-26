@@ -1,0 +1,66 @@
+{
+  "number": "431",
+  "title": "Qu\u0027elle est douce, l\u0027harmonie!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027elle est douce l\u0027harmonie",
+        "Du foyer où le Seigneur",
+        "Communique avec sa vie",
+        "Un amour toujours vainqueur!",
+        "C\u0027est l\u0027heureuse discipline",
+        "Du Sauveur puissant et doux.",
+        "Devant lui le coeur s\u0027incline",
+        "De l\u0027épouse et de l\u0027époux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si l\u0027enfant à tête blonde",
+        "Réjouit votre foyer,",
+        "Parents que la joie inonde,",
+        "Déjà prêts à le choyer,",
+        "Ah! formez ce petit être",
+        "Pour le beau séjour des cieux.",
+        "Qu\u0027il grandisse pour le Maître,",
+        "Jésus, l\u0027Ami précieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le foyer est éphémère",
+        "Comme tout en ces bas lieux,",
+        "Mais Jésus répète : Espère!",
+        "À tout être sous les cieux.",
+        "Dans sa paix et dans sa gloire",
+        "Nous serons unis un jour,",
+        "Jouissant de la victoire",
+        "Dans son éternel amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Récoltons les douces choses",
+        "Que Dieu met sur le chemin :",
+        "Beaux épis et belles roses,",
+        "Jetant paille et ronce au loin.",
+        "Trouvons une douce joie",
+        "Dans les biens de chaque jour,",
+        "Car c\u0027est Dieu qui les envoie",
+        "Pour nous prouver son amour."
+      ]
+    }
+  ]
+}

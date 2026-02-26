@@ -1,0 +1,61 @@
+{
+  "number": "166",
+  "title": "Le jour a fui",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le jour a fui; l\u0027étoile messagère",
+        "Du saint sabbat m\u0027annonce le retour;",
+        "Perçant la nuit de sa douce lumière",
+        "Elle me dit : « De ton Dieu c\u0027est le jour. »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Astre divin, que ta clarté sereine,",
+        "Entre le ciel et le pauvre pécheur,",
+        "Jette un pont d\u0027or unissant l\u0027âme humaine",
+        "À son auguste et puissant Créateur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour béni, le désir de mon âme,",
+        "Jour trois fois saint qui m\u0027ouvre le saint lieu,",
+        "Verse en mon coeur le prix que je réclame,",
+        "Rallume en moi le zèle de mon Dieu!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Au jour qui vit la fin de tes ouvrages,",
+        "Sur tes enfants suspendant leurs travaux,",
+        "Répands ta paix, accepte leurs hommages,",
+        "Entends leurs voeux et soulage leurs maux!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu de bonté, tourne vers nous ta face!",
+        "En ce sabbat bénis tous tes enfants!",
+        "Dans ton amour que jamais rien ne lasse,",
+        "Rends-les parfaits, heureux et triomphants!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "number": "006",
+  "title": "Peuples, venez, et qu\u0027on entende...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Peuples, venez, et qu\u0027on entende",
+        "Partout votre hymne solennel!",
+        "Qu\u0027en cris de joie on se répande,",
+        "Et que l\u0027on dise à l\u0027Éternel :",
+        "Combien tu te montres terrible,",
+        "Seigneur, en tout ce que tu fais!",
+        "L\u0027ennemi longtemps invincible",
+        "S\u0027abaisse pour avoir la paix."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Toute la terre est prosternée",
+        "Au pied de ton trône, Seigneur,",
+        "Et de tes bienfaits couronnée",
+        "Elle célèbre ta grandeur.",
+        "Venez, rendez-lui vos hommages,",
+        "Et jugez, d\u0027un commun accord,",
+        "Si tant de merveilleux ouvrages",
+        "Sont d\u0027un autre que du Dieu fort."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Peuples, que toujours on bénisse",
+        "Du Seigneur le nom glorieux,",
+        "Et que le monde retentisse",
+        "De ses louanges en tous lieux :",
+        "C\u0027est lui qui garde notre vie,",
+        "Et conduit sûrement nos pas;",
+        "C\u0027est lui dont la grâce infinie",
+        "Nous a garantis du trépas."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, ta justice divine",
+        "Voulut éprouver notre foi,",
+        "Comme l\u0027argent que l\u0027on affine",
+        "Lorsqu\u0027il n\u0027est pas de bon aloi.",
+        "Mais, nous délivrant par ta grâce,",
+        "Tu nous donnes des jours heureux,",
+        "Et moi, j\u0027irai devant ta face,",
+        "Éternel, accomplir mes voeux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Venez tous et que je proclame,",
+        "En la présence du Seigneur,",
+        "Le bien qu\u0027il a fait à mon âme,",
+        "Alors qu\u0027il m\u0027a vu droit de coeur.",
+        "Béni soit mon Dieu secourable,",
+        "Qui jamais ne m\u0027a rejeté,",
+        "Et de moi, pécheur misérable,",
+        "N\u0027a point détourné sa bonté."
+      ]
+    }
+  ]
+}

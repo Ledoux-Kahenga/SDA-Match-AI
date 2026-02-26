@@ -1,0 +1,50 @@
+{
+  "number": "439",
+  "title": "Ô Pasteur éternel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Pasteur éternel de l\u0027éternelle Église",
+        "Qui t\u0027honore en tout temps et t\u0027adore en tous lieux,",
+        "Attentive à ta voix, à tes ordres soumise,",
+        "Pour ton nouveau témoin daigne exaucer nos voeux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Bénis ton serviteur qui veut passer sa vie",
+        "À confesser ton nom, à précher ton amour!",
+        "Il a dit : «Le Seigneur m\u0027appelle et me convie»;",
+        "L\u0027Église à ton appel s\u0027est unie à son tour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Toi-même, arme ses mains pour les luttes divines;",
+        "Mets ta force en son bras, mets ta flamme en son coeur!",
+        "Qu\u0027il contemple souvent ta couronne d\u0027épines",
+        "Pour que toujours plus humble, il soit toujours vainqueur!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il aime, ainsi que toi, les petits de ce monde,",
+        "Qu\u0027il porte, de ses mains, les enfants dans tes bras;",
+        "Qu\u0027en saints renoncements sa carrière féconde",
+        "Renferme des grandeurs que toi seul connaîtras!"
+      ]
+    }
+  ]
+}

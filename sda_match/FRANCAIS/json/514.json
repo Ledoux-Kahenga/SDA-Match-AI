@@ -1,0 +1,62 @@
+{
+  "number": "514",
+  "title": "C\u0027est Jésus, quand je chancelle...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est Jésus, quand je chancelle,",
+        "Seul, en mon chemin,",
+        "Qui vient prendre ma main frêle",
+        "Dans sa forte main.",
+        "Tenu par sa main (bis)",
+        "Oui, je suis quand je chancelle",
+        "Tenu par sa main."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il connaît bien ma faiblesse,",
+        "Mon indignité;",
+        "Mais il me bénit sans cesse.",
+        "Grande est sa bonté.",
+        "Grande est sa bonté  (bis)",
+        "Il supplée à ma faiblesse,",
+        "Grande est sa bonté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai, dans ma misère extrême,",
+        "Les yeux sur Jésus.",
+        "Je suis assuré qu\u0027il m\u0027aime :",
+        "Que faut-il de plus?",
+        "Les yeux sur Jésus! (bis)",
+        "Gloire à son amour suprême!",
+        "Que faut-il de plus?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ton sang, sur la croix bénie,",
+        "A coulé pour moi,",
+        "Et je ne me glorifie",
+        "Qu\u0027en toi, divin Roi!",
+        "Oui, ce n\u0027est qu\u0027en toi (bis)",
+        "Que j\u0027ai le salut, la vie,",
+        "Ô Jésus, mon Roi!"
+      ]
+    }
+  ]
+}

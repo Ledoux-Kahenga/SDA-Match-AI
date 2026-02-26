@@ -1,0 +1,50 @@
+{
+  "number": "498",
+  "title": "Still, Still With Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Still, still with Thee, when purple morning breaketh,",
+        "When the bird waketh, and the shadows flee;",
+        "Fairer than morning, lovelier than daylight,",
+        "Dawns the sweet consciousness, I am with Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Alone with Thee, amid the mystic shadows,",
+        "The solemn hush of nature newly born;",
+        "Alone with Thee in breathless adoration,",
+        "In the calm dew and freshness of the morn."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Still, still with Thee! As to each newborn morning",
+        "A fresh and solemn splendor still is given,",
+        "So does this blessed consciousness, awaking,",
+        "Breathe each day nearness unto Thee and heaven."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "So shall it be at last, in that bright morning,",
+        "When the soul waketh and life\u0027s shadows flee;",
+        "O in that hour, fairer than daylight dawning,",
+        "Shall rise the glorious thought, I am with Thee."
+      ]
+    }
+  ]
+}

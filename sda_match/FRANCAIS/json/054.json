@@ -1,0 +1,74 @@
+{
+  "number": "054",
+  "title": "Ô charité suprême!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô charité suprême!",
+        "Le Fils de Dieu lui-même",
+        "Voulut se revêtir de notre infirmité.",
+        "Chétif et misérable,",
+        "Il naît dans une étable."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Nous dirons son amour pendant l\u0027éternité (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sur une croix infâme",
+        "Voyez-le rendre l\u0027âme",
+        "De ses propres bourreaux portant l\u0027iniquité;",
+        "Pour briser notre chaîne",
+        "Il subit notre peine..."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Comme on sort d\u0027un vain rêve,",
+        "Il s\u0027éveille... Il se lève...",
+        "Tressaillez, cieux et terre, il est ressuscité!",
+        "Il nous ouvre la voie,",
+        "Il nous donne sa joie..."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Rentré dans la lumière,",
+        "À la droite du Père,",
+        "Il conserve envers nous la même charité;",
+        "Pour nous venir en aide,",
+        "Sans cesse il intercède..."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Il revient sur la nue;",
+        "Attendons sa venue...",
+        "Bientôt il régnera dans la sainte cité;",
+        "Partageant sa victoire,",
+        "Rayonnant de sa gloire."
+      ]
+    }
+  ]
+}

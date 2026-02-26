@@ -1,0 +1,69 @@
+{
+  "number": "400",
+  "title": "Je ne sais pas le jour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais pas le jour où je verrai mon Roi,",
+        "Mais je sais qu\u0027il me veut dans sa sainte demeure;",
+        "La lumière vaincra les ombres à cette heure:",
+        "Ce sera la gloire pour moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ce sera la gloire pour moi. (bis)",
+        "La lumière vaincra les ombres à cette heure :",
+        "Ce sera la gloire pour moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais quels seront les chants des bienheureux,",
+        "Les accents, les accords des hymnes angéliques,",
+        "Mais je sais que, joignant ma voix aux saints cantiques,",
+        "Bientôt j\u0027adorerai comme eux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Bientôt j\u0027adorerai comme eux. (bis)",
+        "Mais je sais que, joignant ma voix aux saints cantiques,",
+        "Bientôt j\u0027adorerai comme eux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais quel sera le palais éternel,",
+        "Mais je sais que mon âme y sera reconnue.",
+        "Un regard de Jésus sera ma bienvenue.",
+        "Pour moi, pour moi s\u0027ouvre le ciel."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Pour moi, pour moi s\u0027ouvre le ciel. (bis)",
+        "Un regard de Jésus sera ma bienvenue.",
+        "Pour moi, pour moi s\u0027ouvre le ciel."
+      ]
+    }
+  ]
+}

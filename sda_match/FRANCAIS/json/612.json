@@ -1,0 +1,32 @@
+{
+  "number": "612",
+  "title": "Dieu, mon péché me désole!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu, mon péché me désole!",
+        "Il m\u0027accable sous son poids!",
+        "J\u0027ai rougi de ta Parole!",
+        "J\u0027ai voulu narguer tes lois!",
+        "Et je viens trainant ma chaîne,",
+        "À mon Dieu conter ma peine!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu n\u0027aurais qu\u0027un mot à dire!",
+        "Ô Seigneur, pour m\u0027accabler,",
+        "Mais je sais que d\u0027un sourire,",
+        "Tu voudras me consoler!",
+        "Et j\u0027implore de ta bouche",
+        "Le seul mot qui charme et touche."
+      ]
+    }
+  ]
+}

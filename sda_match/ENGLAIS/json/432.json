@@ -1,0 +1,61 @@
+{
+  "number": "432",
+  "title": "Shall We Gather at the River",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Shall we gather at the river,",
+        "Where bright angel feet have trod,",
+        "With its crystal tide forever",
+        "Flowing by the throne of God?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Yes, we\u0027ll gather at the river,",
+        "The beautiful, the beautiful river;",
+        "Gather with the saints at the river",
+        "That flows by the throne of God."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "On the margin of the river,",
+        "Washing up its silver spray,",
+        "We will walk and worship ever,",
+        "All the happy golden day."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ere we reach the shining river,",
+        "Lay we every burden down;",
+        "Grace our spirits will deliver,",
+        "And provide a robe and crown."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Soon we\u0027ll reach the shining river,",
+        "Soon our pilgrimage will cease;",
+        "Soon our happy hearts will quiver",
+        "With the melody of peace."
+      ]
+    }
+  ]
+}

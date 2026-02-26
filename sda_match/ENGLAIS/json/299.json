@@ -1,0 +1,50 @@
+{
+  "number": "299",
+  "title": "Forgive Our Sins as We Forgive",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "\"Forgive our sins as we forgive,\"",
+        "You taught us, Lord, to pray;",
+        "But You alone can grant us grace",
+        "To live the words we say."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "How can Your pardon reach and bless",
+        "The unforgiving heart",
+        "That broods on wrongs and will not let",
+        "Old bitterness depart?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In blazing light Your cross reveals",
+        "The truth we dimly knew:",
+        "How trifling others\u0027 debts to us;",
+        "How great our debt to You!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, cleanse the depths within our souls",
+        "And bid resentment cease;",
+        "Then, by Your mercy reconciled,",
+        "Our lives will spread Your peace."
+      ]
+    }
+  ]
+}

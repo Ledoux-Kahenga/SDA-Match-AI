@@ -1,0 +1,48 @@
+{
+  "number": "650",
+  "title": "Our Father, by Whose Name",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Our Father, by whose name,",
+        "All fatherhood is known,",
+        "Who dost in love proclaim",
+        "Each family Thine own,",
+        "Bless Thou all parents, guarding well,",
+        "With constant love as sentinel,",
+        "The homes in which Thy people dwell."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O Christ, Thyself a child",
+        "Within an earthly home,",
+        "With heart still undefiled,",
+        "Thou didst to manhood come;",
+        "Our children bless, in every place,",
+        "That they may all behold Thy face,",
+        "And knowing Thee may grow in grace."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Spirit, who dost bind",
+        "Our hearts in unity,",
+        "Who teaches us to find",
+        "The love from self set free,",
+        "In all our hearts such love increase,",
+        "That every home, by this release,",
+        "May be dwelling place of peace."
+      ]
+    }
+  ]
+}

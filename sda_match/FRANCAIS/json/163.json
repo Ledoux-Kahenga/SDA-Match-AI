@@ -1,0 +1,61 @@
+{
+  "number": "163",
+  "title": "Silence! Silence!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Silence! Silence!",
+        "Un souffle descend :",
+        "Voici la présence",
+        "Du Dieu tout-puissant!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Silence! Le Maître",
+        "Parle avec amour",
+        "Et nous fait connaître",
+        "Sa paix en ce jour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Silence! Silence!",
+        "Révérons ce lieu,",
+        "Oh! Que nulle offense",
+        "N\u0027y soit faite à Dieu!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Silence! Silence!",
+        "Et recueillons-nous.",
+        "Dans la repentance",
+        "Prions à genoux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Silence! Silence!",
+        "Moment solennel,",
+        "Où l\u0027âme s\u0027élance",
+        "Vers le Dieu du ciel!"
+      ]
+    }
+  ]
+}

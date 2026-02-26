@@ -1,0 +1,61 @@
+{
+  "number": "229",
+  "title": "Je viens, Seigneur, à ta table bénie...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je viens, Seigneur, à ta table bénie,",
+        "Le coeur brisé, soupirant après toi;",
+        "C\u0027est dans la mort que je trouve la vie;",
+        "Ta croix, Jésus, est l\u0027espoir de ma foi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai faim, j\u0027ai soif de la vie éternelle,",
+        "Soif de pardon et soif de sainteté.",
+        "Réponds, Seigneur, à ma voix qui t\u0027appelle...",
+        "Oh! Redis-moi que tu m\u0027as racheté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en venant tous à ta table sacrée,",
+        "Nous n\u0027apportions que l\u0027amour et la paix;",
+        "De notre coeur, garde, ô Jésus, l\u0027entrée :",
+        "Que l\u0027ennemi n\u0027y pénètre jamais!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027ici, Jésus!  En ta sainte présence,",
+        "Nous goutions tous les délices du ciel.",
+        "Viens raffermir la céleste alliance",
+        "Qui nous unit, ô Sauveur éternel!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, descends !... Descends, Esprit de flamme,",
+        "Viens pour toujours embraser notre coeur!",
+        "Détruis en nous tout penchant que Dieu blâme,",
+        "Crée en nous tous l\u0027image du Sauveur!"
+      ]
+    }
+  ]
+}

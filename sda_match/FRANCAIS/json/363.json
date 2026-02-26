@@ -1,0 +1,51 @@
+{
+  "number": "363",
+  "title": "Sur toi, Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur toi, Sauveur, qui se fonde,",
+        "Peut au péché résister;",
+        "L\u0027effort du monde",
+        "Pour le tenter,",
+        "Est comme l\u0027onde",
+        "Contre un rocher.",
+        "Est comme l\u0027onde",
+        "Contre un rocher."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quelle est, ô Dieu! la puissance",
+        "D\u0027un seul désir, d\u0027un penchant!",
+        "Sans vigilance,",
+        "Le plus vaillant",
+        "Tombe et t\u0027offense",
+        "En un moment.",
+        "Tombe et t\u0027offense",
+        "En un moment."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en toi ma paix soit parfaite;",
+        "Sois mon rocher, ô Dieu fort!",
+        "Dans la tempête",
+        "Deviens mon port,",
+        "Et ma retraite",
+        "Même en la mort.",
+        "Et ma retraite",
+        "Même en la mort."
+      ]
+    }
+  ]
+}

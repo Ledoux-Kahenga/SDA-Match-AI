@@ -1,0 +1,50 @@
+{
+  "number": "514",
+  "title": "Lord of Our Life",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of our life, and God of our salvation,",
+        "Star of our night, and hope of every nation,",
+        "Hear and receive Thy church\u0027s supplication,",
+        "Lord God Almighty."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, Thou canst help when earthly armor faileth;",
+        "Lord, Thou canst save when deadly sin assaileth;",
+        "Lord, o\u0027er Thy rock nor death nor hell prevaileth;",
+        "Grant us Thy peace, Lord"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Peace in our hearts our evil thoughts assuaging;",
+        "Peace in Thy church, where brothers are engaging;",
+        "Peace, when the world its busy war is waging;",
+        "Send us, O Savior."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Grant us Thy help till foes are backward driven;",
+        "Grant them Thy truth that they may be forgiven;",
+        "Grant peace on earth, and, after we have striven,",
+        "Peace in Thy heaven."
+      ]
+    }
+  ]
+}

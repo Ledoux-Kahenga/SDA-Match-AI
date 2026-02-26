@@ -1,0 +1,58 @@
+{
+  "number": "365",
+  "title": "Trop souvent, je murmure...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Trop souvent je murmure",
+        "Quand la route est obscure :",
+        "« Oh !  Ma foi faiblira. » (bis)",
+        "Et pourtant, la promesse",
+        "Est là pour ma faiblesse :",
+        "« L\u0027Éternel pourvoira. » (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si mon impatience",
+        "Demande avec instance",
+        "D\u0027où le secours viendra? (bis)",
+        "Par ta Parole sainte",
+        "Tu réponds à ma plainte :",
+        "« L\u0027Éternel pourvoira. » (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne veux plus me plaindre,",
+        "Je ne veux plus rien craindre :",
+        "Contre moi qui sera? (bis)",
+        "En avant!  Et courage",
+        "Jusqu\u0027au bout du voyage :",
+        "« L\u0027Éternel pourvoira. » (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et la mer mugissante,",
+        "Soudain obéissante,",
+        "Devant moi s\u0027ouvrira (bis)",
+        "Plus le danger menace,",
+        "Plus puissante est la grâce :",
+        "« L\u0027Éternel pourvoira. » (bis)"
+      ]
+    }
+  ]
+}

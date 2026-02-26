@@ -1,0 +1,66 @@
+{
+  "number": "297",
+  "title": "God Be Merciful to Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "God, be merciful to me,",
+        "On Thy grace I rest my plea;",
+        "Plenteous in compassion Thou,",
+        "Blot out my transgressions now;",
+        "Wash me, make me pure within,",
+        "Cleanse, O cleanse me from my sin,",
+        "Wash me, make me pure within,",
+        "Cleanse, O cleanse me from my sin."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I am evil, born in sin;",
+        "Thou desirest truth within.",
+        "Thou alone my Savior art,",
+        "Teach Thy wisdom to my heart;",
+        "Make me pure, Thy grace bestow,",
+        "Wash me whiter than the snow,",
+        "Make me pure, Thy grace bestow,",
+        "Wash me whiter than the snow."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Gracious God, my heart renew,",
+        "Make my spirit right and true;",
+        "Cast me not away from Thee,",
+        "Let Thy Spirit dwell in me;",
+        "Thy salvation\u0027s joy impart,",
+        "Steadfast make my willing heart,",
+        "Thy salvation\u0027s joy impart,",
+        "Steadfast make my willing heart."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sinners then shall learn from me",
+        "And return, O God, to Thee;",
+        "Savior, all my guilt remove,",
+        "And my tongue shall sing Thy love;",
+        "Touch my silent lips, O Lord,",
+        "And my mouth shall praise accord,",
+        "Touch my silent lips, O Lord,",
+        "And my mouth shall praise accord."
+      ]
+    }
+  ]
+}

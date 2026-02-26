@@ -1,0 +1,50 @@
+{
+  "number": "338",
+  "title": "Redeemed!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Redeemed, how I love to proclaim it!",
+        "Redeemed by the blood of the Lamb;",
+        "Redeemed thro\u0027 His infinite mercy,",
+        "His child, and forever, I am."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Redeemed, redeemed,",
+        "Redeemed by the blood of the Lamb;",
+        "Redeemed, how I love to proclaim it!",
+        "His child and forever I am."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I think of my blessed Redeemer,",
+        "I think of Him all the day long;",
+        "I sing, for I cannot be silent;",
+        "His love is the theme of my song."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I know I shall see in His beauty",
+        "The King in whose law I delight,",
+        "Who lovingly guardeth my footsteps,",
+        "And giveth me songs in the night."
+      ]
+    }
+  ]
+}

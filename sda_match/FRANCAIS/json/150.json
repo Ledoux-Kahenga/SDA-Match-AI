@@ -1,0 +1,50 @@
+{
+  "number": "150",
+  "title": "Il est en Jésus-Christ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il est en Jésus-Christ des douceurs infinies,",
+        "Que savoure ici-bas le coeur des rachetés.",
+        "Lorsqu\u0027auprès de la croix les âmes sont unies,",
+        "Il est de saints transports et de pures clartés."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De l\u0027amour fraternel, bienfaisante lumière,",
+        "N\u0027es-tu pas un reflet de l\u0027éternel amour?",
+        "Rayon venu du ciel, qu\u0027un Sauveur tutélaire",
+        "Fait luire sur nos pas du radieux séjour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il est doux, en suivant le sentier de la vie,",
+        "Loin des vains bruits du monde et de ses faux attraits,",
+        "De trouver des amis dont l\u0027âme est enrichie",
+        "De ces biens éternels qui seuls donnent la paix!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Serre tes noeuds bénis, lien qui nous rassemble;",
+        "Garde-nous de tes dons le trésor précieux.",
+        "Ici-bas, ô Jésus, nous les goûtons ensemble,",
+        "Pour les connaître un jour plus parfaits dans les cieux!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "number": "558",
+  "title": "For the Fruits of His Creation",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For the fruits of His creation, Thanks be to God;",
+        "For the gifts to every nation, Thanks be to God;",
+        "For the plowing, sowing, reaping,",
+        "Silent growth while men are sleeping,",
+        "Future needs in earth\u0027s safe keeping, Thanks be to God!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In the just reward of labor, God\u0027s will is done;",
+        "In the help we give our neighbor, God\u0027s will is done;",
+        "In our worldwide take of caring",
+        "For the hungry and despairing,",
+        "In the harvests men are sharing, God\u0027s will is done."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "For the harvests of His Spirit, Thanks be to God;",
+        "For the good all men inherit, Thanks be to God;",
+        "For the wonders that astound us,",
+        "For the truths that still confound us,",
+        "Most of all, that love has found us, thanks be to God!"
+      ]
+    }
+  ]
+}

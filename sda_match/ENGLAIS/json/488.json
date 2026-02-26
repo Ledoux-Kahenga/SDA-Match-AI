@@ -1,0 +1,61 @@
+{
+  "number": "488",
+  "title": "At First I Prayed for Light",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "At first I prayed for light:",
+        "Could I but see the way,",
+        "How gladly, swiftly would I walk",
+        "To everlasting day!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "And next I prayed for strength:",
+        "That I might tread the road",
+        "With firm, unfaltering feet, and win",
+        "The heaven\u0027s serene abode."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And then I asked for faith:",
+        "Could I but trust my God,",
+        "I\u0027d live infolded in His peace,",
+        "Though foes were all abroad."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "But now I pray for love:",
+        "Deep love to God and man;",
+        "A living love that will not fail,",
+        "However dark His plan."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "And light and strength and faith",
+        "Are opening everywhere!",
+        "God waited patiently until",
+        "I prayed the larger prayer."
+      ]
+    }
+  ]
+}

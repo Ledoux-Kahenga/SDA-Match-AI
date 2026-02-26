@@ -1,0 +1,81 @@
+{
+  "number": "098",
+  "title": "Jésus, ô nom qui surpasse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, ô nom qui surpasse",
+        "Tout nom qu\u0027on puisse exalter,",
+        "Que jamais je ne me lasse,",
+        "Nom béni, de te chanter!",
+        "Seule clarté qui rayonne",
+        "Sur les gloires du saint lieu,",
+        "Seul nom dont l\u0027écho résonne",
+        "Dans le coeur même de Dieu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, c\u0027est l\u0027amour suprême",
+        "De son trône descendu,",
+        "Qui ceint de son diadème",
+        "Le front de l\u0027homme perdu.",
+        "C\u0027est le roi qui s\u0027humilie",
+        "Pour vaincre le révolté,",
+        "C\u0027est la divine folie",
+        "Dans la divine bonté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qui pleura sur ceux qui pleurent?",
+        "C\u0027est lui, l\u0027homme méprisé.",
+        "Qui mourut pour ceux qui meurent?",
+        "C\u0027est lui, l\u0027homme au coeur brisé.",
+        "De son sang et de ses larmes",
+        "Il arrosa son chemin,",
+        "Et c\u0027est par ces seules armes",
+        "Qu\u0027il sauva le genre humain."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, par qui Dieu pardonne,",
+        "Roi d\u0027épines couronné,",
+        "Que le monde t\u0027abandonne,",
+        "À toi mon coeur s\u0027est donné,",
+        "Ta mort est ma délivrance,",
+        "Je suis heureux sous ta loi;",
+        "Ô Jésus, mon espérance,",
+        "Quel autre aurais-je que toi?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Attire, ô Sauveur, attire",
+        "Sur ton sein et dans tes bras",
+        "Le coeur qui tremble et soupire",
+        "Parce qu\u0027il ne te voit pas!",
+        "Mon frère, il t\u0027appelle, écoute!",
+        "Il t\u0027appelle, ne crains plus;",
+        "Suis ses pas, et sur la route",
+        "Chante ce beau nom, Jésus!"
+      ]
+    }
+  ]
+}

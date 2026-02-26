@@ -1,0 +1,50 @@
+{
+  "number": "106",
+  "title": "Give to Our god Immortal Praise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Give to our God immortal praise;",
+        "Mercy and truth are all His ways:",
+        "Wonders of grace to God belong,",
+        "Repeat His mercies in your song."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Give to the Lord of lords renown,",
+        "The King of kings with glory crown:",
+        "His mercies ever shall endure",
+        "When lords and kings are known no more."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "He sent His Son with power to save",
+        "From guilt and darkness and the grave:",
+        "Wonders of grace to God belong,",
+        "Repeat His mercies in your song."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thro\u0027 this vain world He guides our feet,",
+        "And leads us to His heav\u0027nly seat;",
+        "His mercies ever shall endure,",
+        "When this vain world shall be no more."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "044",
+  "title": "Morning Has Broken",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Morning has broken like the first morning,",
+        "Blackbird has spoken like the first bird.",
+        "Praise for the singing!Praise for the morning!",
+        "Praise for the springing fresh from the Word!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sweet the rain\u0027s new fall sunlit from heaven,",
+        "Like the first dewfall on the first grass.",
+        "Praise for the sweetness of the wet garden,",
+        "Sprung in completeness where His feet pass."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mine is the sunlight! Mine is the morning",
+        "Born of the one light Eden saw play!",
+        "Praise with elation, Praise every morning,",
+        "God\u0027s recreation of the new day!"
+      ]
+    }
+  ]
+}

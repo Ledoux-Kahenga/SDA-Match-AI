@@ -1,0 +1,58 @@
+{
+  "number": "274",
+  "title": "Source féconde",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Source féconde,",
+        "Salut du monde,",
+        "Le sang de Christ est répandu.",
+        "Ce divin frère,",
+        "Sur le Calvaire,",
+        "Est mort pour l\u0027homme perdu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oui, je puis croire,",
+        "Oui, je veux croire",
+        "Que Jésus-Christ est mort pour moi!",
+        "Sa mort sanglante",
+        "Et triomphante",
+        "Me rend libre par la foi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "En Jésus joie!",
+        "Il est la voie",
+        "Qui nous mène toujours au but.",
+        "Jésus pardonne,",
+        "Il n\u0027est personne",
+        "Qu\u0027il repousse du salut."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Du Christ la fête",
+        "Est toujours prête,",
+        "Le festin de noce est pour tous.",
+        "Entrez sans crainte,",
+        "De la voix sainte",
+        "Écoutons l\u0027appel si doux!"
+      ]
+    }
+  ]
+}

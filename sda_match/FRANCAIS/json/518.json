@@ -1,0 +1,66 @@
+{
+  "number": "518",
+  "title": "Je l\u0027ai trouvé",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je l\u0027ai trouvé, je l\u0027ai trouvé",
+        "Le bonheur ineffable",
+        "Je suis sauvé, je suis sauvé,",
+        "Ô joie inexprimable!",
+        "Tous mes péchés sont effacés;",
+        "Le sang de Christ me lave.",
+        "Les jours des larmes sont passés :",
+        "Je ne suis plus esclave!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! quel bonheur! Oh! quel bonheur!",
+        "D\u0027avoir Jésus pour Maître",
+        "Ô mon sauveur, mon seul Sauveur!",
+        "À toi seul je veux être!",
+        "Tu vins briser, puissant Vainqueur,",
+        "Du mal la tyrannie,",
+        "Affranchissant mon pauvre coeur",
+        "Et me donnant la vie!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans ton amour, tu m\u0027as cherché,",
+        "Errant bien loin du Père!",
+        "Tu m\u0027as sauvé de mon péché,",
+        "Tu fis de moi ton frère.",
+        "Et maintenant, et pour jamais,",
+        "Sous ton joug je me plie.",
+        "Je ne puis vivre désormais,",
+        "Jésus, que de ta vie!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! laissez-moi chanter mon Roi;",
+        "Oui, qu\u0027à genoux je chante!",
+        "Jésus n\u0027est-il pas tout pour moi?",
+        "Gloire à sa croix sanglante!",
+        "Sans se lasser, jour après jour",
+        "Il m\u0027aime, il m\u0027aime encore",
+        "Comment répondre à tant d\u0027amour?",
+        "Je crois, j\u0027aime et j\u0027adore."
+      ]
+    }
+  ]
+}

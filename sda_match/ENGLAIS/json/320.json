@@ -1,0 +1,50 @@
+{
+  "number": "320",
+  "title": "Lord of Creation",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of creation, to you be all praise!",
+        "Most mighty your working, most wondrous your ways!",
+        "Your glory and might are beyond us to tell,",
+        "And yet in the heart of the humble you dwell."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of all power, I give You my will,",
+        "In joyful obedience Your tasks to fulfill.",
+        "Your bondage is freedom; Your service is song;",
+        "And held in Your keeping, my weakness is strong."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of all wisdom, I give you my mind,",
+        "Rich truth that surpasses man\u0027s knowledge to find;",
+        "What eye has not seen and what ear has not heard",
+        "Is taught by Your Spirit and shines from Your Word."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of all being, I give you my all,",
+        "If I ever disown you, I stumble and fall;",
+        "But led in Your service Your word to obey,",
+        "I\u0027ll walk in Your freedom to the end of the way."
+      ]
+    }
+  ]
+}

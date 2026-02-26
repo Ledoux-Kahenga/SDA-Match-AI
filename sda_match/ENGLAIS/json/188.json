@@ -1,0 +1,84 @@
+{
+  "number": "188",
+  "title": "My Song Is Love Unknown",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My song is love unknown,",
+        "My Savior\u0027s love to me,",
+        "Love to the loveless shown,",
+        "That they might lovely be.",
+        "O who am I that for my sake",
+        "My Lord should take frail flesh and die?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He came from His blest throne,",
+        "Salvation to bestow,",
+        "But men made strange, and none",
+        "The longed for Christ would know.",
+        "But O my Friend, my Friend indeed",
+        "Who at my need His life did spend."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sometimes they strew His way,",
+        "And His sweet praises sing,",
+        "Resounding all the day,",
+        "Hosannas to their King.",
+        "Then \"Crucify\" is all their breath,",
+        "And for His death they thirst and cry."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Why, what hath my Lord done?",
+        "What makes this rage and spite?",
+        "He made the lame to run,",
+        "He gave the blind their sight.",
+        "Sweet injuries! yet they at these",
+        "Themselves displease, and \u0027gainst Him rise."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "They rise, and needs will have",
+        "My dear Lord made away;",
+        "A murderer they save,",
+        "The Prince of life they slay.",
+        "Yet cheerful He to suff\u0027ring goes,",
+        "That He His foes from thence might free."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Here might I stay and sing,",
+        "No story so divine:",
+        "Never was love, dear King,",
+        "Never was grief like Thine!",
+        "This is my Friend, in whose sweet praise",
+        "I all my days could gladly spend."
+      ]
+    }
+  ]
+}

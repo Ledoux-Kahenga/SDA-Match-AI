@@ -1,0 +1,61 @@
+{
+  "number": "078",
+  "title": "For God So Loved Us",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For God so loved us,",
+        "He sent the Savior:",
+        "For God so loved us,",
+        "and loves me too."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Love so unending!",
+        "I\u0027ll sing His praises,",
+        "God loves His children,",
+        "Loves even me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He sent the Savior,",
+        "The blest Redeemer;",
+        "He sent the Savior",
+        "To set me free."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "He bade me welcome,",
+        "O word of mercy;",
+        "He bade me welcome,",
+        "O voice divine."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Glory and honor,",
+        "O Love eternal,",
+        "To Him be given",
+        "while life shall last."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "number": "513",
+  "title": "En Jésus je demeure",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "En Jésus je demeure,",
+        "Et lui demeure en moi;",
+        "Je le vois à toute heure;",
+        "À toute heure il me voit.",
+        "Je sais bien que son trône",
+        "Est plus haut que les airs;",
+        "Mais son regard rayonne",
+        "Au bout de l\u0027univers."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tant que je fus mon maître,",
+        "J\u0027ignorais le bonheur;",
+        "Maintenant tout mon être",
+        "Appartient au Seigneur.",
+        "Depuis qu\u0027à son service",
+        "Mon coeur est tout entier,",
+        "J\u0027éprouve un vrai délice",
+        "À suivre son sentier."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Gardé par sa puissance,",
+        "Soutenu par son bras,",
+        "Paisible, je m\u0027avance",
+        "Au-devant des combats.",
+        "Au poste qu\u0027il m\u0027assigne",
+        "Je serai, malgré tout,",
+        "Fidèle à la consigne,",
+        "Et joyeux jusqu\u0027au bout."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai lavé ma souillure",
+        "Dans le sang de l\u0027Agneau;",
+        "En ma vieille nature",
+        "Naît un monde nouveau.",
+        "Je renonce à moi-même,",
+        "À tout ce que j\u0027aimais.",
+        "Pour mon Sauveur qui m\u0027aime",
+        "Je vivrai désormais."
+      ]
+    }
+  ]
+}

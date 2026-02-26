@@ -1,0 +1,45 @@
+{
+  "number": "259",
+  "title": "Draw Us in the Spirit\u0027s Tether",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Draw us in the Spirit\u0027s tether,",
+        "For when humbly in Thy name,",
+        "Two or three are met together,",
+        "Thou art in the midst of them;",
+        "Alleluia! Alleluia!",
+        "Touch we now Thy garment\u0027s hem."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "As the brethren used to gather",
+        "In the name of Christ to sup,",
+        "Then with thanks to God the Father",
+        "Break the bread and bless the cup,",
+        "Alleluia! Alleluia!",
+        "So knit Thou our friendship up"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "All our meals and all our living",
+        "Make us sacraments of Thee,",
+        "That by caring, helping, giving,",
+        "We may true disciples be.",
+        "Alleluia! Alleluia!",
+        "We will serve Thee faithfully."
+      ]
+    }
+  ]
+}

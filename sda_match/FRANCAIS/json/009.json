@@ -1,0 +1,58 @@
+{
+  "number": "009",
+  "title": "Tu fus toujours, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tu fus toujours, Seigneur, notre retraite,",
+        "Et d\u0027âge en âge une sûre défense.",
+        "Avant que l\u0027homme eût reçu l\u0027existence,",
+        "Et même avant que la terre fût faite,",
+        "Toi seul es Dieu, pour jamais exalté,",
+        "D\u0027éternité jusqu\u0027en éternité."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027homme mortel ne laisse point de trace;",
+        "Il te suffit d\u0027un mot pour le dissoudre :",
+        "Dans l\u0027instant même il retourne à la poudre.",
+        "Tu vois passer mille ans devant ta face,",
+        "Comme le jour d\u0027hieu quand il s\u0027enfuit,",
+        "Comme s\u0027écroule une veille en la nuit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sept fois dix ans bornent notre carrière",
+        "Pour les plus forts, quatre-vingts ans peut-être;",
+        "De tous ces jours si prompts à disparaître",
+        "Le plus heureux n\u0027est que peine et misère,",
+        "Et se hâtant vers l\u0027ombre où nous allons,",
+        "Il passe vite, et nous nous envolons."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta bonté chaque jour nous restaure :",
+        "Rends-nous enfin la paix et l\u0027allégresse;",
+        "Plus nous avons gémi dans la détresse,",
+        "Plus tu voudras nous réjouir encore.",
+        "Tes serviteurs ne s\u0027attendent qu\u0027à toi.",
+        "Prends pitié d\u0027eux et réponds à leur foi."
+      ]
+    }
+  ]
+}

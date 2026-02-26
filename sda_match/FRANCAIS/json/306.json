@@ -1,0 +1,66 @@
+{
+  "number": "306",
+  "title": "Comme un fleuve immense",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Comme un fleuve immense",
+        "Est la paix de Dieu.",
+        "Parfaite elle avance,",
+        "Vainqueur en tout lieu;",
+        "Parfaite elle avance",
+        "Constamment son cours;",
+        "Parfaite sa pente",
+        "S\u0027abaisse toujours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sous ta main meurtrie,",
+        "Se brise, ô mon Roi!",
+        "Toute arme ennemie",
+        "Faite contre moi!",
+        "Rien ne peut me nuire",
+        "Ni troubler mon coeur,",
+        "Tu veux me conduire,",
+        "Tu seras vainqueur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tu traces ma voie;",
+        "J\u0027y marche avec foi;",
+        "L\u0027épreuve et la joie",
+        "Me viennent de toi!",
+        "Cadran de nos vies,",
+        "Marque, chaque jour,",
+        "Les heures bénies",
+        "Du Soleil d\u0027amour!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Océan de gloire,",
+        "Paix de mon Sauveur!",
+        "Gage de victoire!",
+        "Trésor de bonheur!",
+        "Ta grâce infinie,",
+        "Coulant nuit et jour,",
+        "Inonde ma vie",
+        "De vagues d\u0027amour!"
+      ]
+    }
+  ]
+}

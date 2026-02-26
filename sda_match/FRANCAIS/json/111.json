@@ -1,0 +1,53 @@
+{
+  "number": "111",
+  "title": "Il va bientôt venir!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il va bientôt venir!",
+        "Gloire, gloire à Jésus!",
+        "Dans le ciel, il veut réunir",
+        "Ses bien-aimés élus.",
+        "Levons en haut les yeux,",
+        "Tressaillons de bonheur,",
+        "Il vient, sublime et glorieux,",
+        "Le grand libérateur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il va bientôt venir!",
+        "Gloire, gloire à Jésus!",
+        "Toutes nos douleurs vont finir",
+        "Le mal ne sera plus;",
+        "La mort disparaîtra",
+        "À la voix du Sauveur,",
+        "Quand pour toujours,",
+        "Il reviendra,",
+        "Le grand libérateur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il va bientôt venir!",
+        "Gloire, gloire à Jésus!",
+        "Sur la nue, il va resplendir",
+        "Frères, ne craignons plus.",
+        "Levons, levons les yeux,",
+        "Voici notre Sauveur.",
+        "C\u0027est pour nous",
+        "Qu\u0027il revient des cieux,",
+        "Le grand libérateur."
+      ]
+    }
+  ]
+}

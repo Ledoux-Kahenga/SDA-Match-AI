@@ -1,0 +1,66 @@
+{
+  "number": "576",
+  "title": "Pour chanter les louanges",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour chanter les louanges",
+        "Du Seigneur tout-puissant,",
+        "J\u0027unis au coeur des anges",
+        "La voix d\u0027un jeune enfant.",
+        "Pourrais-je encore me taire,",
+        "Négligeant mon Sauveur,",
+        "Quand tout sur cette terre",
+        "Célèbre son auteur?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La gentille alouette,",
+        "Le rossignol des bois,",
+        "Le pinson, la fauvette",
+        "Font résonner leur voix.",
+        "À la saison nouvelle,",
+        "J\u0027aime leurs chants joyeux;",
+        "La nature est si belle!",
+        "Je veux chanter comme eux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si j\u0027entends sur ma route",
+        "L\u0027appel du tentateur,",
+        "Mon faible coeur redoute",
+        "Son pouvoir séducteur.",
+        "Mais quand sans défaillance,",
+        "J\u0027entonne un chant pieux,",
+        "Dès cet instant j\u0027avance",
+        "D\u0027un pas ferme et joyeux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Aux heures de tristesse,",
+        "Quand un chant retendit,",
+        "Bientôt ma douleur cesse",
+        "Et mon chagrin s\u0027enfuit.",
+        "Ainsi, douce harmonie,",
+        "Tu ranimes mon coeur,",
+        "Et souvent, dans la vie,",
+        "Tu me rends le bonheur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "038",
+  "title": "Arise, My Soul, Arise!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Arise, my soul, arise! Stretch forth to things eternal",
+        "And hasten to the feet of your Redeemer God.",
+        "Though hid from mortal eyes,",
+        "He dwells in light supernal;",
+        "Yet worship Him in humbleness and call Him Lord.",
+        "His banquet of love Awaits you above;",
+        "Yet here He grants a foretaste of the feast to",
+        "The feast to come! Rejoice, my soul, rejoice,",
+        "To heav\u0027n lift up your voice:",
+        "Alleluia, alleluia, alleluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Now hear the harps of heav\u0027n!",
+        "Oh, hear the song victorious,",
+        "The neverending anthem sounding through the sky!",
+        "To mortals is not giv\u0027n To join in strains so glorious;",
+        "Yet here on earth we too can sing our praises high!",
+        "He bought with His blood The ransomed of God;",
+        "To Him be ever lasting pow\u0027r and victory.",
+        "And let the great amenResound through heav\u0027n again.",
+        "Alleluia, alleluia, alleluia!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "066",
+  "title": "God Be With You ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "God be with you till we meet again;",
+        "By His counsels guide, uphold you,",
+        "With His sheep securely fold you:",
+        "God be with you till we meet again."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "God be with you till we meet again;",
+        "Neath His wings securely hide you,",
+        "Daily manna still provide you:",
+        "God be with you till we meet again."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "God be with you till we meet again;",
+        "When life\u0027s perils thick confound you,",
+        "Put His arms unfailing round you:",
+        "God be with you till we meet again."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "God be with you till we meet again;",
+        "Keep love\u0027s banner floating o\u0027er you,",
+        "Smite death\u0027s threatening wave before you:",
+        "God be with you till we meet again."
+      ]
+    }
+  ]
+}

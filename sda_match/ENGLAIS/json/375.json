@@ -1,0 +1,51 @@
+{
+  "number": "375",
+  "title": "Work, for the Night Is Coming",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Work for the night is coming,",
+        "Work through the morning hours;",
+        "Work while the dew is sparkling;",
+        "Work \u0027mid springing flow\u0027rs.",
+        "Work when the day grows brighter,",
+        "Work in the glowing sun;",
+        "Work for the night is coming,",
+        "When man\u0027s work is done."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Work for the night is coming,",
+        "Work thro\u0027 the sunny noon;",
+        "Fill brightest hours with labor,",
+        "Rest comes sure and soon.",
+        "Give every flying minute",
+        "Something to keep in store;",
+        "Work for the night is coming,",
+        "When man works no more."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Work for the night is coming,",
+        "Under the sunset skies;",
+        "While their bright tints are glowing,",
+        "Work for daylight flies.",
+        "Work till the last beam fadeth,",
+        "Fadeth to shine no more;",
+        "Work while the night is dark\u0027ning,",
+        "When man\u0027s work is o\u0027er."
+      ]
+    }
+  ]
+}

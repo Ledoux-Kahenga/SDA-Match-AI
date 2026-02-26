@@ -1,0 +1,54 @@
+{
+  "number": "654",
+  "title": "Nuit bénie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nuit bénie, douce nuit!",
+        "Viens couvrir d\u0027un voile sombre",
+        "Cette terre de douleur,",
+        "Endormir les maux sans nombre",
+        "Qui nous font verser des pleurs;",
+        "Viens panser tant de blessures",
+        "Que rouvront les feux du jour.",
+        "Et fais taire nos murmures",
+        "En parlant de paix, d\u0027amour!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nuit bénie, douce nuit!",
+        "Quand se taisent sur la terre",
+        "Tous les bruits d\u0027un vain labeur,",
+        "On entend, divin mystère,",
+        "Une voix qui parle au coeur :",
+        "De ce monde qui s\u0027efface",
+        "Elle dirige nos yeux",
+        "Vers ce qui jamais ne passe,",
+        "Vers les astres radieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nuit bénie, douce nuit!",
+        "Quand finira ma journée,",
+        "Je n\u0027aurai point de terreur,",
+        "Car la nuit de feux ornée",
+        "Parle d\u0027un séjour meilleur,",
+        "Et mon Dieu, par sa promesse,",
+        "M\u0027a rendu sa douce paix;",
+        "Son regard vers nous s\u0027abaisse",
+        "Et sur nous veille à jamais."
+      ]
+    }
+  ]
+}

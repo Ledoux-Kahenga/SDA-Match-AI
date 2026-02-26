@@ -1,0 +1,50 @@
+{
+  "number": "227",
+  "title": "Jesus Shall Reign",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus shall reign where\u0027er the sun",
+        "Does his successive journeys run;",
+        "His kingdom stretch from shore to shore,",
+        "Till moons shall wax and wane no more."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "People and realms of ev\u0027ry tongue",
+        "Dwell on His love with sweetest song,",
+        "And infant voices shall proclaim",
+        "Their early blessings on His name."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Blessings abound wherever He reigns;",
+        "The prisoner leaps to lose his chains;",
+        "The weary find eternal rest,",
+        "And all who suffer want are blessed."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Let every creature rise and bring",
+        "Honors peculiar to our King;",
+        "Angels descend with songs again,",
+        "And earth repeat the loud amen!"
+      ]
+    }
+  ]
+}

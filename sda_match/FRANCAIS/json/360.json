@@ -1,0 +1,65 @@
+{
+  "number": "360",
+  "title": "Dieu tout-puissant",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu tout-puissant,",
+        "Dieu de ma délivrance",
+        "Je mets en toi toute mon espérance.",
+        "Les grosses eaux débordent en fureur",
+        "Veille sur moi,",
+        "Soutiens mon faible coeur",
+        "Les grosses eaux débordent en fureur",
+        "Veille sur moi,",
+        "Soutiens mon faible coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ah ! quel ami pourrait sur cette terre",
+        "Me consoler dans ma douleur amère?",
+        "Où donc aller, si ce n\u0027est point à toi?",
+        "Toujours, Seigneur,",
+        "Tes bras s\u0027ouvrent pour moi.",
+        "Où donc aller, si ce n\u0027est point à toi?",
+        "Toujours, Seigneur,",
+        "Tes bras s\u0027ouvrent pour moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le malheureux qui, dans son infortune,",
+        "S\u0027adresse à toi, jamais ne t\u0027importune.",
+        "Allez à lui, travaillés et chargés,",
+        "Vous reviendrez guéris ou soulagés.",
+        "Allez à lui, travaillés et chargés,",
+        "Vous reviendrez guéris ou soulagés."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si je n\u0027avais cette foi consolante,",
+        "Je trouverais chaque peine accablante;",
+        "Mais puisque Dieu me prête son secours,",
+        "Il n\u0027est pour moi",
+        "Plus de fardeaux trop lourds.",
+        "Mais puisque Dieu me prête son secours,",
+        "Il n\u0027est pour moi",
+        "Plus de fardeaux trop lourds."
+      ]
+    }
+  ]
+}

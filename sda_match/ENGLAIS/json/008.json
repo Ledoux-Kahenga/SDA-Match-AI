@@ -1,0 +1,39 @@
+{
+  "number": "008",
+  "title": "We Gather Together",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We gather together to ask the Lord\u0027s blessing;",
+        "He chastens and hastens His will to make known.",
+        "The wicked oppressing now cease from distressing.",
+        "Sing praises to His Name; He forgets not His own."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Beside us to guide us, our God with us joining,",
+        "Ordaining, maintaining His kingdom divine;",
+        "So from the beginning the fight we were winning;",
+        "Thou, Lord, wast at our side, all glory be Thine!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We all do extol Thee, Thou leader triumphant,",
+        "And pray that Thou still our Defender wilt be.",
+        "Let Thy congregation escape tribulation;",
+        "Thy name be ever praised! O Lord, make us free!"
+      ]
+    }
+  ]
+}

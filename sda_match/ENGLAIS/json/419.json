@@ -1,0 +1,39 @@
+{
+  "number": "419",
+  "title": "Soon Shall the Trump of God",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Soon shall the trump of God",
+        "Give out the welcome sound,",
+        "That shakes death\u0027s silent chamber walls,",
+        "And breaks the turf sealed ground."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "You dwellers in the dust,",
+        "Awake, come forth, and sing;",
+        "Sharp has your frost of winter been,",
+        "But bright shall be your spring."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Twas sown in weakness here;",
+        "\u0027Twill then be raised in power;",
+        "That which was sown in earthly seed",
+        "Shall rise a heav\u0027nly flower."
+      ]
+    }
+  ]
+}

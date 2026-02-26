@@ -1,0 +1,60 @@
+{
+  "number": "253",
+  "title": "Reviens!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens! Reviens!",
+        "Tu dissipas tes biens",
+        "Sur la terre étrangère",
+        "Loin des yeux de ton père;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ô pauvre enfant perdu, reviens!",
+        "Ô reviens!",
+        "Viens! Viens! Viens! Ô reviens!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens! Reviens!",
+        "Loin de tous les faux biens,",
+        "Vois briller la lumière",
+        "Dans ta sombre misère."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens! Reviens!",
+        "Du péché fuis les biens;",
+        "Que ton âme souffrante",
+        "Soit aussi repentante."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens! Reviens!",
+        "Car pour toi sont des biens",
+        "Qu\u0027aucun bien ne dépasse,",
+        "Le salut et la grâce."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "number": "610",
+  "title": "Stand Like the Brave",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Christian, awake! \u0027tis the Master\u0027s command;",
+        "With helmet and shield, and a sword in thy hand,",
+        "To meet the bold tempter, go, fearlessly go,",
+        "Then stand like the brave, with thy face to the foe."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Stand like the brave, stand like the brave,",
+        "Stand like the brave, with thy face to the foe."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The cause of thy Master with vigor defend;",
+        "Be watchful, be zealous, and fight to the end;",
+        "Wherever He leads thee, go, valiantly go,",
+        "Then stand like the brave, with thy face to the foe."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Press on, never doubting, thy Captain is near,",
+        "With grace to supply, and with comfort to cheer;",
+        "His love, like a stream in the desert will flow;",
+        "Then stand like the brave, with thy face to the foe."
+      ]
+    }
+  ]
+}

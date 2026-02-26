@@ -1,0 +1,71 @@
+{
+  "number": "174",
+  "title": "Ton jour, Seigneur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ton jour, Seigneur!",
+        "Parle à mon coeur,",
+        "De paix et de lumière.",
+        "Bénis ce jour",
+        "Où ton amour",
+        "M\u0027appelle à la prière."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu tout-puissant!",
+        "Dieu bienfaisant!",
+        "J\u0027ai besoin de ta grâce.",
+        "Éclaire-moi;",
+        "Soutiens ma foi.",
+        "Je viens chercher ta face."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ta vérité,",
+        "Ta charité",
+        "Brillent dans ta Parole.",
+        "Seule elle instruit,",
+        "Guide et conduit",
+        "Notre âme et la console."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027entends ta voix;",
+        "Tes saintes lois",
+        "Ne sont pas difficiles,",
+        "Viens les graver,",
+        "Les conserver",
+        "Dans des âmes dociles."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton Esprit",
+        "Ô Jésus-Christ",
+        "Règne seul en notre âme;",
+        "Que ton amour,",
+        "Et nuit et jour,",
+        "L\u0027embrase de sa flamme."
+      ]
+    }
+  ]
+}

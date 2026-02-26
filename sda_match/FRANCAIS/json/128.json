@@ -1,0 +1,72 @@
+{
+  "number": "128",
+  "title": "Comme une terre altérée",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Comme une terre altérée",
+        "Soupire après l\u0027eau du ciel,",
+        "Nous appelons la rosée",
+        "De ta grâce, Emmanuel!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Fraîches rosées,",
+        "Descendez sur nous tous!",
+        "Ô divines ondées,",
+        "Venez, arrosez-nous !"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Descends, ô pluie abondante,",
+        "Coule à flots dans notre coeur,",
+        "Donne à l\u0027âme languissante",
+        "Une nouvelle fraîcheur!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ne laisse en nous rien d\u0027aride",
+        "Qui ne soit fertilisé;",
+        "Que le coeur le plus avide",
+        "Soit pleinement arrosé!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, que les déserts fleurissent",
+        "Sous tes bienfaisantes eaux;",
+        "Que les lieux secs reverdissent",
+        "Et portent des fruits nouveaux!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, ô salutaire pluie,",
+        "Esprit de grâce et de paix!",
+        "Répands en nous une vie",
+        "Qui ne tarisse jamais!"
+      ]
+    }
+  ]
+}

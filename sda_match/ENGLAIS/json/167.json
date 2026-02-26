@@ -1,0 +1,39 @@
+{
+  "number": "167",
+  "title": "Alleluia! Sing to Jesus!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Alleluia! sing to Jesus! His the scepter, His the throne.",
+        "Alleluia! His the triumph, His the victory alone.",
+        "Hark! the songs of peaceful Zion thunder like a mighty flood.",
+        "Jesus out of every nation has redeemed us by His blood."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Alleluia! not as orphans are we left in sorrow now;",
+        "Alleluia! He is near us, faith believes, nor questions how;",
+        "Though the cloud from sight received Him when the forty days were o\u0027er",
+        "Shall our hearts forget His promise, \"I am with you evermore\"?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Alleluia! bread of angels, Thou on earth our food, our stay;",
+        "Alleluia! here the sinful flee to Thee from day to day:",
+        "Intercessor, Friend of sinners, Earth\u0027s Redeemer, plead for me,",
+        "Where the songs of all the sinless sweep across the crystal sea."
+      ]
+    }
+  ]
+}

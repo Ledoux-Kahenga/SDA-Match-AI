@@ -1,0 +1,29 @@
+{
+  "number": "133",
+  "title": "Now Is Born the Divine Christ Child",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "He was born in a stable bare,",
+        "On bed of straw how",
+        "He sleeps so soundly,",
+        "He was born in a stable bare,",
+        "Let us worship and to Him bow."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ages long since are past and gone,",
+        "When the wise men foretold His coming,",
+        "Ages long since are past and gone,",
+        "When the wise men foretold His birth."
+      ]
+    }
+  ]
+}

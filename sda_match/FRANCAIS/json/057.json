@@ -1,0 +1,83 @@
+{
+  "number": "057",
+  "title": "Divin Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Divin Sauveur, toi qui vins sur la terre",
+        "Pour y mourir sur un infâme bois,",
+        "Le coeur ému, j\u0027approche du Calvaire ;",
+        "Que ton Esprit m\u0027enseigne à contempler ta croix!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ta grâce infinie",
+        "Vaut mieux que la vie ;",
+        "Mon coeur s\u0027attache à toi,",
+        "Pour te suivre, ô mon Roi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Là, je puis voir la grandeur de l\u0027abîme",
+        "Où, par amour, Jésus est descendu,",
+        "Et les tourments de la sainte Victime",
+        "Me disent qu\u0027à jamais, sans Christ, j\u0027étais perdu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mon seul refuge est dans sa meurtrissure;",
+        "Là, j\u0027ai trouvé le pardon et la paix,",
+        "Et, sous le sang qui lava ma souillure,",
+        "Je puis de tout péché rester libre à jamais."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Autrefois seul, tombant de chute en chute,",
+        "J\u0027étais vaincu par le grand tentateur;",
+        "Mais aujourd\u0027hui mon Sauveur pour moi lutte,",
+        "Et son bras tout-puissant me rend plus que vainqueur."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Jusqu\u0027à la fin, Jésus, ma confiance",
+        "Sera toujours dans le sang de ta croix;",
+        "Scelle en mon coeur cette ferme assurance,",
+        "Et que toujours aussi j\u0027obéisse à ta voix!"
+      ]
+    },
+    {
+      "order": 6,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À toi je me livre,",
+        "Pour toi, je veux vivre;",
+        "Jésus, de ton amour",
+        "Remplis-moi chaque jour!"
+      ]
+    }
+  ]
+}

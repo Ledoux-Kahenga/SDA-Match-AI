@@ -1,0 +1,81 @@
+{
+  "number": "424",
+  "title": "For Thee, O Dear, Dear Country",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For thee, O dear country,",
+        "Mine eyes their vigils keep;",
+        "For very love beholding",
+        "Thy holy name, they weep.",
+        "The mention of thy glory",
+        "Is unction to the breast,",
+        "And medicine in sickness,",
+        "And love, and life, and rest."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O one, O only mansion!",
+        "O Paradise of joy!",
+        "Where tears are ever banish\u0027d",
+        "And smiles have no alloy;",
+        "Thy loveliness oppresses",
+        "All human thought and heart,",
+        "And none, O Peace, O Sion,",
+        "Can sing thavas thou art."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "With jasper glow thy bulwarks,",
+        "Thy streets with emeralds blaze;",
+        "The sardius and the topaz",
+        "Unite in thee  their rays;",
+        "Thine ageless walls are bonded",
+        "With amethyst unpriced;",
+        "The saints shall build thy fabric,",
+        "And the cornerstone is Christ."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "The cross is all thy splendor,",
+        "The Crucified thy praise;",
+        "His laud and benediction",
+        "Thy ransom\u0027d saints shall raise;",
+        "Upon the Rock of Ages",
+        "They build thy holy tower;",
+        "Thine is the victor\\\u0027s laurel,",
+        "And thine the golden dower."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "O sweet and blessed country,",
+        "The home of God\u0027s elect!",
+        "O sweet and blessed country",
+        "That eager hearts expect!",
+        "Jesus, in mercy bring us",
+        "To that dear land of rest,",
+        "Who art, with God the Father,",
+        "And Spirit, ever blest."
+      ]
+    }
+  ]
+}

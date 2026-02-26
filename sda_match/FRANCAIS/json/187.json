@@ -1,0 +1,50 @@
+{
+  "number": "187",
+  "title": "Ô Dieu! toute ma prière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Dieu! toute ma prière",
+        "Et mon voeu le plus ardent,",
+        "C\u0027est qu\u0027en toi je trouve un Père,",
+        "Et que je sois ton enfant."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je sais déjà que la vie",
+        "N\u0027est heureuse qu\u0027en ta paix;",
+        "Qu\u0027autrement elle est remplie",
+        "De fautes et de regrets."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta puissance m\u0027attire",
+        "À Jésus, mon Rédempteur,",
+        "C\u0027est en lui que je désire",
+        "Te consacrer tout mon coeur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton Esprit me remplisse",
+        "D\u0027une pure et vive foi,",
+        "Et que mon âme obéisse,",
+        "Seigneur, à ta sainte loi."
+      ]
+    }
+  ]
+}

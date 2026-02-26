@@ -1,0 +1,61 @@
+{
+  "number": "254",
+  "title": "The Great Physician Now is Near",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The great Physician now is near,",
+        "The sympathizing Jesus;",
+        "He speaks the drooping heart to cheer,",
+        "Oh! hear the voice of Jesus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Sweetest note in seraph song,",
+        "Sweetest name on mortal tongue,",
+        "Sweetest carol ever sung-",
+        "Jesus, blessed Jesus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "All glory to the dying Lamb!",
+        "I now believe in Jesus;",
+        "I love the blessed Savior\u0027s name,",
+        "I love the name of Jesus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "His name dispels my guilt and fear;",
+        "No other name but Jesus;",
+        "O how my soul delights to hear",
+        "The precious name of Jesus!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And when He comes to bring the crown-",
+        "The crown of life and glory-",
+        "Then by His side we will sit down,",
+        "And tell redemption\u0027s story"
+      ]
+    }
+  ]
+}

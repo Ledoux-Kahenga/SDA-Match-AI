@@ -1,0 +1,54 @@
+{
+  "number": "076",
+  "title": "O Love That Wilt Not Let Me Go",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Love that wilt not let me go,",
+        "I rest my weary soul in thee;",
+        "I give thee back the life I owe,",
+        "That in thine ocean depths",
+        "Its flow may richer, fuller be."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O Light that followest all my way,",
+        "I yield my flickering torch to thee;",
+        "My heart restores its borrowed ray,",
+        "That in they sunshine\u0027s blaze",
+        "Its day may brighter, fairer be."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Joy that seekest me through pain,",
+        "I cannot close my heart to thee;",
+        "I trace the rainbow thru the rain,",
+        "And feel the promise is not vain,",
+        "That morn shall tearless be."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O Cross that liftest up my head,",
+        "I dare not ask to fly from thee;",
+        "I lay in dust life\u0027s glory dead,",
+        "And from the ground there blossoms",
+        "Red life that shall endless be."
+      ]
+    }
+  ]
+}

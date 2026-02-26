@@ -1,0 +1,62 @@
+{
+  "number": "573",
+  "title": "I\u0027ll Go Where You Want Me to Go",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "It may not be on the mountain height",
+        "Or over the stormy sea,",
+        "It may not be at the battle\u0027s front",
+        "My Lord will have need of me.",
+        "But if, by a still, small voice He calls",
+        "To paths that I do not know,",
+        "I\u0027ll answer, dear Lord, with my hand in Thine;",
+        "I\u0027ll go where You want me to go."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I\u0027ll go where You want me to go, dear Lord,",
+        "Over mountain or plain or sea;",
+        "I\u0027ll say what You want me to say, dear Lord;",
+        "I\u0027ll be what You want me to be."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Perhaps today there are loving words",
+        "Which Jesus would have me speak",
+        "There may be now in the paths of sin",
+        "Some wand\u0027rer whom I should seek.",
+        "O Savior, if Thou wilt be my guide,",
+        "Tho dark and rugged the way,",
+        "My voice shall echo the message sweet;",
+        "I\u0027ll say what You want me to say."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s surely somewhere a lowly place",
+        "In earth\u0027s harvest fields so wide",
+        "Where I may labor through life\u0027s short day",
+        "For Jesus, the Crucified.",
+        "So trusting my all to Thy tender care,",
+        "And knowing Thou lovest me,",
+        "I\u0027ll do Thy will with a heart sincere:",
+        "I\u0027ll be what You want me to be."
+      ]
+    }
+  ]
+}

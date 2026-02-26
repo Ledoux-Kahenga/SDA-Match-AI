@@ -1,0 +1,50 @@
+{
+  "number": "092",
+  "title": "Comme un phare sur la plage",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Comme un phare sur la plage",
+        "Perçant l\u0027ombre de la nuit,",
+        "L\u0027amour de Dieu, dans l\u0027orage,",
+        "Cherche l\u0027homme et le conduit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ô Sauveur! Que ta lumière",
+        "Resplendisse sur les flots,",
+        "Et, vers le ciel, qu\u0027elle éclaire",
+        "Et sauve les matelots."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nulle étoile n\u0027étincelle",
+        "Pour vous guider, ô nochers!",
+        "Qui gardera la nacelle",
+        "Des écueils et des rochers?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la nuit qui m\u0027environne",
+        "De ton amour, ô Jésus!",
+        "Que par moi l\u0027éclat rayonne",
+        "Aux yeux des marins perdus!"
+      ]
+    }
+  ]
+}

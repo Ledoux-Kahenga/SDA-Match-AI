@@ -1,0 +1,50 @@
+{
+  "number": "102",
+  "title": "Ô Christ dont l\u0027âme sympathise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Christ! dont l\u0027âme sympathise",
+        "À l\u0027humble amour des plus petits,",
+        "Tu reçois le coeur qui se brise",
+        "Ainsi qu\u0027un vase de grand prix."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sur ceux que le monde méprise,",
+        "Ton doux regard s\u0027est abaissé;",
+        "Jemais ta forte main ne brise",
+        "Le roseau par le vent froissé."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Amour parfait que rien ne lasse",
+        "Tu l\u0027offres au plus dégradé;",
+        "Tu fais surabonder la grâce",
+        "Où les péchés ont abondé."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! pour tes souffrances suprêmes,",
+        "Pour tes pitiés, pour tes pardons,",
+        "Pour tout l\u0027amour dont tu nous aimes,",
+        "Sauveur béni, nous t\u0027adorons!"
+      ]
+    }
+  ]
+}

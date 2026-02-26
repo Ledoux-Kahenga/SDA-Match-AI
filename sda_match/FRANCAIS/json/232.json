@@ -1,0 +1,61 @@
+{
+  "number": "232",
+  "title": "Bientôt le Seigneur va venir!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt le Seigneur va venir!",
+        "Es-tu prêt?",
+        "Bientôt le ciel, il veut t\u0027ouvrir!",
+        "Es-tu prêt?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Es-tu prêt?  Es-tu prêt?",
+        "Es-tu prêt pour l\u0027éternité?",
+        "Es-tu prêt?  Es-tu prêt?",
+        "Le Seigneur t\u0027a-t-il racheté?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\u003cbr\u003eBientôt l\u0027appel retentira!",
+        "Es-tu prêt?",
+        "Bientôt la mort te surprendra!",
+        "Es-tu prêt?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt Jésus va te juger!",
+        "Es-tu prêt?",
+        "Oh!  Devra-t-il te condamner?",
+        "Es-tu prêt?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt dans le ciel enlevés!",
+        "Es-tu prêt?",
+        "Tous les élus seront sauvés!",
+        "Es-tu prêt?"
+      ]
+    }
+  ]
+}

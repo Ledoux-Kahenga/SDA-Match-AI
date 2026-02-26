@@ -1,0 +1,80 @@
+{
+  "number": "425",
+  "title": "Holy, Holy, Is What the Angels Sing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There is singing up in heaven",
+        "Such as we have never known,",
+        "Where the angels sing the praises",
+        "Of the Lamb upon the throne;",
+        "Their sweet harps are ever tuneful",
+        "And their voices always clear,",
+        "O that we might be more like them",
+        "While we serve the Master here!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Holy, holy, is what the angels sing,",
+        "And I expect to help them make",
+        "The courts of heaven ring;",
+        "But when I sing redemption\u0027s story,",
+        "They will fold their wings,",
+        "For angels never felt the joys",
+        "That our salvation brings."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "But I hear another anthem,",
+        "Blending voices clear and strong,",
+        "\"Unto Him who hath redeemed us",
+        "And hath bought us,\" is the song;",
+        "We have come thro\u0027 tribulations",
+        "To this land so fair and bright,",
+        "In the fountain freely flowing",
+        "He hath made our garments white."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Then the angels stand and listen,",
+        "For they cannot join that song,",
+        "Like the sound of many waters,",
+        "By that happy, blood-washed throng;",
+        "For they sing about great trials,",
+        "Battles fought and vict\u0027ries won,",
+        "And they praise their great Redeemer,",
+        "Who hath said to them, \"Well done.\""
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "So, although I\u0027m not an angel,",
+        "Yet I know that over there",
+        "I will join  a blessed chorus",
+        "That the angels cannot share;",
+        "I will sing about my Savior,",
+        "Who upon dark Calvary",
+        "Freely pardoned my transgressions,",
+        "Died to set the sinner free."
+      ]
+    }
+  ]
+}

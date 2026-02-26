@@ -1,0 +1,50 @@
+{
+  "number": "430",
+  "title": "Sur ces époux, Seigneur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur ces époux, Seigneur, fais reposer ta grâce!",
+        "C\u0027est toi qui les unis pour jamais en ce jour.",
+        "Fais resplendir sur eux la clarté de ta face",
+        "Et répands en leurs coeurs ta joie et ton amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027à cette heure, à tes pieds, leur âme soit bénie!",
+        "Scelle par ton Esprit leurs promesses, leurs voeux!",
+        "Ils vont marcher ensemble au sentiers de la vie,",
+        "Dans ces sentiers, Seigneur, sois leur guide à tous deux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta paix en tout temps habite leur demeure;",
+        "Que ta Parole en soit chaque jour le flambeau;",
+        "Que Jésus en soit l\u0027hôte et l\u0027ami d\u0027heure en heure;",
+        "Qu\u0027il y règne un bonheur, rendu toujours nouveau!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sois avec eux, Seigneur, aux jours de l\u0027allégresse,",
+        "Avec eux si l\u0027épreuve assombrit leur chemin.",
+        "Accomplis, Dieu puissant, ta force en leur faiblesse",
+        "Et garde-les tous deux en ta fidèle main."
+      ]
+    }
+  ]
+}

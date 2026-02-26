@@ -1,0 +1,50 @@
+{
+  "number": "615",
+  "title": "Rise Up, O Church of God",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Rise up, O men of God!",
+        "His kingdom tarries long.",
+        "Bring in the day of brotherhood",
+        "And end the night of wrong."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Let women all rise up!",
+        "Have done with lesser things.",
+        "Give heart and mind and soul and strength",
+        "To serve the King of kings."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Rise up, courageous youth!",
+        "The church for you doth wait,",
+        "Her strength unequal to her task;",
+        "Rise up, and make her great!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lift high the cross of Christ!",
+        "Tread where His feet have trod.",
+        "Disciples of the Son of Man,",
+        "Rise up, O church of God!"
+      ]
+    }
+  ]
+}

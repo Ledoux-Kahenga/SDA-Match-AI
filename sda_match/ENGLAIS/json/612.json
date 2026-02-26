@@ -1,0 +1,59 @@
+{
+  "number": "612",
+  "title": "Onward, Christian Soldiers!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Onward, Christian soldiers, Marching as to war,",
+        "With the cross of Jesus Going on before.",
+        "Christ, the royal Master, Leads against the foe;",
+        "Forward into battle see His banners go!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Onward, Christian soldiers, Marching as to war,",
+        "With the cross of Jesus Going on before."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Like a mighty army Moves the church of God;",
+        "Brothers, we are treading Where the saints have trod.",
+        "We are not divided, All one body we,",
+        "One in hope and doctrine, One in charity."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Crowns and thrones may perish, Kingdoms rise and wane,",
+        "But the church of Jesus Constant will remain.",
+        "Gates of hell can never \u0027Gainst that church prevail;",
+        "We have Christ\u0027s own promise, That can never fail."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Onward then, ye people, Join our happy throng,",
+        "Blend with ours your voices In the triumph song.",
+        "Glory, laud, and honor Unto Christ the King,",
+        "This through countless ages Men and angels sing."
+      ]
+    }
+  ]
+}

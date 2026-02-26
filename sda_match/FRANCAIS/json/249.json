@@ -1,0 +1,66 @@
+{
+  "number": "249",
+  "title": "Pécheur, je voudrais te guérir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pécheur, je voudrais te guérir;",
+        "J\u0027ai vu tes larmes, ta souffrance,",
+        "Mais pour avoir la délivrance,",
+        "Il faut apprendre à m\u0027obéir.",
+        "Voici, je me tiens à la porte,",
+        "Je suis ton Maître et ton Sauveur;",
+        "La paix, le bonheur je t\u0027apporte :",
+        "Ne veux-tu pas m\u0027ouvrir ton coeur?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu sais que je suis né pour toi,",
+        "Que pour toi j\u0027ai donné ma vie.",
+        "Ton coeur est-il l\u0027hôtellerie",
+        "Sans place même pour ton Roi?",
+        "Souvent année après année,",
+        "Chez toi j\u0027ai frappé, mais en vain.",
+        "Voici le soir de la journée,",
+        "Ne veux-tu pas m\u0027ouvrir enfin?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "N\u0027as-tu donc pas besoin de moi",
+        "Quand autour de toi tout chancelle?",
+        "Dès aujourd\u0027hui viens sous mon aile,",
+        "Je serai tout, oui, tout pour toi.",
+        "Le temps rapidement t\u0027emporte;",
+        "Pourquoi renvoyer à demain?",
+        "Trop tard, un jour devant ma porte",
+        "Tu frapperas peut-être en vain."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si tu n\u0027as pas besoin de moi,",
+        "Écoute, obéis sans comprendre.",
+        "Jusques à quand devrais-je attendre?",
+        "Ton Seigneur a besoin de toi.",
+        "Voici, je me tiens à la porte,",
+        "Je suis ton Maître et ton Sauveur;",
+        "La paix, le bonheur je t\u0027apporte",
+        "Ne veux-tu pas m\u0027ouvrir ton coeur?"
+      ]
+    }
+  ]
+}

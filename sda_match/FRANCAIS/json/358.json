@@ -1,0 +1,70 @@
+{
+  "number": "358",
+  "title": "C\u0027est un rempart",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est un rempart que notre Dieu,",
+        "Une invincible armure,",
+        "Notre délivrance en tout lieu,",
+        "Notre défense sûre.",
+        "L\u0027ennemi contre nous",
+        "Redouble de courroux,",
+        "Vaine colère!",
+        "Que pourrait l\u0027adversaire?",
+        "L\u0027Éternel détourne ses coups."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seul, nous bronchons à chaque pas,",
+        "Notre force est faiblesse;",
+        "Mais un héros, dans les combats,",
+        "Pour nous lutte sans cesse.",
+        "Quel est ce défenseur?",
+        "C\u0027est toi, divin Sauveur!",
+        "Dieu des armées!",
+        "Tes tribus opprimées",
+        "Connaissent leur Libérateur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que les démons forgent des fers",
+        "Pour accabler l\u0027Église;",
+        "Ta Sion brave les enfers,",
+        "Sur ton rocher, assise.",
+        "Constant dans son effort,",
+        "En vain avec la mort",
+        "Satan conspire,",
+        "Pour ruiner son empire,",
+        "Il suffit d\u0027un mot du Dieu fort."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dis-le ce mot victorieux,",
+        "Dans toutes nos détresses;",
+        "Répands sur nous, du haut des cieux,",
+        "Tes divines largesses.",
+        "Qu\u0027on nous ôte nos biens,",
+        "Qu\u0027on serre nos liens,",
+        "Que nous importe!",
+        "Ta grâce est la plus forte,",
+        "Et ton royaume est pour les tiens."
+      ]
+    }
+  ]
+}

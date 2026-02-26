@@ -1,0 +1,66 @@
+{
+  "number": "312",
+  "title": "Quand je passe...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand je passe au crible,",
+        "Frissonnant de peur,",
+        "Une voix paisible",
+        "Murmure à mon coeur :",
+        "Dépose les armes,",
+        "J\u0027ai vaincu pour toi;",
+        "Enfant, plus de larmes,",
+        "Ne crains rien, c\u0027est moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est dans la détresse",
+        "Que je suis tout près,",
+        "Ma vive tendresse",
+        "Ne s\u0027endort jamais.",
+        "L\u0027épreuve bénie",
+        "Brise tes liens;",
+        "Ma main ne châtie",
+        "Que ceux qui sont miens."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Puisque ton Dieu t\u0027aime,",
+        "Pourquoi craindre encor!",
+        "Sa grâce suprême",
+        "Dirige ton sort.",
+        "Entonne avec joie",
+        "Un hymne de paix,",
+        "Et que l\u0027on te voie",
+        "Heureux à jamais."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, je t\u0027adore,",
+        "Je m\u0027attends à toi.",
+        "Oh! subviens encore",
+        "À ma faible foi.",
+        "Dans ta main fidèle",
+        "Je place ma main;",
+        "Caché sous ton aile",
+        "Mon coeur ne craint rien!"
+      ]
+    }
+  ]
+}

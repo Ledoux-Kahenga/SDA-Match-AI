@@ -1,0 +1,66 @@
+{
+  "number": "040",
+  "title": "The Dawn of God\u0027s Dear Sabbath",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The dawn of God\u0027s dear Sabbath",
+        "Breaks o\u0027er the earth again,",
+        "As some sweet summer morning",
+        "After a night of pain;",
+        "It comes as cooling showers",
+        "To some exhausted land,",
+        "As shade of clustered palm trees",
+        "\u0027Mid weary wastes of sand."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, we would bring for offering,",
+        "Though marred with earthly soil,",
+        "A week of earnest labor,",
+        "Of steady, faithful toil,",
+        "Fair fruits of self denial,",
+        "Of strong, deep love to Thee,",
+        "Fostered by Thine own Spirit,",
+        "In true humility."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And we would bring our burden",
+        "Of sinful thought and deed,",
+        "In Thy pure presence kneeling,",
+        "From bondage to be freed,",
+        "Our heart\u0027s most bitter sorrow",
+        "For all Thy work undone-",
+        "So many talents wasted!",
+        "So few bright laurels won!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And with that sorrow mingling,",
+        "A steadfast faith, and sure,",
+        "And love so deep and fervent,",
+        "For Thee to make it pure,",
+        "In Thy dear presence finding",
+        "The pardon that we need,",
+        "And then the peace so lasting-",
+        "Celestial peace indeed."
+      ]
+    }
+  ]
+}

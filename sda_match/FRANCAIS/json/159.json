@@ -1,0 +1,50 @@
+{
+  "number": "159",
+  "title": "Frères, approchons-nous",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Frères, approchons-nous ensemble",
+        "De l\u0027Éternel, notre Seigneur.",
+        "C\u0027est son grand nom qui nous rassemble :",
+        "Égayons-nous à son honneur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Loin des vains bruits de cette terre,",
+        "En repos ici recueillis,",
+        "Dans le celeste sanctuaire",
+        "Par la foi nous sommes admis."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ensemble nous cherchons ta face",
+        "Et nous t\u0027invoquons, Dieu Sauveur!",
+        "Que de ton Esprit l\u0027efficace",
+        "Se répande dans notre coeur!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Écoute-nous, ô notre Père!",
+        "Prête l\u0027oreille à nos accents,",
+        "Et daigne exaucer la prière",
+        "Qu\u0027en Jésus t\u0027offrent tes enfants"
+      ]
+    }
+  ]
+}

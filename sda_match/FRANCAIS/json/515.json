@@ -1,0 +1,62 @@
+{
+  "number": "515",
+  "title": "C\u0027est à l\u0027ombre de tes ailes",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est à l\u0027ombre de tes ailes",
+        "Qu\u0027est le vrai repos;",
+        "Là plus de douleurs cruelles,",
+        "Là plus d\u0027angoisses mortelles,",
+        "Là plus d\u0027écrasants fardeaux :",
+        "C\u0027est le vrai repos!",
+        "Là plus d\u0027écrasants fardeaux :",
+        "C\u0027est le vrai repos!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Vrai repos, paix parfaite et bonheur",
+        "Sous les ailes du Seigneur.",
+        "Vrai repos, paix parfaite et bonheur",
+        "Sous les ailes du Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est à l\u0027ombre de tes ailes",
+        "Qu\u0027on trouve la paix,",
+        "Les oiseaux dans leurs nids frêles,",
+        "Sous les plumes maternelles,",
+        "N\u0027épouvantent jamais :",
+        "Ils dorment en paix!",
+        "N\u0027épouvantent jamais :",
+        "Ils dorment en paix!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est à l\u0027ombre de tes ailes",
+        "Qu\u0027est le vrai bonheur.",
+        "Toutes choses sont nouvelles,",
+        "Et c\u0027est la vie éternelle,",
+        "Que d\u0027être près de ton coeur,",
+        "C\u0027est le vrai bonheur!",
+        "Que d\u0027être près de ton coeur,",
+        "C\u0027est le vrai bonheur!"
+      ]
+    }
+  ]
+}

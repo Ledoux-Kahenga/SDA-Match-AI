@@ -1,0 +1,50 @@
+{
+  "number": "076",
+  "title": "Un regard sur ta croix sanglante",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Un regard sur ta croix sanglante,",
+        "Jésus, fait déborder mon coeur",
+        "D\u0027amour et de douleur poignante,",
+        "D\u0027amour et d\u0027éternel bonheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu seras seul toute ma gloire,",
+        "Car tout ce dont je me vantais",
+        "M\u0027empêcherait encore de croire",
+        "Qu\u0027en ta mort seule j\u0027ai la paix."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Te donnerais-je quelques larmes,",
+        "Quelques soupirs et quelque amour?",
+        "Devant ta croix je rends les armes,",
+        "Prends-moi tout entier dès ce jour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À tes pieds, mon Sauveur, je jette",
+        "Ce que mon coeur aime le plus;",
+        "Oui, prends mon idole secrète;",
+        "Tu seras mon trésor, Jésus!"
+      ]
+    }
+  ]
+}

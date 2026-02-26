@@ -1,0 +1,50 @@
+{
+  "number": "138",
+  "title": "Ta Parole, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ta Parole, Seigneur, est ma force et ma vie;",
+        "À mes obscurs sentiers elle sert de flambeau;",
+        "Et semblable au soleil, elle me vivifie,",
+        "Éclairant tous mes pas jusqu\u0027au seuil du tombeau."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Elle est la vérité, la sagesse suprême;",
+        "Par elle je connais mon éternel destin.",
+        "Ce fidèle miroir me dévoile à moi-même",
+        "En me montrant mon coeur, toujours au mal enclin."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Livre consolateur, inspiré par Dieu même,",
+        "Mes yeux se sont ouverts à ta vive clarté;",
+        "Je comprends maintenant combien le Seigneur m\u0027aime,",
+        "Et je sais à quel prix Jésus m\u0027a racheté."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux celui qui croit la divine Parole!",
+        "Heureux celui qu\u0027enseigne et que guide l\u0027Esprit!",
+        "Heureux qui, loin du monde incredule et frivole,",
+        "S\u0027est assis humblement aux pieds de Jésus-Christ!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "sda-match-ai"
+version = "1.0.0"
+description = "Système de Correspondance d'Hymnes Adventistes (Acoustique + Sémantique)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "SDA-Match AI Team"}]
+
+dependencies = [
+    "librosa>=0.10.0",
+    "soundfile>=0.12.0",
+    "sentence-transformers>=2.2.0",
+    "torch>=2.0.0",
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov"]
+
+[project.scripts]
+sda-match = "sda_match.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sda_match*"]

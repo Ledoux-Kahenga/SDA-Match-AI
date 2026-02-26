@@ -1,0 +1,50 @@
+{
+  "number": "183",
+  "title": "I Will Sing of Jesus\u0027 Love",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I Will sing of Jesus love,",
+        "Sing of Him,who first loved me;",
+        "For He left bright worlds above,",
+        "And died on Calvary."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I will sing of Jesus love",
+        "Endless praise my heart shall give;",
+        "He has died that I might live",
+        "I will sing His love to me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O the depths of love divine!",
+        "Earth or heaven can never know",
+        "How that sin as dark as mine",
+        "Can be made as white as snow."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nothing good for Him I\u0027ve done;",
+        "How could He such love bestow?",
+        "Lord, I own my heart is won,",
+        "Help me now my love to show."
+      ]
+    }
+  ]
+}

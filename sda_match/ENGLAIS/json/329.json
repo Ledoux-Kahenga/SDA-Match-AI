@@ -1,0 +1,61 @@
+{
+  "number": "329",
+  "title": "Take the World, but Give Me Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Take the world, but give me Jesus;",
+        "All its Joys are but a name,",
+        "But His love abideth ever,",
+        "Through eternal years the same."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh, the height and depth of mercy!",
+        "Oh, the length and breadth of love!",
+        "Oh, the fullness of redemption,",
+        "Pledge of endless life above."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Take the world, but give me Jesus,",
+        "Sweetest comfort of my soul;",
+        "With my Savior watching o\u0027er me,",
+        "I can sing, though billows roll."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Take the world, but give me Jesus;",
+        "Let me view His constant smile;",
+        "Then throughout my pilgrim journey",
+        "Light will cheer me all the while."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Take the world, but give me Jesus;",
+        "In His cross my trust shall be,",
+        "Till, with clearer, brighter vision",
+        "Face to face my Lord I see."
+      ]
+    }
+  ]
+}

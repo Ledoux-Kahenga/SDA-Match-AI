@@ -1,0 +1,66 @@
+{
+  "number": "033",
+  "title": "Louez le nom de l\u0027Éternel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Louez le nom de l\u0027Éternel,",
+        "Célébrez-le dans vos cantiques;",
+        "Que votre chant soit solennel,",
+        "Et vos paroles magnifiques;",
+        "Lui seul est grand, lui seul est saint;",
+        "C\u0027est par lui seul que tout subsiste;",
+        "À son pouvoir rien ne résiste;",
+        "Lui seul aussi doit être craint. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Devant ce Roi de l\u0027univers",
+        "S\u0027évanouit toute puissance.",
+        "Il va parler: terres et mers,",
+        "Écoutez-le dans le silence!",
+        "Il enrichit, il appauvrit,",
+        "Il agrandit, il humilie;",
+        "Cesse-t-il de donner la vie,",
+        "L\u0027homme aussitôt tombe et périt. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ce Dieu si grand, si glorieux,",
+        "Se révèle à nous comme un père :",
+        "Son Bien-aimé, du haut des cieux,",
+        "Est descendu sur notre terre;",
+        "Il se charge de nos douleurs,",
+        "Il prend sur lui notre injustice;",
+        "Il accomplit le sacrifice",
+        "Qui sauve à jamais les pécheurs. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Rendons tous gloire au Fils de Dieu :",
+        "Qu\u0027il soit exalté dans l\u0027Église!",
+        "Qu\u0027à lui désormais en tout lieu",
+        "Toute puissance soit soumise!",
+        "C\u0027est par lui que le Créateur,",
+        "Le saints des saints, l\u0027Éternel même,",
+        "Ô grâce, ô charité suprême!",
+        "Daigne habiter dans notre coeur. (bis)"
+      ]
+    }
+  ]
+}

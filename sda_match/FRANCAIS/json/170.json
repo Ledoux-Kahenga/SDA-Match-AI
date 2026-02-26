@@ -1,0 +1,50 @@
+{
+  "number": "170",
+  "title": "Repos si doux",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Repos si doux, repos béni,",
+        "Consacré par le Créateur,",
+        "Ô sabbat! Ô don infini,",
+        "Tu conduis à la paix du coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Repos si doux, repos de Dieu",
+        "Où se révèle son amour,",
+        "Tu fus pour les siens en tout lieu,",
+        "De tous le plus précieux jour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Repos si doux, repos du ciel,",
+        "Où sur les ailes de la foi,",
+        "Mon âme, au rivage éternel,",
+        "S\u0027élance, allègre, vers son Roi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sabbat béni, bonheur divin,",
+        "Consacré par le Créateur,",
+        "Tu restes, sur notre chemin,",
+        "La joie et le repos du coeur."
+      ]
+    }
+  ]
+}

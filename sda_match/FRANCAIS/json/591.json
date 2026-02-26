@@ -1,0 +1,50 @@
+{
+  "number": "591",
+  "title": "Palais d\u0027ivoire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Sauveur est vêtu de fin lin",
+        "Et de myrrhe embaumé.",
+        "Au milieu du céleste jardin,",
+        "Les cieux l\u0027ont acclamé."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "De ses merveilleux palais d\u0027ivoire,",
+        "Dans ce monde perdu,",
+        "Après avoir quitté la gloire,",
+        "Jésus est descendu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Alors il a connu la douleur,",
+        "Et l\u0027aloès amer.",
+        "Ce fut pour nous sauver du malheur,",
+        "À jamais de l\u0027enfer."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De cassia ses habits royaux",
+        "Ont dû se recouvrir;",
+        "Il a bien voulu porter nos maux",
+        "Pour pouvoir les guérir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "124",
+  "title": "Réponds à ma prière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Réponds à ma prière,",
+        "Esprit saint et puissant,",
+        "Et verse ta lumière",
+        "Dans mon coeur ignorant."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Esprit qui vivifie,",
+        "Répands ta vie en moi,",
+        "Réveille et sanctifie",
+        "Mon coeur qui croit en toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Parle à ma conscience,",
+        "Convaincs-moi de péché,",
+        "Et mets en évidence",
+        "Le mal le plus caché!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et si tu viens surprendre",
+        "En moi quelque interdit,",
+        "Oh! fais-le moi comprendre,",
+        "Sonde mon coeur contrit."
+      ]
+    }
+  ]
+}

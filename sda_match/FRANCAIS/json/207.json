@@ -1,0 +1,66 @@
+{
+  "number": "207",
+  "title": "Qu\u0027ils sont beaux...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027ils sont beaux sur les montagnes",
+        "Les pieds de tes serviteurs,",
+        "Qui parcourent les campagnes,",
+        "Prêchant la grâce aux pécheurs!",
+        "O délicieuse vie",
+        "D\u0027un disciple de Jésus",
+        "Qui pour son Maître s\u0027oublie",
+        "En annonçant ses vertus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Libre de toute autre chaîne,",
+        "Le chrétien qui sert son Dieu,",
+        "Dans la souffrance et la peine",
+        "Suit son modèle en tout lieu.",
+        "Lui-même en vivante offrande",
+        "Il se livre à son Sauveur;",
+        "C\u0027est là ce que Dieu demande",
+        "D\u0027un fidèle serviteur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Allez, témoins de la grâce,",
+        "Répétez l\u0027appel divin;",
+        "Allez, et, de place en place,",
+        "Conviez au grand festin.",
+        "Amenez qui s\u0027humilie,",
+        "Les perdus, les malheureux;",
+        "Que la salle soit remplie!",
+        "L\u0027appel du Maître est pour eux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Aux coeurs accablés de peines,",
+        "Maudissant leur triste sort,",
+        "Aux captifs chargés de chaînes",
+        "Et tremblants devant la mort,",
+        "Dites que Dieu, dans sa grâce,",
+        "De son Fils nous a fait don,",
+        "Et que la croix efficace",
+        "Nous assure son pardon."
+      ]
+    }
+  ]
+}

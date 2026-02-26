@@ -1,0 +1,51 @@
+{
+  "number": "071",
+  "title": "O Christ ! j\u0027ai vu ton agonie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Christ! j\u0027ai vu ton agonie,",
+        "Et mon âme a frémi d\u0027horreur.",
+        "Oui, tu viens de perdre la vie,",
+        "Et c\u0027est pour moi, pauvre pécheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À ta mort la nature entière",
+        "Se répand en cris de douleur;",
+        "Le soleil cache sa lumière;",
+        "Les élus pleurent leur Sauveur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta mort, ô sainte victime!",
+        "Soit toujours présente à nos yeux.",
+        "Ton sang peut seul laver le crime;",
+        "Seul il peut nous ouvrir les cieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Christ! ta charité profonde",
+        "Touche, pénètre notre coeur :",
+        "Tu meurs pour les péchés du monde;",
+        "Toi seul es notre Dieu Sauveur.",
+        "\u003cimg src\u003d\"sounder.gif\" alt border\u003d\"0\" align WIDTH\u003d\"20\" HEIGHT\u003d\"19\"\u003e\u003c/a\u003e"
+      ]
+    }
+  ]
+}

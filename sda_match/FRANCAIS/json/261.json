@@ -1,0 +1,59 @@
+{
+  "number": "261",
+  "title": "Nous allons tout joyeux...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nous allons tout joyeux au pays de la vie,",
+        "Au pays du bonheur, au royaume d\u0027amour.",
+        "Vous qui marchez encor sans Dieu, dans la folie,",
+        "Oh! Dites, voulez-vous y venir dès ce jour?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Voulez-vous, voulez-vous y venir dès ce jour?",
+        "Oh! Voulez-vous venir à ce Dieu plein d\u0027amour?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans cet heureux séjour, les soupirs de la terre",
+        "N\u0027altéreront jamais un bonheur infini.",
+        "Vous tous qui languissez sans paix, dans la misère,",
+        "Oh! Dites, voulez-vous y venir aujourd\u0027hui?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Là, plus de pauvreté, mais pour tous la richesse,",
+        "L\u0027héritage de gloire avec le Dieu d\u0027amour;",
+        "Jamais plus de péché, jamais plus de tristesse.",
+        "Oh! Dites, voulez-vous y venir dès ce jour?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Venez, pauvres pécheurs, le Seigneur vous appelle!",
+        "Pourquoi dire : demain, quand Dieu dit : aujourd\u0027hui?",
+        "Le bonheur ici-bas et la vie éternelle,",
+        "Voilà ce qu\u0027il promet à ceux qui vont à lui."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "number": "608",
+  "title": "On frappe...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "On frappe, (ter) à la porte de votre coeur :",
+        "Voulez-vous ouvrir au Sauveur?",
+        "Cest lui qui frappe à votre porte,",
+        "Depuis longtemps il frappe en vain,",
+        "C\u0027est son amour qu\u0027il vous apporte,",
+        "Oh! voulez-vous ouvrir enfin?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! voulez-vous ouvrir la porte,",
+        "Et recevoir, pauvres pécheurs,",
+        "Le grand salut qu\u0027il vous apporte?",
+        "Oh! voulez-vous ouvrir vos coeurs au Sauveur?",
+        "Oh! voulez-vous ouvrir vos coeurs?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "On frappe, (ter) à la porte de votre coeur :",
+        "Voulez-vous ouvrir au Sauveur?",
+        "Sa douce voix se fait pressante,",
+        "Ne remettez pas à demain,",
+        "Ne prolongez pas son attente,",
+        "Craignez qu\u0027il passe son chemin."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "On frappe, (ter) à la porte de votre coeur :",
+        "Voulez-vous ouvrir au Sauveur?",
+        "Il tend vers vous ses mains percées,",
+        "Sa voix d\u0027amour insiste tant!",
+        "Laissez-le donc, âmes lassées",
+        "Entrer chez vous en cet instant."
+      ]
+    }
+  ]
+}

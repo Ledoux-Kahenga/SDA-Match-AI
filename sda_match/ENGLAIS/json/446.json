@@ -1,0 +1,80 @@
+{
+  "number": "446",
+  "title": "Lo, What a Glorious Sight Appears",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lo, what a glorious sight appears",
+        "To our believing eyes!",
+        "The earth and seas are passed away",
+        "And the old rolling skies.",
+        "And the old rolling skies,",
+        "And the old rolling skies;",
+        "The earth and seas are passed away,",
+        "And the old rolling skies."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O that will be joyful, joyful, joyful!",
+        "O that will be joyful",
+        "When we meet to part no more!",
+        "When we meet to part no more",
+        "On Canaan\u0027s happy shore;",
+        "\u0027Tis there we\u0027ll meet at Jesus\u0027 feet,",
+        "When we meet to part no more!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Attending angels shout for joy",
+        "And the bright armies sing-",
+        "Mortals! Behold the sacred seat",
+        "Of your descending King.",
+        "Of your descending King,",
+        "Of your descending King;",
+        "Mortals! Behold the sacred seat",
+        "Of your descending King."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "His own soft hand shall wipe the tears",
+        "From every weeping eye;",
+        "And pains, and groans, and griefs, and fears,",
+        "And death itself shall die!",
+        "And death itself shall die,",
+        "And death itself shall die;",
+        "And pains, and groans, and griefs, and fears,",
+        "And death itself shall die."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "How long, dear Savior! Oh, how long",
+        "Shall this bright hour delay?",
+        "Fly swifter round, ye wheels of time!",
+        "And bring the welcome day.",
+        "And bring the welcome day,",
+        "And bring the welcome day;",
+        "Fly swifter round, ye wheels of  time!",
+        "And bring  the welcome day."
+      ]
+    }
+  ]
+}

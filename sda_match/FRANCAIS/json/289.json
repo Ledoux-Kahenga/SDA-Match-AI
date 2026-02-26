@@ -1,0 +1,70 @@
+{
+  "number": "289",
+  "title": "Roi des anges",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Roi des anges,",
+        "Mes louanges",
+        "Montent-elles jusqu\u0027à toi?",
+        "Et toi-même,",
+        "Dieu suprême,",
+        "Descends-tu jusques à moi?",
+        "Ô mystère!",
+        "Ô mystère!",
+        "Insondable sans la foi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tendre Père,",
+        "Ma prière",
+        "Irait-elle jusqu\u0027à toi,",
+        "Si toi-même,",
+        "Dieu suprême,",
+        "Ne descendais jusqu\u0027à moi?",
+        "Ô mystère!",
+        "Ô mystère!",
+        "Adorable par ma foi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De l\u0027abîme,",
+        "Vers la cime,",
+        "Vers le trône de mon Roi,",
+        "Ma prière,",
+        "Ô mon Père,",
+        "S\u0027élève jusques à toi!",
+        "Ô Dieu tendre!",
+        "Daigne entendre",
+        "La requête de ma foi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est toi-même,",
+        "Dieu suprême,",
+        "Toi que je demande à toi,",
+        "Ta présence,",
+        "Ton absence,",
+        "C\u0027est vie ou c\u0027est mort pour moi.",
+        "Que ta grâce",
+        "En moi fasse",
+        "À jamais régner mon Roi!"
+      ]
+    }
+  ]
+}

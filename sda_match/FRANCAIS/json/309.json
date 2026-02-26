@@ -1,0 +1,66 @@
+{
+  "number": "309",
+  "title": "La Croix que Dieu me donne",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La Croix que Dieu me donne",
+        "À porter ici-bas",
+        "Est jointe à la couronne",
+        "Qui ne se flétrit pas.",
+        "Celui qui me l\u0027impose",
+        "Se nomme mon Sauveur,",
+        "Sur lui je me repose,",
+        "Il est mon défenseur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le premier sur lui-même,",
+        "Il a chargé la croix;",
+        "Après lui, puisqu\u0027il m\u0027aime,",
+        "Dois-je en craindre le poids?",
+        "Jésus en qui j\u0027espère",
+        "Et qui la prit sur lui,",
+        "Me la rendra légère,",
+        "Il est mon sûr appui."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est lui dont la sagesse",
+        "Me trace mon chemin,",
+        "Lui qui dans ma faiblesse",
+        "Me tend toujours la main.",
+        "C\u0027est lui qui renouvelle",
+        "Ma force chaque jour,",
+        "Jamais ce Dieu fidèle",
+        "N\u0027a trompé mon amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Prends donc, prends sans tristesse,",
+        "Ô mon âme, ta croix,",
+        "Du Seigneur la sagesse",
+        "En mesure le poids.",
+        "La douleur qu\u0027il t\u0027envoie",
+        "Bientôt disparaîtra,",
+        "D\u0027une éternelle joie",
+        "Ton Dieu te comblera."
+      ]
+    }
+  ]
+}

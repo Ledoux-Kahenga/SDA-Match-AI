@@ -1,0 +1,51 @@
+{
+  "number": "619",
+  "title": "Lead On, O King Eternal",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lead on, O King eternal,",
+        "The day of march has come;",
+        "Henceforth in fields of conquest",
+        "Thy tents shall be our home.",
+        "Through days of preparation",
+        "Thy grace has made us strong;",
+        "And now, O King eternal,",
+        "We lift our battle song."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lead on, O King eternal,",
+        "Till sin\u0027s fierce war shall cease,",
+        "And holiness shall whisper",
+        "The sweet amen of peace.",
+        "For not with swords loud clashing,",
+        "Nor roll of stirring drums;",
+        "With deeds of love and mercy",
+        "The heavenly kingdom comes."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lead on, O King eternal,",
+        "We follow, not with fears,",
+        "For gladness breaks like morning",
+        "Where\u0027er Thy face appears.",
+        "Thy cross is lifted o\u0027er us,",
+        "We journey in its light;",
+        "The crown awaits the conquest;",
+        "Lead on, O God of might."
+      ]
+    }
+  ]
+}

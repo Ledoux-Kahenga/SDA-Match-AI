@@ -1,0 +1,61 @@
+{
+  "number": "390",
+  "title": "We Love Thy Sabbath, Lord",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We love Thy Sabbath, Lord,",
+        "And worship at Thy will;",
+        "Oh may these hours sweet peace afford",
+        "And deeper faith instill."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thine angels sang for joy",
+        "Creation\u0027s work to see;",
+        "We too, this day, would raise our hearts",
+        "In grateful praise to Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Praise for Thy wondrous love,",
+        "That sealed this sacred day,",
+        "A sign that all may understand",
+        "We own Thy sovereign sway."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O great Creator King,",
+        "Through Thy redeeming grace,",
+        "Renew and sanctify our hearts",
+        "That we may see Thy face."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "And with the white-robed throng,",
+        "Upon Mount Sion be,",
+        "And joyful sing our Sabbath song",
+        "Through all eternity."
+      ]
+    }
+  ]
+}

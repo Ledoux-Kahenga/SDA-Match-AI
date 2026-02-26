@@ -1,0 +1,61 @@
+{
+  "number": "267",
+  "title": "Spirit Divine",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Spirit divine, attend our prayers,",
+        "And make this house Thy home;",
+        "Descend with all Thy gracious powers,",
+        "O come, great Spirit, come!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Come as the light; to us reveal",
+        "Our emptiness and woe,",
+        "And lead us in those paths of life",
+        "Where-on the righteous go."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Come as the fire, and purge our hearts",
+        "Like sacrificial flame;",
+        "Let our whole soul an off\u0027ring be",
+        "To our Redeemer\u0027s name."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Come as the dove, and spread Thy wings,",
+        "The wings of peaceful love;",
+        "And let Thy church on earth become",
+        "Blest as the church above."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Spirit divine, attend our prayers,",
+        "Make a lost world Thy home;",
+        "Descend with all Thy gracious powers,",
+        "O come, great Spirit, come!"
+      ]
+    }
+  ]
+}

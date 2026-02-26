@@ -1,0 +1,72 @@
+{
+  "number": "157",
+  "title": "Bénissons Dieu...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Bénissons Dieu par nos cantiques",
+        "Exaltons-le d\u0027un même coeur.",
+        "Chantons ses exploits magnifiques,",
+        "Son grand amour, son bras vainqueur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Louons, chantons",
+        "Louons le grand nom du Seigneur",
+        "Louons, chantons",
+        "Louons notre Dieu rédempteur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est sa main qui nous a fait naître;",
+        "Nous sommes son peuple à jamais,",
+        "Le troupeau que lui seul doit paître",
+        "Et qu\u0027il comble de ses bienfaits."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ensemble donnons gloire au Père",
+        "Qui des cieux nous a visités,",
+        "Au Sauveur qui sur le Calvaire,",
+        "Par son sang nous a rachetés."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que les accents de notre joie",
+        "Fassent tressaillir le saint lieu!",
+        "Qu\u0027en ce jour le monde nous voie",
+        "Nous égayer en notre Dieu!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Reçois, ô Dieu! notre humble hommage;",
+        "Reste à jamais notre secours.",
+        "Ton amour dure d\u0027âge en âge;",
+        "Ta bonté subsiste à toujours."
+      ]
+    }
+  ]
+}

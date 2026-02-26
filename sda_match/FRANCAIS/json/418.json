@@ -1,0 +1,50 @@
+{
+  "number": "418",
+  "title": "Le soleil vers son déclin",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le soleil vers son déclin",
+        "Marche à pas rapides;",
+        "Et l\u0027étoile luit enfin",
+        "Dans les cieux limpides."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Rêves, plaisirs enfiévrés",
+        "En vain nous enflamment;",
+        "Seuls les labeurs achevés",
+        "Donnent paix à l\u0027âme."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu veut que le travailleur",
+        "Goûte un doux relâche,",
+        "Pour qu\u0027il puisse de bon coeur",
+        "Retrouver sa tâche."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Des clochers descend, le soir,",
+        "Une voix lointaine :",
+        "Gratitude et bon espoir,",
+        "Paix et foi sereine!"
+      ]
+    }
+  ]
+}

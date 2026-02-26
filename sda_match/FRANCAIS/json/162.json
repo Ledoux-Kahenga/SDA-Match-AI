@@ -1,0 +1,39 @@
+{
+  "number": "162",
+  "title": "Nous sommes au Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nous sommes au Seigneur et non point à nous-mêmes;",
+        "Pour la vie et la mort, nous sommes au Seigneur.",
+        "C\u0027est pour l\u0027éternité, Jésus, que tu nous aimes;",
+        "Ta croix nous a rendu la paix et le bonheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous sommes au Seigneur. Ah! vivons pour sa gloire",
+        "Et mourons au péché, saints héritiers du ciel!",
+        "Saisissons chaque jour les fruits de la victoire",
+        "Et reposons en paix dans son sein paternel."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nous sommes au Seigneur. Au fort de la détresse",
+        "Le coeur de ses enfants peut s\u0027assurer en lui.",
+        "À l\u0027heure du combat, au jour de l\u0027allégresse,",
+        "Partout sur mon sentier son amour a relui."
+      ]
+    }
+  ]
+}

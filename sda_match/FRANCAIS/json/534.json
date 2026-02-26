@@ -1,0 +1,60 @@
+{
+  "number": "534",
+  "title": "Messagers du grand Roi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Messagers du grand Roi,",
+        "Proclamons avec foi",
+        "La joyeuse nouvelle",
+        "De la vie éternelle,",
+        "Annonçons au pécheur",
+        "L\u0027amour du Dieu Sauveur,",
+        "Montrons la croix du Rédempteur!",
+        "Ambassadeurs de Jésus-Christ,",
+        "Par la puissance de l\u0027Esprit,",
+        "Offrez la paix de Dieu, publiez le salut",
+        "Au monde rebelle et perdu!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vous parlerez pour moi,",
+        "Tel est l\u0027ordre du Roi;",
+        "Avec joie et courage",
+        "Délivrons son message :",
+        "Pécheurs, repentez-vous,",
+        "Dieu vous appelle tous,",
+        "Tombez, tombez à ses genoux!",
+        "Ambassadeurs de Jésus-Christ,",
+        "Par la puissance de l\u0027Esprit,",
+        "Offrez la paix de Dieu, publiez le salut",
+        "Au monde rebelle et perdu!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Écoute notre voix,",
+        "Pécheur, viens à la croix,",
+        "Et là, dans la poussière,",
+        "Dis à Dieu ta misère.",
+        "Jésus te recevra,",
+        "Le sang de Golgotha,",
+        "Le sang de Christ te lavera.",
+        "Et racheté de Jésus-Christ,",
+        "Par la puissance de l\u0027Esprit,",
+        "Tu diras: Gloire à Dieu, j\u0027étais mort et perdu,",
+        "Il m\u0027a donné son grand salut!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "330",
+  "title": "À toi, mon Dieu, je m\u0027abandonne",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi, mon Dieu, je m\u0027abandonne,",
+        "Oh! fais de moi ce que tu veux :",
+        "De l\u0027argile que je te donne,",
+        "Fais un diamant précieux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Prends, Seigneur, prends toute ma vie,",
+        "À toi seul, je veux obéir.",
+        "Par l\u0027Esprit qui me sanctifie,",
+        "Sur ton autel, je viens m\u0027offrir!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu connais ma grande faiblesse,",
+        "Mon impuissance à te servir,",
+        "S\u0027il le faut, que ta main me blesse,",
+        "Ton amour saura me guérir!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! ne m\u0027épargne ni la flamme,",
+        "Ni le ciseau, divin Sculpteur.",
+        "Que ton Esprit forme mon âme",
+        "À l\u0027image de son Sauveur!"
+      ]
+    }
+  ]
+}

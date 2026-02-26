@@ -1,0 +1,50 @@
+{
+  "number": "644",
+  "title": "O God, Whose Will Is Life and Good",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O God, whose will is life and good",
+        "For all of mortal breath:",
+        "Unite in bonds of servanthood",
+        "All those who strive with death."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Make strong their hands and hearts and wills",
+        "To drive disease afar,",
+        "To strive against the body\u0027s ills",
+        "And wage Your healing war."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "By healing of the sick and blind,",
+        "Christ\u0027s mercy they proclaim,",
+        "Make known the great physician\u0027s mind,",
+        "Affirm the Savior\u0027s name."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Before them set Your gracious will,",
+        "That they, with heart and soul,",
+        "To You may consecrate their skill",
+        "And make the sufferer whole."
+      ]
+    }
+  ]
+}

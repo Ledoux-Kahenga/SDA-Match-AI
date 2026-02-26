@@ -1,0 +1,51 @@
+{
+  "number": "603",
+  "title": "Christian, Seek Not Repose",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christian, seek not yet repose, Cast thy dreams of ease away;",
+        "Thou art in the midst of foes; Watch and pray!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Gird thy heavenly armor on, Wear it ever, night and day;",
+        "Ambushed lies the evil one; Watch and pray!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hear the victors who o\u0027ercame; Still they mark each warrior\u0027s way;",
+        "All with one sweet voice exclaim: \"Watch and pray!\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Hear, above all, hear thy Lord, Him thou lovest to obey;",
+        "Hide within thy heart His word; \"Watch and pray!\""
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Watch, as if on that alone Hung the issue of the day;",
+        "Pray that help may be sent down; Watch and pray!"
+      ]
+    }
+  ]
+}

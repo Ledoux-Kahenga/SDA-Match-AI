@@ -1,0 +1,50 @@
+{
+  "number": "655",
+  "title": "Happy the Home",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Happy the home when God is there,",
+        "And love fills every breast;",
+        "When one their wish, and one their prayer,",
+        "And one their heavenly rest."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Happy the home where Jesus\u0027 name",
+        "Is sweet to every ear;",
+        "Where children early speak His fame,",
+        "And parents hold Him dear."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Happy the home where prayer is heard,",
+        "And praise is wont to rise;",
+        "Where parents love the sacred Word",
+        "And all its wisdom prize."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, let us in our homes agree",
+        "This blessed peace to gain;",
+        "Unite our hearts in love to Thee,",
+        "And love to all will reign."
+      ]
+    }
+  ]
+}

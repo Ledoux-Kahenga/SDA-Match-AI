@@ -1,0 +1,61 @@
+{
+  "number": "527",
+  "title": "Quand le vol de la tempête ...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le vol de la tempête",
+        "Vient assombrir ton ciel bleu,",
+        "Au lieu de baisser la tête,",
+        "Compte les bienfaits de Dieu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Compte les bienfaits de Dieu,",
+        "Mets-les tous devant tes yeux,",
+        "Tu verras, en adorant,",
+        "Combien le nombre en est grand."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand sur la route glissante",
+        "Tu chancèles sous la croix,",
+        "Pense à cette main puissante",
+        "Qui t\u0027a béni tant de fois."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si tu perds dans le voyage",
+        "Plus d\u0027un cher et doux trésor,",
+        "Pense au divin héritage",
+        "Qui là-haut te reste encor."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bénis donc, bénis sans cesse",
+        "Ce Père qui chaque jour",
+        "Répand sur toi la richesse",
+        "De son merveilleux amour."
+      ]
+    }
+  ]
+}

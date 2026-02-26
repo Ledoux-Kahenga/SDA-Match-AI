@@ -1,0 +1,39 @@
+{
+  "number": "549",
+  "title": "Loving Shepherd of Thy Sheep",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Loving Shepherd of Thy sheep,",
+        "Keep Thy lamb, in safety keep;",
+        "Nothing can Thy power withstand;",
+        "None can pluck me from Thy hand."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Loving Shepherd, ever near,",
+        "Teach Thy lamb Thy voice to hear;",
+        "Suffer not my steps to stray",
+        "From the straight and narrow way."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Where Thou leadest I would go,",
+        "Walking in Thy steps below,",
+        "Till within the heavenly fold",
+        "I my Shepherd shall behold."
+      ]
+    }
+  ]
+}

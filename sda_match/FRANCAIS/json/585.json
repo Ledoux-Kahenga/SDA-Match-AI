@@ -1,0 +1,50 @@
+{
+  "number": "585",
+  "title": "Tinte, pièce blanche!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tinte, pièce blanche!",
+        "Tintez, petits sous!",
+        "Joyeuse avalanche,",
+        "Votre bruit est doux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Donnez, donnez   (bis)",
+        "Tous ces petits sous.",
+        "Pour les païens, donnez-les...",
+        "Jésus les veut tous."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Une longue file",
+        "D\u0027enfants en gaîté,",
+        "Met dans la sébile",
+        "Le don apporté."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Près de Dieu, son Père,",
+        "Celui qui souffrit,",
+        "Notre divin Frère,",
+        "Tendrement sourit."
+      ]
+    }
+  ]
+}

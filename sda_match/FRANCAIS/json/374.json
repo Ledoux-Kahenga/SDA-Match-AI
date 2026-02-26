@@ -1,0 +1,66 @@
+{
+  "number": "374",
+  "title": "Le ciel était voilé",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le ciel était voilé,",
+        "La route était obscure;",
+        "Voyageur désolé,",
+        "J\u0027errais à l\u0027aventure.",
+        "Chaque arbre du chemin",
+        "Était une menace,",
+        "Et la cherchais en vain",
+        "La porte de la Grâce! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Enfin, las et transi,",
+        "Je tombai sur la route",
+        "En disant : « C\u0027est ici",
+        "Que je mourrai, sans doute! »",
+        "Quand un rayon des cieux,",
+        "Pour moi perçant l\u0027espace,",
+        "Vint montrer à mes yeux",
+        "La porte de la Grâce! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais je doutais encor :",
+        "Se peut-il, ô merveille,",
+        "Que seule, quand tout dort,",
+        "La grâce toujours veille?",
+        "« Pitié! je vais mourir! »",
+        "Murmurai-je à voix basse.",
+        "Et je la vis s\u0027ouvrir,",
+        "La porte de la Grâce! (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et je vis, sur le seuil,",
+        "Debout dans la lumière,",
+        "Jésus! Quel doux accueil",
+        "Il fit à ma misère!",
+        "« Je t\u0027attendais; pourquoi,",
+        "Dit-il, pauvre âme lasse,",
+        "Viens-tu si tard? C\u0027est moi,",
+        "C\u0027est moi qui suis la Grâce! » (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "537",
+  "title": "He Leadeth Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "He leadeth me: O blessed thought!",
+        "O words with heavenly comfort fraught!",
+        "Whate\u0027er I do, where\u0027er I be,",
+        "Still \u0027tis God\u0027s hand that leadeth me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "He leadeth me, He leadeth me,",
+        "By His own hand He leadeth me;",
+        "His faithful follower I would be,",
+        "For by His hand He leadeth me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sometimes mid scenes of deepest gloom,",
+        "Sometimes where Eden\u0027s bowers bloom,",
+        "By waters still, o\u0027er troubled sea,",
+        "Still \u0027tis His hand that leadeth me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I would place my hand in Thine,",
+        "Nor ever murmur nor repine;",
+        "Content, whatever lot I see,",
+        "Since \u0027tis my God that leadeth me."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And when my task on earth is done,",
+        "When by Thy grace the victory\u0027s won,",
+        "E\u0027en death\u0027s cold wave I will not flee,",
+        "Since God through Jordan leadeth me."
+      ]
+    }
+  ]
+}

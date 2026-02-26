@@ -1,0 +1,72 @@
+{
+  "number": "025",
+  "title": "Gloire, gloire à l\u0027Éternel!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire, gloire à l\u0027Éternel!",
+        "Qu\u0027un cantique solennel (bis)",
+        "De nos coeurs monte à son trône!",
+        "Quand il crée, oh! Qu\u0027il est grand, (bis)",
+        "Qu\u0027il est juste en punissant!",
+        "Qu\u0027il est bon quand il pardonne!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il parle! ... et cet univers",
+        "Se lève aux puissants concerts (bis)",
+        "De sa parole vivante;",
+        "Et des astres radieux (bis)",
+        "Sa main jette dans les cieux",
+        "La poussière étincelante."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il accuse! ... et le pécheur",
+        "Devant cet accusateur (bis)",
+        "Sent sa profonde misère,",
+        "Et s\u0027écrie en son effroi : (bis)",
+        "\u0026quot;Montagnes, tombez sur moi,",
+        "Cachez-moi de sa colère. \u0026quot;"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Mais l\u0027âme à qui le Seigneur",
+        "S\u0027est donné pour Rédempteur, (bis)",
+        "Goûte une paix ineffable",
+        "Objet d\u0027un si grand amour, (bis)",
+        "Elle éprouve un si doux retour",
+        "Pour ce Sauveur adorable."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Dieu, que tes rachetés",
+        "Toujours chantent les bontés (bis)",
+        "De celui qui leur pardonne!",
+        "Gloire, gloire à l\u0027Éternel! (bis)",
+        "Ce cantique solennel",
+        "Montera jusqu\u0027à son trône.",
+        "\u003cimg src\u003d\"sounder.gif\" alt border\u003d\"0\" align WIDTH\u003d\"20\" HEIGHT\u003d\"19\"\u003e\u003c/a\u003e"
+      ]
+    }
+  ]
+}

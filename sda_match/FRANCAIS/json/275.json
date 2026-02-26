@@ -1,0 +1,51 @@
+{
+  "number": "275",
+  "title": "J\u0027avais fui la bergerie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027avais fui la bergerie",
+        "Et mon pasteur bienveillant.",
+        "Je suivais, dans ma folie,",
+        "Le chemin large et bruyant;",
+        "Mais abattue et meurtrie",
+        "Aux épines du chemin,",
+        "Mon âme mourait, flétrie",
+        "Comme une fleur au matin."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Brebis affolée, errante",
+        "J\u0027avais perdu tout bonheur,",
+        "Jésus vint, toute sanglante",
+        "Il me pressa sur son coeur.",
+        "Désormais si je veux vivre",
+        "Ici-bas, ô mon Sauveur!",
+        "C\u0027est pour t\u0027aimer et te suivre",
+        "À jamais, divin Pasteur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ami! Si ton coeur s\u0027agite",
+        "Ici-bas dans la douleur,",
+        "Et si ton âme palpite",
+        "Au seul espoir d\u0027un Sauveur;",
+        "N\u0027attends pas, Christ est le même,",
+        "Aujourd\u0027hui comme autrefois,",
+        "Espère en lui, car il t\u0027aime,",
+        "Il l\u0027a montré sur la croix."
+      ]
+    }
+  ]
+}

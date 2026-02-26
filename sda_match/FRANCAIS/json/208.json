@@ -1,0 +1,56 @@
+{
+  "number": "208",
+  "title": "Semons dès que brille l\u0027aurore",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Semons dès que brille l\u0027aurore",
+        "Semons dès que le soleil luit,",
+        "Pendant le jour semons encore,",
+        "Semons avant la sombre nuit...",
+        "Semons! Dieu seul peut faire éclore;",
+        "De lui seul attendons le fruit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ah! Répandons la divine semence.",
+        "Dans le succès comme dans le mépris.",
+        "Le jour se lève et la moisson s\u0027avance,",
+        "Et Dieu, là-haut, nous réserve le prix."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Semons sur le bord de la route,",
+        "Semons sur le terrain pierreux;",
+        "Semons dans le coeur où le doute",
+        "Semble étouffer la voix des cieux.",
+        "Semons!  Et, si l\u0027on vous écoute,",
+        "Parlons du Sauveur glorieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Semons lorsque, dans sa tristesse,",
+        "Notre coeur murmure : « À quoi bon? »",
+        "Répétons à tous la promesse",
+        "Et l\u0027Évangile du pardon.",
+        "Semons!  Bientôt, douce allégresse,",
+        "Luira le jour de la moisson."
+      ]
+    }
+  ]
+}

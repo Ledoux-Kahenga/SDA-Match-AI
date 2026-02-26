@@ -1,0 +1,39 @@
+{
+  "number": "028",
+  "title": "L\u0027Éternel est ma part",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027Éternel est ma part, mon salut, mon breuvage;",
+        "Il a fixé mon lot dans un bel héritage.",
+        "Ma langue, égaie-toi; réjouis-toi, mon coeur!",
+        "Entonne un chant d\u0027amour, Jésus est ton Sauveur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Rebelle, je vivais au milieu des rebelles;",
+        "Mais Jésus Jésus-Christ m\u0027a vu des voûtes éternelles;",
+        "Il a quitté les cieux pour sauver un pécheur!",
+        "Mon âme! égaie-toi, Jésus est ton Sauveur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il est bon de t\u0027avoir, Jésus, pour sacrifice,",
+        "Pour bouclier, pour roi, pour soleil, pour justice!",
+        "Quelle est douce, la paix dont tu remplis le coeur!",
+        "Mon âme! égaie-toi, Jésus est ton Sauveur."
+      ]
+    }
+  ]
+}

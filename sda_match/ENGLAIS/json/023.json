@@ -1,0 +1,51 @@
+{
+  "number": "023",
+  "title": "Now the Joyful Bells A-Ringing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Now the joyful bells a-ringing,",
+        "All ye mountains, of the Lord!",
+        "Lift our hearts like birds a winging,",
+        "All ye mountains, praise the Lord!",
+        "Now our festal season bringing",
+        "Kinsmen all to bide and board,",
+        "Sets our cheery voices singing:",
+        "All ye mountains, praise the Lord!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dear our home as dear none other;",
+        "Where the mountains praise the Lord!",
+        "Gladly here our care we smother;",
+        "Where the mountains praise the Lord!",
+        "Here we know that Christ our brother",
+        "Binds us all as by a cord:",
+        "He was born of Mary mother",
+        "Where the mountains praise the Lord!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cold the year, new whiteness wearing,",
+        "All ye mountains, praise the Lord!",
+        "Peace, good will to us abearing,",
+        "All ye mountains praise the Lord!",
+        "Now we all God\u0027s goodness sharing",
+        "Break the bread and sheath the sword:",
+        "Bright our hearts the signal flaring,",
+        "All ye mountains, praise the Lord!"
+      ]
+    }
+  ]
+}

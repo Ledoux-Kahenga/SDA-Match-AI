@@ -1,0 +1,50 @@
+{
+  "number": "426",
+  "title": "I Shall See the King",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I shall see the King Where the angels sing,",
+        "I shall see the King some day, In the better land,",
+        "On that golden strand,",
+        "And with Him shall ever stay."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "In His glory, I shall see the King,",
+        "And forever endless praises sing;",
+        "\u0027Twas on Calvary Jesus died for me;",
+        "I shall see the King someday."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In the land of song, In the glory throng,",
+        "Where there never comes a night,",
+        "With my Lord once slain I shall ever reign",
+        "In the glory land of light."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I shall see the King, All my tributes bring,",
+        "And shall look upon His face;",
+        "Then my song shall be How He ransomed me",
+        "And has kept me by His grace."
+      ]
+    }
+  ]
+}

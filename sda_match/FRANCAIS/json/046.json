@@ -1,0 +1,61 @@
+{
+  "number": "046",
+  "title": "Oui, je veux te bénir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, je veux te bénir et chanter ta clémence.",
+        "Hélas! Seigneur, je t\u0027avais irrité;",
+        "Mais tu m\u0027as d\u0027un regard rendu ta bienveillance,",
+        "En me lavant de mon iniquité. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le Dieu fort est ma paix, il est ma délivrance;",
+        "De mon esprit il bannit la frayeur;",
+        "Je veux donc en lui seul mettre ma confiance,",
+        "Et donner gloire à mon Libérateur. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Venez, enfants de Dieu! puisez, pleins d\u0027allégresse,",
+        "L\u0027eau du salut à la source des eaux;",
+        "Racontez les bienfaits, proclamez la promesse",
+        "De l\u0027Éternel qui guérit tous vos maux. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Nous te célébrerons, Seigneur, dans nos cantiques,",
+        "Nous qui savons jusqu\u0027où va ton amour;",
+        "Tu fais pour tes enfants des choses magnifiques;",
+        "Nous bénirons ton saint nom chaque jour. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire au Dieu trois fois saint, que l\u0027Église révère!",
+        "Oui, gloire au Père, au Fils, au Saint-Esprit!",
+        "Gloire à toi, cher Sauveur, dans les cieux, sur la terre!",
+        "Gloire à jamais, gloire à toi, Jésus-Christ! (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": "230",
+  "title": "All Glory, Laud, and Honor",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "All glory, laud, and honor,",
+        "To Thee, Redeemer, King,",
+        "To whom the lips of children",
+        "Made sweet hosannas ring.",
+        "Thou art the King of Israel,",
+        "Thou David\u0027s royal Son,",
+        "Who in the Lord\u0027s name comest,",
+        "The King and Blessed One."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The company of angels",
+        "Are praising Thee on high,",
+        "And we with all creation",
+        "In chorus make reply.",
+        "The people of the Hebrews",
+        "With psalms before Thee went;",
+        "Our prayer and praise and anthems",
+        "Before Thee we present."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To thee, before Thy passion,",
+        "They sang their hymns of praise;",
+        "To Thee, now high exalted,",
+        "Our melody we raise.",
+        "Thou didst accept their praises;",
+        "Accept the prayers we bring,",
+        "Who in all good delightest,",
+        "Thou good and gracious King."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "312",
+  "title": "Near the Cross",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, keep me near the cross;",
+        "There a precious fountain,",
+        "Free to all, a healing stream,",
+        "Flows from Calvary\u0027s mountain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "In the cross, in the cross,",
+        "Be my glory ever,",
+        "Till my raptured soul shall find",
+        "Rest beyond the river."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Near the cross, a trembling soul,",
+        "Love and mercy found me;",
+        "There the bright and morning star",
+        "Sheds its beams around me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Near the cross! O Lamb of God,",
+        "Bring its scenes before me;",
+        "Help me walk from day to day",
+        "With its shadow o\u0027er me."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Near the cross I\u0027ll watch and wait,",
+        "Hoping, trusting ever,",
+        "Till I reach the golden strand",
+        "Just beyond the river."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "number": "648",
+  "title": "Levons-nous",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Levons-nous, Jésus-Christ nous appelle",
+        "Au saint combat de la foi;",
+        "Satan possède la citadelle",
+        "Où doit régner notre Roi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Combattons pour notre Maître,",
+        "Luttons au nom du Dieu fort;",
+        "Par la foi nous pourrons être",
+        "Plus que vainqueurs de la mort (ter)",
+        "Par la foi nous pourrons être",
+        "Plus que vainqueurs de la mort."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "En tous lieux liniquité terrasse",
+        "Ceux qui meurent sans Jésus;",
+        "Brisons le lien qui les enlace,",
+        "Sauvons, sauvons les perdus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cherchons les âmes sans espérance",
+        "Qui ségarent dans la nuit;",
+        "Luttons, prions pour leur délivrance",
+        "Du mal, du péché maudit."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Déployons létendard invincible",
+        "De Jésus, le Roi de rois;",
+        "Triomphons de lennemi terrible,",
+        "Au nom du sang de la croix."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "268",
+  "title": "Holy Spirit, Light Divine",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Spirit, light divine,",
+        "Shine upon this heart of mine,",
+        "Chase the shades of night away,",
+        "Turn my darkness into day."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Spirit, power divine,",
+        "Cleanse this guilty heart of mine;",
+        "Long has sin, without control,",
+        "Held dominion o\u0027er my soul."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Ghost, with joy divine,",
+        "Cheer this saddened heart of mine,",
+        "Bid my many woes depart,",
+        "Heal my wounded, bleeding heart."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Spirit, all divine,",
+        "Dwell within this heart of mine,",
+        "Cast down every idol throne,",
+        "Reign supreme, and reign alone."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "588",
+  "title": "Lord of All Nations",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of all nations, grant me grace",
+        "To love all people, every race,",
+        "And in each person may I see",
+        "My kindred loved, redeemed by Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Break down the wall that would divide",
+        "Thy children, Lord, on every side.",
+        "My neighbor\u0027s good let me pursue;",
+        "Let Christian love bind warm and true."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Forgive me, Lord, where I have erred",
+        "By loveless act and thoughtless word.",
+        "Make me to see the wrong I do",
+        "Will crucify my Lord anew."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Give me Thy courage, Lord, to speak",
+        "Whenever strong oppress the weak.",
+        "Should I myself the victim be,",
+        "Help me forgive, remembering Thee."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "With Thine own love may I be filled",
+        "And by Thy Holy Spirit willed,",
+        "That all I touch, where\u0027er I be,",
+        "May be divinely touched by Thee."
+      ]
+    }
+  ]
+}

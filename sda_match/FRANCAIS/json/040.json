@@ -1,0 +1,50 @@
+{
+  "number": "040",
+  "title": "C\u0027est de toi, Père saint...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est de toi, Père saint, que j\u0027attends ma justice;",
+        "Sur tes compassions se repose mon coeur.",
+        "Tu voulus de tout temps nous être un Dieu propice,",
+        "Et tu nous destinais un parfait Rédempteur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Aux jours marqués par toi pour racheter mon âme,",
+        "Il s\u0027est anéanti, ce Sauveur éternel;",
+        "Né pauvre il vécut pauvre, et sur un bois infâme",
+        "Mourant, il m\u0027a rouvert les portes de ton ciel."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux qui connaissant sa profonde misère,",
+        "Sur ce divin Sauveur se repose avec foi!",
+        "Il reçoit son pardon; il trouve en toi son Père;",
+        "Il obtient ton Esprit pour pratiquer ta loi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Affermis donc, Seigneur! en toi ma confiance;",
+        "Que, par la foi, sur Christ mon oeil soit arrêté,",
+        "Et que ton Saint-Esprit scelle mon espérance,",
+        "En faisant abonder en moi la charité."
+      ]
+    }
+  ]
+}

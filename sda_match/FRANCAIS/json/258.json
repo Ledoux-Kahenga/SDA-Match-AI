@@ -1,0 +1,54 @@
+{
+  "number": "258",
+  "title": "Viens à Jésus, quand la souffrance...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à Jésus, quand la souffrance",
+        "Ou le remords troublent ton coeur;",
+        "Sans réserve et sans défiance,",
+        "Dis-lui ta faute et ta douleur",
+        "Nul ne peut aimer comme il t\u0027aime;",
+        "Ici-bas tout est passager;",
+        "Jésus seul est toujours le même,",
+        "Son amour ne saurait changer."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La grâce pour toi surabonde :",
+        "Voici Jésus, l\u0027Agneau de Dieu!",
+        "Il ôte le péché du monde,",
+        "Et répand la paix en tout lieu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour consoler le coeur des hommes,",
+        "Parmi nous il a demeuré;",
+        "Et dans l\u0027exil où tous nous sommes,",
+        "Il a souffert, il a pleuré."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027épreuve nous est salutaire,",
+        "Notre foi grandit sous nos pleurs :",
+        "Nous serons toujours sur la terre",
+        "Des étrangers, des voyageurs."
+      ]
+    }
+  ]
+}

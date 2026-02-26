@@ -1,0 +1,45 @@
+{
+  "number": "503",
+  "title": "Ô toi qui donnes la vie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô toi qui donnes la vie,",
+        "À tes pieds je veux m\u0027asseoir,",
+        "Comme s\u0027asseyait Marie",
+        "À l\u0027heure douce du soir.",
+        "Comme s\u0027asseyait Marie",
+        "À l\u0027heure douce du soir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mon être entier te réclame;",
+        "Tout n\u0027est que faiblesse en moi,",
+        "Viens te pencher sur mon âme,",
+        "Elle a tant besoin de toi!",
+        "Viens te pencher sur mon âme,",
+        "Elle a tant besoin de toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Maître, à tes pieds je m\u0027incline,",
+        "Je t\u0027appartiens sans retour,",
+        "Verse en moi ta paix divine,",
+        "Répands en moi ton amour!",
+        "Verse en moi ta paix divine,",
+        "Répands en moi ton amour!"
+      ]
+    }
+  ]
+}

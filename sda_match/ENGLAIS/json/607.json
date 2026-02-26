@@ -1,0 +1,58 @@
+{
+  "number": "607",
+  "title": "God of Grace and God of Glory",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "God of grace and God of glory,",
+        "On Thy people pour Thy power;",
+        "Now fulfill Thy church\u0027s story,",
+        "Bring her bud to glorious flower.",
+        "Grant us wisdom, grant us courage,",
+        "For the facing of this hour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lo, the hosts of evil round us",
+        "Scorn Thy Christ, assail His ways;",
+        "From the fears that long have bound us",
+        "Free our hearts to faith and praise.",
+        "Grant us wisdom, grant us courage,",
+        "For the facing of this hour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cure Thy children\u0027s warring madness,",
+        "Bend our pride to Thy control;",
+        "Shame our wanton selfish gladness",
+        "Rich in goods and poor in soul.",
+        "Grant us wisdom, grant us courage,",
+        "Lest we miss Thy kingdom\u0027s goal."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Set our feet on lofty places,",
+        "Gird our lives that they may be",
+        "Armored with all Christ-like graces",
+        "In the fight to set all free.",
+        "Grant us wisdom, grant us courage,",
+        "That we fail not man nor Thee."
+      ]
+    }
+  ]
+}

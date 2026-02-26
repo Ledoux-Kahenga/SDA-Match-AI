@@ -1,0 +1,61 @@
+{
+  "number": "291",
+  "title": "Je connais un guide...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je connais un guide infaillible",
+        "Qui, constamment, veille sur moi;",
+        "Sur ses pas je poursuis, paisible,",
+        "La sainte course de la foi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Conduit par toi, céleste guide,",
+        "Je me dirige vers les cieux;",
+        "Et mon sentier, sous ton égide,",
+        "Devient toujours plus radieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Parfois ma route est bien obscure,",
+        "Sans un seul rayon lumineux,",
+        "Mais quand mon pauvre coeur murmure,",
+        "Mon guide me soutient des cieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand au-dehors Satan m\u0027assaille,",
+        "Quand au-dedans tout est bien noir,",
+        "Mon guide, au fort de la bataille,",
+        "Me dit : « Mets en moi ton espoir! »"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi, tout au long de la route,",
+        "Hier, aujourd\u0027hui, jusqu\u0027à la fin,",
+        "Près du guide, je ne redoute",
+        "Ni pleurs, ni chute, ni chagrin."
+      ]
+    }
+  ]
+}

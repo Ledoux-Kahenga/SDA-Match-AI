@@ -1,0 +1,61 @@
+{
+  "number": "337",
+  "title": "Je veux, pécheur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux pécheur, sauvé par grâce",
+        "Exalter Jésus en ce jour,",
+        "De son sang dire l\u0027efficace",
+        "Chanter son ineffable amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Sur la croix, Christ a porté",
+        "Toute mon iniquité;",
+        "À lui je m\u0027abandonne enfin,",
+        "Pour être à ce Sauveur divin."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je cherchais, luttais avec larmes,",
+        "Je voulais vaincre, mais en vain;",
+        "Quand, lassé, je rendis les armes,",
+        "La paix brilla sur mon chemin."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sur moi posant sa main bénie,",
+        "Il me lava complètement.",
+        "Et mon âme trouva la vie.",
+        "Sa justice est mon vêtement."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le Prince de paix passe encore,",
+        "En cet instant, pour me bénir.",
+        "Et dans mon âme a lui l\u0027aurore",
+        "D\u0027un beau jour qui ne peut finir."
+      ]
+    }
+  ]
+}

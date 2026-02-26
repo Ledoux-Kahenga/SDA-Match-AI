@@ -1,0 +1,50 @@
+{
+  "number": "212",
+  "title": "Annonçons partout...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Annonçons partout le dernier Message",
+        "Du Seigneur Jésus revenant des cieux;",
+        "Dans le monde entier rendons témoignage",
+        "Au Roi saint et glorieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Annoncons partout la bonne nouvelle :",
+        "Jésus réunit tous ses rachetés;",
+        "Il vient leur donner la vie éternelle.",
+        "Oh!  Publions ses bontés."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Annonçons partout le dernier Message :",
+        "Le Seigneur Jésus vient sécher nos pleurs,",
+        "Briser les liens de notre esclavage,",
+        "Mettre un terme à nos douleurs."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Annonçons partout le dernier Message :",
+        "Bientôt nous verrons la sainte Cité.",
+        "Gloire à notre Dieu!  Chrétiens, bon courage!",
+        "Car voici l\u0027éternité."
+      ]
+    }
+  ]
+}

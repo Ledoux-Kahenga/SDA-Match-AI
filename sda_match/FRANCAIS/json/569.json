@@ -1,0 +1,49 @@
+{
+  "number": "569",
+  "title": "Mon Sauveur, c\u0027est par la foi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Sauveur, c\u0027est par la foi",
+        "Que je m\u0027approche de toi.",
+        "Quoi que m\u0027apporte demain,",
+        "Ô Jésus, tiens ma main!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oui, je te suivrai,  (bis)",
+        "Viens me diriger,",
+        "Jésus, bon Berger."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si mon oeil s\u0027appesantit,",
+        "Si mon pas se ralentit,",
+        "En comptant sur mon Sauveur,",
+        "Je prie avec ferveur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si l\u0027épreuve et le péché,",
+        "Pour un moment t\u0027ont caché,",
+        "Avec toi, je veux marcher,",
+        "Ô Jésus, sans broncher."
+      ]
+    }
+  ]
+}

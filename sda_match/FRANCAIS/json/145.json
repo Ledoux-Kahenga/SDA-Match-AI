@@ -1,0 +1,66 @@
+{
+  "number": "145",
+  "title": "Toi qui dans la nuit...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui dans la nuit de la vie",
+        "Es descendu pour nous chercher;",
+        "Toi dont la mort sainte et bénie",
+        "À la mort vint nous arracher;",
+        "Toi qui nous gardes sous ton aile",
+        "Et nous réchauffes sur ton coeur,",
+        "Vainqueur de notre âme rebelle,",
+        "Du monde entier rends-toi vainqueur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Réponds aux cris de ton Église;",
+        "Il en est temps, Seigneur! accours;",
+        "Fais briller l\u0027aurore promise",
+        "Et le soleil des derniers jours.",
+        "D\u0027apôtres suscite une armée,",
+        "Et que sur la terre et les mers,",
+        "La grande nouvelle semée",
+        "Fasse tressaillir l\u0027univers!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "La terre de ton sang baignée,",
+        "Seigneur, n\u0027est-elle pas à toi?",
+        "Parais, victime dédaignée!",
+        "Parais, et lui montre son Roi;",
+        "Son Roi, son Frère, son refuge,",
+        "Et dans la vie et dans la mort;",
+        "Son Maître ici, là-haut son Juge,",
+        "Au jour terrible du Dieu fort."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! dans nos coeurs gui te supplient",
+        "Mets plus de zèle, plus de foi;",
+        "Qu\u0027en t\u0027honorant ils s\u0027humilient,",
+        "Qu\u0027ils ne rendent gloire qu\u0027à toi!",
+        "En oeuvres change nos paroles,",
+        "En dévoûment change nos voeux :",
+        "Rends-nous chrétiens, et les idoles",
+        "Tomberont partout sous les cieux."
+      ]
+    }
+  ]
+}

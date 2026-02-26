@@ -1,0 +1,61 @@
+{
+  "number": "551",
+  "title": "Jésus! Jésus!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, Jésus, Jésus, Jésus,",
+        "Seul nom que mon coeur aime",
+        "Je voudrais ne prononcer plus",
+        "Qu\u0027un seul mot, ce nom même"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, Jésus, ce nom si beau",
+        "C\u0027est celui dont les anges,",
+        "Prosternés devant l\u0027agneau",
+        "Remplissent leurs louanges"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, c\u0027est le nom de celui",
+        "Qui descendit du Père,",
+        "Dont l\u0027amour sur la croix a lui,",
+        "En qui la terre espère."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, c\u0027est le nom du sauveur",
+        "Favorable à toute âme,",
+        "Et qu\u0027aujourd\u0027hui plus d\u0027un pécheur",
+        "De tout son coeur acclame."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, Jésus, Jésus, Jésus,",
+        "Bientôt mon coeur qui t\u0027aime,",
+        "Auprès de toi ne dira plus",
+        "Qu\u0027un seul mot, ton nom même."
+      ]
+    }
+  ]
+}

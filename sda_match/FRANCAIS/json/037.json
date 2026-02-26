@@ -1,0 +1,51 @@
+{
+  "number": "037",
+  "title": "Peuples, chantez un saint cantique",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Peuples, chantez un saint cantique",
+        "À l\u0027honneur du grand Dieu des cieux,",
+        "Qui, par sa force magnifique,",
+        "Est demeuré victorieux.",
+        "Son grand pouvoir s\u0027est fait connaître",
+        "ll est venu nous délivrer;",
+        "Sa jostice a daigné paraître",
+        "Aux yeux de tous pour nous sauver."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu de sa bonté secourable",
+        "A bien voulu se souvenir;",
+        "Selon sa promesse immuable,",
+        "ll veut son peuple maintenir.",
+        "Le salut que Dieu nous envoie",
+        "Jusqu\u0027au bout du monde s\u0027est vu :",
+        "Que donc d\u0027allegresse et de joie",
+        "L\u0027univers entier soit ému!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que les fleuves, dans les montagnes,",
+        "Élèvent leurs voix jusqu\u0027aux cieux,",
+        "Et que les plus hautes montagnes",
+        "I Répondent à leurs cris joyeux;",
+        "Car Dieu vient gouverner le monde",
+        "Selon le droit et l\u0027équité,",
+        "Et partout, d\u0027une main féconde,",
+        "Répandre la félicité."
+      ]
+    }
+  ]
+}

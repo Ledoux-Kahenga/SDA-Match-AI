@@ -1,0 +1,57 @@
+{
+  "number": "307",
+  "title": "En toi, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "En toi, Seigneur! j\u0027ai mis ma confiance. (bis)",
+        "Ton puissant secours",
+        "M\u0027assiste tous les jours;",
+        "Seul tu fais mon espérance.",
+        "En toi, Seigneur!",
+        "j\u0027ai mis ma confiance,",
+        "Et c\u0027est pour toujours.",
+        "En toi, Seigneur!",
+        "j\u0027ai mis ma confiance,",
+        "Et c\u0027est pour toujours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Comme un enfant regarde vers son père, (bis)",
+        "Moi, levant les yeux,",
+        "Je cherche un Père aux cieux",
+        "D\u0027où me vient force et lumière.",
+        "Comme un enfant,",
+        "je regarde à mon Père,",
+        "Paisible et joyeux.",
+        "Comme un enfant,",
+        "je regarde à mon Père,",
+        "Paisible et joyeux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Réponds, Seigneur! aux soupirs de mon âme. (bis)",
+        "Seul, tu peux remplir",
+        "Mes voeux et mon désir :",
+        "C\u0027est toi seul que je réclame.",
+        "Réponds, Seigneur!",
+        "aux soupirs de mon âme,",
+        "Et viens me bénir.",
+        "Réponds, Seigneur!",
+        "aux soupirs de mon âme,",
+        "Et viens me bénir."
+      ]
+    }
+  ]
+}

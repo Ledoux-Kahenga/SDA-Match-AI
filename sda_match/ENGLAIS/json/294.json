@@ -1,0 +1,50 @@
+{
+  "number": "294",
+  "title": "Power in the Blood",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Would you be free from the burden of sin?",
+        "There\u0027s pow\u0027r in the blood, pow\u0027r in the blood;",
+        "Would you o\u0027er evil a victory win?",
+        "There\u0027s wonderful power in the blood."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "There is pow\u0027r, pow\u0027r, wonder working pow\u0027r",
+        "In the blood of the Lamb;",
+        "There is pow\u0027r, pow\u0027r, wonder working pow\u0027r",
+        "In the precious blood of the Lamb."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Would be free from your passion and pride?",
+        "There\u0027s pow\u0027r in the blood, pow\u0027r in the blood;",
+        "Come for a cleansing to Calvary\u0027s tide?",
+        "There\u0027s wonderful power in the blood."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Would you do service for Jesus your King?",
+        "There\u0027s pow\u0027r in the blood, pow\u0027r in the blood;",
+        "Would you live daily His praises to sing?",
+        "There\u0027s wonderful power in the blood."
+      ]
+    }
+  ]
+}

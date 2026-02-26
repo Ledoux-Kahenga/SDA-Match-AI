@@ -1,0 +1,50 @@
+{
+  "number": "318",
+  "title": "Plus le mal est pressant...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Plus le mal est pressant, plus ma misère est grande,",
+        "Plus l\u0027abime est profond et béant sous mes pas,",
+        "Plus le péril extrême un prompt secours demande,",
+        "Plus je me réfugie, ô Jésus! dans tes bras."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Parmi tous les dangers, c\u0027est toi qui me rassures;",
+        "Contre tous les assauts, c\u0027est toi mon bouclier.",
+        "C\u0027est toi, si je faiblis, qui guéris mes blessures;",
+        "Pour pouvoir tout, sur toi je n\u0027ai qu\u0027à m\u0027appuyer."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027as associé, Jésus, à ta victoire;",
+        "Mets ta force en mon bras, mets ta flamme en mon coeur!",
+        "Oui, viens, par mon triomphe, ajouter à ta gloire,",
+        "Combattre par mes mains et me rendre vainqueur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tu me donnes toujours selon ma confiance;",
+        "Quand j\u0027ai tout demandé, n\u0027ai-je pas tout reçu?",
+        "Avec toi, tout triomphe est assuré d\u0027avance :",
+        "Quand on est sûr de vaincre, on a déjà vaincu."
+      ]
+    }
+  ]
+}

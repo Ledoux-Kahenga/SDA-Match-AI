@@ -1,0 +1,61 @@
+{
+  "number": "446",
+  "title": "Jésus soit avec vous",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus soit avec vous à jamais,",
+        "Vous guidant avec sagesse,",
+        "Vous entourant de tendresse,",
+        "Vous remplissant toujours de sa paix!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Avec vous toujours, avec vous!",
+        "Oui, qu\u0027il soit tous les jours avec vous!",
+        "Avec vous toujours, avec vous!",
+        "Jusqu\u0027au jour du dernier rendez-vous!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Avec vous au milieu du danger,",
+        "À l\u0027heure de la détresse,",
+        "Qu\u0027il soit votre forteresse,",
+        "Qu\u0027il soit toujours votre bon Berger!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Avec vous quand votre ciel est bleu,",
+        "Comme au jour de la tempête,",
+        "Que son coeur soit la retraite",
+        "Où vous retrouvez la paix de Dieu!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Enfin, dans le dernier des combats,",
+        "Pour échanger cette terre",
+        "Contre la maison du Père,",
+        "Que Jésus vous porte dans ses bras!"
+      ]
+    }
+  ]
+}

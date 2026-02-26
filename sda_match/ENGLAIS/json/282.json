@@ -1,0 +1,61 @@
+{
+  "number": "282",
+  "title": "I Hear Thy Welcome Voice",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I hear Thy welcome voice,",
+        "That calls me, Lord, to Thee;",
+        "For cleansing in Thy precious blood,",
+        "That flowed on Calvary."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I am coming, Lord!",
+        "Coming now to Thee!",
+        "Wash me, cleanse me, in the blood",
+        "That flowed on Calvary."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though coming weak and vile,",
+        "Thou dost my strength assure;",
+        "Thou dost my vileness fully cleanse,",
+        "Till spotless all, and pure."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis Jesus calls me on",
+        "To perfect faith and love,",
+        "To perfect hope, and peace, and trust,",
+        "For earth and heaven above."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "All hail, atoning blood!",
+        "All hail, redeeming grace!",
+        "All hail! the gift of Christ, our Lord,",
+        "Our Strength and Righteousness."
+      ]
+    }
+  ]
+}

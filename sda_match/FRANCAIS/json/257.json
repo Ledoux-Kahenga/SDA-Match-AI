@@ -1,0 +1,51 @@
+{
+  "number": "257",
+  "title": "Venez au Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Venez au Sauveur qui vous aime,",
+        "Venez, il a brisé vos fers.",
+        "Il veut vous recevoir lui-même,",
+        "Ses bras vous sont ouverts."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! Quel beau jour,",
+        "Sauveur fidèle,",
+        "Quand nous appuyant sur ton bras,",
+        "Dans la demeure paternelle",
+        "Nous porterons nos pas."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Venez, pécheurs, il vous appelle,",
+        "Le bonheur est dans son amour.",
+        "Ah! Donnez-lui ce coeur rebelle,",
+        "Donnez-le sans retour!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le temps fuit, l\u0027heure s\u0027écoule,",
+        "Qui sait si nous vivrons demain?",
+        "Jésus est ici dans la foule,",
+        "Ah! Saisissez sa main!"
+      ]
+    }
+  ]
+}

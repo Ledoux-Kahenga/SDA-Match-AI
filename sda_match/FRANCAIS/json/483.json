@@ -1,0 +1,61 @@
+{
+  "number": "483",
+  "title": "À toi mon Dieu, je me donne...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi mon Dieu, je me donne,",
+        "Je me donne tout entier.",
+        "Ton amour est ma couronne,",
+        "Ta force est mon bouclier."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je te donne mes journées,",
+        "Mes succès ou mes revers;",
+        "Je te donne mes années,",
+        "Mes printemps et mes hivers."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mes désirs, avec leurs flammes,",
+        "Que tu peux seul apaiser,",
+        "Et les rêves de mon âme,",
+        "Que tu peux réaliser."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Toutes les fleurs de ma route,",
+        "Viens les cueillir de ta main;",
+        "Tous mes pleurs, goutte après goutte,",
+        "Les recueillir dans ton sein."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la joie ou la souffrance,",
+        "Je veux te suivre en tout lieu;",
+        "Toute ma vie à l\u0027avance,",
+        "Je te l\u0027apporte, ô mon Dieu !"
+      ]
+    }
+  ]
+}

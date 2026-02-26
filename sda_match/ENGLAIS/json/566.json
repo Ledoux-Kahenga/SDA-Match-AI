@@ -1,0 +1,46 @@
+{
+  "number": "566",
+  "title": "Father, We Thank You",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Father, we thank You For the light that shines all the day;",
+        "For the bright sky You have given Most like Your heaven;",
+        "Father, we thank You."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Father, we thank You For the lamps that lighten the way;",
+        "For human skill\u0027s exploration Of Your creation;",
+        "Father, we thank You."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Father, we thank You For the friends who brighten our play;",
+        "For Your command to call others Sisters and brothers;",
+        "Father, we thank You."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Father, we thank You For Your love in Jesus today,",
+        "Giving us hope for tomorrow Through joy and sorrow;",
+        "Father, we thank You."
+      ]
+    }
+  ]
+}

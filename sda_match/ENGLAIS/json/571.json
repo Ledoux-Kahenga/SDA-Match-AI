@@ -1,0 +1,36 @@
+{
+  "number": "571",
+  "title": "What Does the Lord Require?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "What does the Lord require for praise and offering?",
+        "What sacrifice, desire or tribute bid you bring?",
+        "Do justly; Love mercy; Walk humbly with your God."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Rulers of men, give ear! Should you not justice show?",
+        "Will God your pleading hear, while crime and cruelty grow?",
+        "Do justly; Love mercy; Walk humbly with your God."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "How shall our life fulfill God\u0027s law so hard and high?",
+        "Let Christ endue our will with grace to fortify.",
+        "Then justly, in mercy we\u0027ll humbly walk with God."
+      ]
+    }
+  ]
+}

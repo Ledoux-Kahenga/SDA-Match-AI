@@ -1,0 +1,36 @@
+{
+  "number": "622",
+  "title": "Come, Come, Ye Saints",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, come, ye saints, no toil nor labor fear;",
+        "But with joy wend your way.",
+        "Though hard to you the journey may appear,",
+        "Grace shall be as your day.",
+        "We have a living Lord to guide,",
+        "And we can trust Him to provide;",
+        "Do this, and joy your hearts will swell:",
+        "All is well! All is well!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "We\u0027ll find the rest which God for us prepared,",
+        "When at last He will call;",
+        "Where none will come to hurt or make afraid,",
+        "He will reign over all.",
+        "We will make the air with music ring,",
+        "Shout praise to God our Lord and King:",
+        "O how we\u0027ll make the chorus swell:",
+        "All is well! All is well!"
+      ]
+    }
+  ]
+}

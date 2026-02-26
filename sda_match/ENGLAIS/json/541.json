@@ -1,0 +1,39 @@
+{
+  "number": "541",
+  "title": "Lord, Speak to Me ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, speak to me, that I may speak",
+        "In living echoes of Thy tone;",
+        "As Thou has sought, so let me seek",
+        "Thine erring children lost and lone."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O lead me, Lord, that I may lead",
+        "The wandering and the wavering feet;",
+        "O feed me, Lord, that I may feed",
+        "Thy hungering ones with manna sweet."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O strengthen me, that while I stand",
+        "Firm on the rock, and strong in Thee,",
+        "I may stretch out a loving land",
+        "To wrestlers with the troubled sea."
+      ]
+    }
+  ]
+}

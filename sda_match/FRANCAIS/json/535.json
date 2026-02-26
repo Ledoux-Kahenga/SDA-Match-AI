@@ -1,0 +1,73 @@
+{
+  "number": "535",
+  "title": "Seigneur, que la terre entière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, que la terre entière",
+        "S\u0027éveille à ta grande voix,",
+        "Et se lève à la lumière",
+        "Qui rayonne de ta croix  {2 fois"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "(2 fois)",
+        "Après la nuit vient l\u0027aurore:",
+        "Voici l\u0027heure du reveil.",
+        "Que tout âme, ô divin Soleil,",
+        "Te contemple et t\u0027adore!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ton sang lave notre crime",
+        "Et dissipe nos remords;",
+        "En mourrant, sainte victime,",
+        "Tu fais renaître les morts {2 fois"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Arrache à l\u0027enfer sa proie,",
+        "Tout-puissant Ressuscité!",
+        "Sème à pleines mains la joie",
+        "Sur ce monde dévasté       {2 fois"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que la source soit tarie",
+        "De vos pleurs, vous qui pleurez,",
+        "Par l\u0027espoir de la patrie",
+        "Où bientôt vous entrerez!  {2 fois"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Erreur, péché, nuit mortelle,",
+        "Fuyez dans le noir passé!",
+        "Pour moi, la vie éternelle",
+        "Par Jésus a commencé.     {2 fois"
+      ]
+    }
+  ]
+}

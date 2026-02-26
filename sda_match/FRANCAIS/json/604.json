@@ -1,0 +1,81 @@
+{
+  "number": "604",
+  "title": "Je m\u0027approche de toi...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je m\u0027approche de toi,",
+        "Source de vie;",
+        "Mon Sauveur et mon Roi,",
+        "Accepte-moi.",
+        "Viens et parle à mon coeur,",
+        "Ô voix bénie,",
+        "Esprit consolateur,",
+        "Parle, Seigneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Parle, Seigneur, (bis)",
+        "Fais silence en mon coeur,",
+        "Parle Seigneur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! garde dans ta paix",
+        "L\u0027âme meurtrie",
+        "Qui faiblit sous le faix",
+        "Aux jour mauvais.",
+        "Tiens-la bien près de toi,",
+        "Et fortifie",
+        "Sa vacillante foi,",
+        "Ô puissant Roi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Bien près de toi, (bis)",
+        "Garde-la, divin Roi,",
+        "Tout près de toi."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que dans ton grand amour",
+        "Je me confie,",
+        "Jusqu\u0027au glorieux jour",
+        "De ton retour.",
+        "Et que sur mon chemin,",
+        "Ainsi qu\u0027Élie,",
+        "J\u0027entende : « Ne crains rien,",
+        "Je tiens ta main. »"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "« Je tiens ta main, (bis)",
+        "Va, reprends ton chemin,",
+        "Va, ne crains rien. »"
+      ]
+    }
+  ]
+}

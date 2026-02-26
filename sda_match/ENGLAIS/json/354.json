@@ -1,0 +1,50 @@
+{
+  "number": "354",
+  "title": "Thy Love, O God",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Thy love, O God, has all mankind created,",
+        "And led Thy people to this present hour;",
+        "In Christ we see life\u0027s glory consummated;",
+        "Thy Spirit manifests His living power."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "From out the darkness of our hope\u0027s frustration,",
+        "From all the broken idols of our pride,",
+        "We turn to seek Thy truth\u0027s illumination,",
+        "And find Thy mercy waiting at our side."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In pity look upon Thy children\u0027s striving",
+        "For life and freedom, peace and brotherhood,",
+        "Till at the fullness of Thy truth arriving,",
+        "We find in Christ the crown of every good."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Inspire Thy church, mid earth\u0027s discordant voices,",
+        "To preach the gospel of her Lord above,",
+        "Until the day this warring world rejoices",
+        "To hear the mighty harmonies of love."
+      ]
+    }
+  ]
+}

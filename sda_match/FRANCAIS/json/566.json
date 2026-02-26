@@ -1,0 +1,54 @@
+{
+  "number": "566",
+  "title": "Me voici, jeune ouvrier",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Me voici, jeune ouvrier,",
+        "Seigneur, veux-tu m\u0027employer?",
+        "Je suis faible et sans talent,",
+        "Mais Jésus, je t\u0027aime tant!",
+        "Toute petite est ma main,",
+        "Mais son effort n\u0027est pas vain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ma voici, jeune ouvrier,",
+        "Seigneur, veux-tu m\u0027employer?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que j\u0027apprenne chaque jour",
+        "À lire au livre d\u0027amour.",
+        "Que je marche devant toi",
+        "En chantant: Gloire à mon Roi.",
+        "Oh! prends mes mains, prends mon coeur,",
+        "Et rends moi toujours vainqueur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Apprends-moi la charité,",
+        "La douceur, la sainteté.",
+        "Par ton Esprit bienfaisant",
+        "Sois en moi toujours présent.",
+        "Ô mon Maître, enseigne-moi",
+        "À bien travailler pour toi!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "number": "373",
+  "title": "Seeking the Lost",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seeking the lost, yes, kindly entreating",
+        "Wanderers on the mountain astray;",
+        "\"Come unto Me,\" His message repeating,",
+        "Words of the Master speaking today."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Going afar (going afar)",
+        "Upon the mountain (upon the mountain)",
+        "Bringing the wanderer back again, back again,",
+        "Into the fold (into the fold)",
+        "Of my Redeemer (of my Redeemer)",
+        "Jesus the Lamb for sinners slain, for sinners slain."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seeking the lost and pointing to Jesus",
+        "Souls that are weak and hearts that are sore,",
+        "Leading them forth in ways of salvation,",
+        "Showing the path to life evermore."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thus would I go on missions of mercy,",
+        "Following Christ from day unto day,",
+        "Cheering the faint and raising the fallen,",
+        "Pointing the lost to Jesus, the Way."
+      ]
+    }
+  ]
+}

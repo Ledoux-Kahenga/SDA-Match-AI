@@ -1,0 +1,54 @@
+{
+  "number": "023",
+  "title": "Seigneur, à ton regard...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, à ton regard de flamme",
+        "Rien n\u0027est couvert, rien n\u0027est caché;",
+        "Qu\u0027il pénètre au fond de notre âme,",
+        "Et qu\u0027il juge en nous le péché,",
+        "Qu\u0027il juge le péché!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sonde nos coeurs et nos pensées,",
+        "Nos plus intimes souvenirs,",
+        "Nos oeuvres présentes, passées",
+        "Sonde nos plus secrets désirs,",
+        "Nos plus secrets désirs."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027à la lumière tout paraisse",
+        "Pour que tout soit purifié,",
+        "Et qu\u0027en nous ton Esprit ne laisse",
+        "Rien qui ne soit sanctifié,",
+        "Vraiment sanctifié."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Alors brûlants d\u0027un nouveau zèle,",
+        "Seigneur nous pourrons t\u0027obéir.",
+        "Oh! Que la vie est grande et belle",
+        "Pour ceux qui veulent te servir,",
+        "Qui veulent te servir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "number": "538",
+  "title": "Guide Me, O Thou Great Jehovah",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Guide me, O thou great Jehovah,",
+        "Pilgrim through this barren land.",
+        "I am weak, but Thou art mighty;",
+        "Hold me with Thy powerful hand.",
+        "Bread of heaven, Bread of heaven,",
+        "Feed me till I want no more;",
+        "Feed me till I want no more."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Open now the crystal fountain,",
+        "Whence the healing stream doth flow;",
+        "Let the fire and cloudy pillar",
+        "Lead me all my journey through.",
+        "Strong Deliverer, strong Deliverer,",
+        "Be Thou still my strength and shield;",
+        "Be Thou still my strength and shield."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "When I tread the verge of Jordan,",
+        "Bid my anxious fears subside;",
+        "Death of death and hell\u0027s destruction,",
+        "Land me safe on Canaan\u0027s side.",
+        "Songs of praises, songs of praises,",
+        "I will ever give to Thee;",
+        "I will ever give to Thee."
+      ]
+    }
+  ]
+}

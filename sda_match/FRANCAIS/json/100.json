@@ -1,0 +1,63 @@
+{
+  "number": "100",
+  "title": "Lorsque dans ma souillure",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque dans ma souillure",
+        "Sans bonheur et sans paix,",
+        "Dans une voie impure,",
+        "Loin de Dieu je marchais,",
+        "Tout l\u0027amour du Calvaire",
+        "À moi s\u0027est révélé,",
+        "Terrassant l\u0027adversaire,",
+        "Brisant mon coeur souillé."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "L\u0027amour de Jésus m\u0027est doux,",
+        "Chaque jour il m\u0027est plus doux.",
+        "Amour qui me presse",
+        "D\u0027inviter sans cesse",
+        "Tous au divin rendez-vous."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Cet amour fort et tendre",
+        "De mon divin Sauveur,",
+        "Oh! Je le veux répandre",
+        "Partout avec ardeur,",
+        "Parmi tous ceux dont l\u0027âme",
+        "Lutte et soupire encor",
+        "Sous l\u0027esclavage infâme",
+        "Du péché, de la mort."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand la foi, l\u0027espérance",
+        "Passeront pour jamais,",
+        "De Christ, l\u0027amour immense",
+        "Nous remplira de paix.",
+        "Objets de sa tendresse,",
+        "Les phalanges d\u0027élus",
+        "Répéteront sans cesse",
+        "Tout l\u0027amour de Jésus."
+      ]
+    }
+  ]
+}

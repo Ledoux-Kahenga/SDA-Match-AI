@@ -1,0 +1,45 @@
+{
+  "number": "316",
+  "title": "Mon coeur joyeux",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon coeur joyeux, plein d\u0027espérance,",
+        "S\u0027élève à toi, mon Rédempteur!",
+        "Daigne écouter avec clémence",
+        "Un pauvre humain faible et pécheur.",
+        "En toi seul est ma confiance,",
+        "En toi seul est tout mon bonheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est vers ton ciel que, dans ma course,",
+        "Je vois aboutir tous mes pas.",
+        "De ton Esprit la vive source",
+        "Me rafraîchit quand je suis las",
+        "Et, dans le danger, ma ressource",
+        "Est dans la force de ton bras."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le jour, je suis sous ta lumière;",
+        "La nuit, je repose en ton sein;",
+        "Au matin, ton regard m\u0027éclaire",
+        "Et m\u0027ouvre un facile chemin :",
+        "Et chaque soir, ô mon bon Père!",
+        "Tu prépares mon lendemain."
+      ]
+    }
+  ]
+}

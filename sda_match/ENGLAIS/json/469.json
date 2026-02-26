@@ -1,0 +1,50 @@
+{
+  "number": "469",
+  "title": "Leaning on the Everlasting Arms",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "What a fellowship, what a joy divine,",
+        "Leaning on the everlasting arms;",
+        "What a blessedness, what a peace is mine,",
+        "Leaning on the everlasting arms."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Leaning, leaning,",
+        "Safe and secure from all alarms;",
+        "Leaning, leaning,",
+        "Leaning on the everlasting arms."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O how sweet to walk in this pilgrim way,",
+        "Leaning on the everlasting arms;",
+        "O how bright the path grows from day to day,",
+        "Leaning on the everlasting arms."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "What have I to dread, what have I to fear,",
+        "Leaning on the everlasting arms?",
+        "I have blessed peace with my Lord so near,",
+        "Leaning on the everlasting arms."
+      ]
+    }
+  ]
+}

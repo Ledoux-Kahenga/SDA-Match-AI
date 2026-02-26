@@ -1,0 +1,33 @@
+{
+  "number": "014",
+  "title": "Let Us Praise the Name of the Lord",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Let us praise the name of the Lord!",
+        "Give Him glory, Amen."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Amen, amen,",
+        "Amen, amen."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Go ye into all the world.",
+        "Alleluia, Amen."
+      ]
+    }
+  ]
+}

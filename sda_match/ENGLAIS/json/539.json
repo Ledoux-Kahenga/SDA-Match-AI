@@ -1,0 +1,50 @@
+{
+  "number": "539",
+  "title": "I Will Early Seek the Savior",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I will early seek the Savior,",
+        "I will learn of Him each day;",
+        "I will follow in His footsteps,",
+        "I will walk the narrow way."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "For He loves me, yes, He loves me,",
+        "Jesus loves me, this I know.",
+        "Jesus loves me, died to save me,",
+        "This is why I love Him so."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I will hasten where He bids me,",
+        "I am not too young to go",
+        "In the pathway where He leadeth,",
+        "Not too young His will to know."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "He is standing at the doorway",
+        "Of escape from every sin;",
+        "I will knock, for He has promised,",
+        "He will hear and let me in."
+      ]
+    }
+  ]
+}

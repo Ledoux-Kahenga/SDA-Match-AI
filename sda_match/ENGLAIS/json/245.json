@@ -1,0 +1,61 @@
+{
+  "number": "245",
+  "title": "More About Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "More about Jesus, I would know,",
+        "More of His grace to others show;",
+        "More of His saving fullness see,",
+        "More of His love who died for me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "More, more about Jesus,",
+        "More, more about Jesus;",
+        "More of His saving fullness see,",
+        "More of His love who died for me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "More about Jesus, let me learn,",
+        "More of His holy will discern;",
+        "Spirit of God, my teacher be,",
+        "Showing the things of Christ to me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "More about Jesus, in His word,",
+        "Holding communion with my Lord;",
+        "Hearing His voice in every line,",
+        "Making each faithful saying mine."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "More about Jesus, on His throne,",
+        "Riches in glory all His own;",
+        "More of His kingdom\u0027s sure increase,",
+        "More of His coming, Prince of Peace."
+      ]
+    }
+  ]
+}

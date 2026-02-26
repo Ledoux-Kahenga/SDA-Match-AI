@@ -1,0 +1,32 @@
+{
+  "number": "058",
+  "title": "De la divinité...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "De la divinité, plénitude ineffable!",
+        "De puissance et d\u0027amour, trésor inépuisable, inépuisable!",
+        "Gloire du ciel ! Gloire du ciel!",
+        "Emmanuel! Emmanuel!",
+        "À genoux, dans ta paix, ton Eglise chérie",
+        "T\u0027adore et s\u0027humilie. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Christ! Agneau de Dieu qui portas notre crime,",
+        "Sauveur compatissant, pure et sainte victime, sainte victime,",
+        "Dans la douleur, dans la douleur",
+        "Tu vins Seigneur, tu vins Seigneur!",
+        "À genoux, devant toi, ton Eglise ravie",
+        "T\u0027adore et s\u0027humilie. (bis)"
+      ]
+    }
+  ]
+}

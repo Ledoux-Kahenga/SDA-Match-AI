@@ -1,0 +1,55 @@
+{
+  "number": "093",
+  "title": "All Things Bright and Beautiful",
+  "verses": [
+    {
+      "order": 0,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "All things bright and beautiful",
+        "All creatures great and small",
+        "All things wise and wonderful",
+        "The Lord God made them all.",
+        "",
+        "Each little flow\u0027r that opens",
+        "Each little bird that sings",
+        "He made their glowing colours",
+        "He made their tiny wings."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The purple-headed mountain",
+        "The river running by",
+        "The sunset and the morning",
+        "That brighten up the sky."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The cold wind in the winter",
+        "The pleasant summer sun",
+        "The ripe fruits in the garden",
+        "He made them, every one."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "He gave us eyes to see them",
+        "And lips that we might tell",
+        "How great is God Almighty",
+        "Who has made all things well."
+      ]
+    }
+  ]
+}

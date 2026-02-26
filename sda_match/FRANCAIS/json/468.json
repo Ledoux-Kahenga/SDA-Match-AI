@@ -1,0 +1,60 @@
+{
+  "number": "468",
+  "title": "Maintes fois",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Maintes fois déjà ton âme",
+        "Repousssé l\u0027appel Divin :",
+        "«Ouvre donc», sa voix réclame,",
+        "«J\u0027ai frappé logntemps en vain.",
+        "Pourquoi chercher dans le monde",
+        "Le secret du vrai bonheur?",
+        "Car sa joie est peu profonde,",
+        "Ses attraits toujours trompeurs.",
+        "Car sa joie est peu profonde,",
+        "Ses attraits toujours trompeurs.»",
+        "Ouvre donc (ter) ton coeur à Jésus;",
+        "Tandis que la grâce t\u0027appelle,",
+        "Ouvre donc, ne tarde plus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, tu peur choisir, mon frère,",
+        "Un chemin facile, aisé,",
+        "Mais le sentier de lumière",
+        "Brille pour l\u0027éternité.",
+        "Pourquoi choisir ce qui passe,",
+        "Pourquoi tant de vanité?",
+        "Tu sais que ton coeur se lasse",
+        "Loin du Dieu de vérité.",
+        "Tu sais que ton coeur se lasse",
+        "Loin du Dieu de vérité."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Loin de Dieu, loin de sa face,",
+        "Tu  n\u0027obtiendras pas de paix,",
+        "Loin de Christ, loin de sa grâce,",
+        "Tu te perdras à jamais.",
+        "Bientôt, de sa main glacée,",
+        "La mort viendra te faucher,",
+        "Et ton âme délaissée",
+        "n\u0027entendra plus répéter :",
+        "Et ton âme délaissée",
+        "N\u0027entendra plus répéter :"
+      ]
+    }
+  ]
+}

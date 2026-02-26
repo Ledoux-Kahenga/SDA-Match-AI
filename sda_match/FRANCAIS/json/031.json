@@ -1,0 +1,70 @@
+{
+  "number": "031",
+  "title": "Jéhovah! Jéhovah!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jéhovah! Jéhovah!",
+        "Croire en toi, c\u0027est la vie.",
+        "Augmente-nous la foi.",
+        "Amen! Amen!",
+        "Ô Père, ô puissant Créateur!",
+        "Ô Jésus, clément Sauveur!",
+        "Esprit de lumière!",
+        "Que nos coeurs soient ton sanctuaire!",
+        "Alléluia! Alléluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jéhovah! Jéhovah!",
+        "Vivre en toi, c\u0027est la vie,",
+        "Vivre en toi, c\u0027est t\u0027aimer.",
+        "Amen! Amen!",
+        "Tu nous sauvas par ton amour;",
+        "Fais, Seigneur, fais qu\u0027à son tour",
+        "Notre âme affranchie",
+        "Par son amour te glorifie!",
+        "Alléluia! Alléluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jéhovah! Jéhovah!",
+        "T\u0027obéir, c\u0027est la vie.",
+        "Grave en nos coeurs ta loi.",
+        "Amen! Amen!",
+        "Fais qu\u0027en vrais citoyens des cieux,",
+        "Sobres, justes et pieux ;",
+        "Déjà sur la terre",
+        "Nous marchions tous à ta lumière!",
+        "Alléluia! Alléluia!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jéhovah! Jéhovah!",
+        "Espérer, c\u0027est la vie.",
+        "Notre espoir est en toi.",
+        "Amen! Amen!",
+        "Rends-nous, ô Dieu, plus que vainqueurs;",
+        "En toi s\u0027assurent nos coeurs,",
+        "Qu\u0027un jour, dans ta gloire,",
+        "Au ciel nous ayons la victoire!",
+        "Alléluia! Alléluia!"
+      ]
+    }
+  ]
+}

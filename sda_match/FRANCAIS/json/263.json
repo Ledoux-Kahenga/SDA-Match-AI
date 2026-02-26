@@ -1,0 +1,66 @@
+{
+  "number": "263",
+  "title": "Aujourdhui tu mappelles",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Aujourdhui tu mappelles,",
+        "Tu veux laver mon coeur;",
+        "Et mes pensées rebelles,",
+        "Tu veux changer, Seigneur.",
+        "Loin de ta bergerie",
+        "Jerrais dans le péché;",
+        "Pour me sauver la vie,",
+        "Jésus, tu mas cherché."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Aujourdhui ta grâce ouvre",
+        "La porte du salut",
+        "Tous ceux que ton sang couvre",
+        "Sont parmi tes élus.",
+        "Et le Père avec joie,",
+        "Pardonne au pauvre enfant,",
+        "Qui délaissant sa voie,",
+        "Vient à lui, repentant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, le Père mappelle,",
+        "Le Saint-Esprit descend,",
+        "Le ciel aujourdhui scelle",
+        "Le bonheur qui mattend.",
+        "Au portail de la grâce,",
+        "Nul ne sinformera",
+        "Si jai droit à ma place :",
+        "Jésus me recevra."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "La maison de mon Père,",
+        "Je ne puis men passer;",
+        "Il louvre à ma prière,",
+        "Sans jamais se lasser.",
+        "Jésus, cest lui la porte,",
+        "Me connaît par mon nom :",
+        "Si tout passe, qu\u0027importe!",
+        "Jai place en sa maison."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": "465",
+  "title": "I Heard the Voice of Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I heard the voice of Jesus say,",
+        "\"Come unto Me and rest;",
+        "Lay down, thou weary one, lay down",
+        "Thy head upon My breast.\"",
+        "I came to Jesus as I was,",
+        "Weary and worn and sad;",
+        "I found in Him a resting place,",
+        "And He has made me glad."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I heard the voice of Jesus say,",
+        "\"Behold, I freely give",
+        "The living water; thirsty one,",
+        "Stoop down and drink and live.\"",
+        "I came to Jesus, and I drank",
+        "Of that life giving stream;",
+        "My thirst was quench\u0027d, my soul revived,",
+        "And now I live in Him."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I heard the voice of Jesus say,",
+        "\"I am this dark world\u0027s light;",
+        "Look unto Me, thy morn shall rise,",
+        "And all thy day be bright.\"",
+        "I looked to Jesus, and I found",
+        "In Him my star, my sun;",
+        "And in that light of  life I\u0027ll walk,",
+        "Till trav\u0027ling  days are done."
+      ]
+    }
+  ]
+}

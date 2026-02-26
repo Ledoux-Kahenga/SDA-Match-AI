@@ -1,0 +1,61 @@
+{
+  "number": "590",
+  "title": "Réveillez-vous fleurettes",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Réveillez-vous fleurettes,",
+        "La neige a disparu;",
+        "Souriez, pâquerettes,",
+        "Le printemps est venu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Semblables aux fleurettes,",
+        "Filles, garçons, à l\u0027unisson,",
+        "Comme les vives alouettes,",
+        "Faisons retentir notre chanson."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Réveillez-vous, fleurettes,",
+        "Anémones des bois,",
+        "Tandis que les fauvettes",
+        "Nous charment de leur voix."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Réveillez-vous, fleurettes,",
+        "Le grand ciel est tout bleu;",
+        "Agitez vos clochettes,",
+        "Et prenez part au jeu."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Avec la terre entière",
+        "Célébrant ta bonté,",
+        "Que par nous, divin Père,",
+        "Ton nom soit exalté."
+      ]
+    }
+  ]
+}

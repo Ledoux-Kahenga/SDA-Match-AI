@@ -1,0 +1,55 @@
+{
+  "number": "259",
+  "title": "Viens au Père",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens au Père qui tappelle,",
+        "Oh! reviens à la maison!",
+        "Voici, lheure est solennelle,",
+        "Où Dieu toffre son pardon.",
+        "Choeur",
+        "Aujourdhui, viens à lui!",
+        "Ah! pourquoi tarderais-tu?",
+        "Aujourdhui, viens à lui!",
+        "Viens, reçois son grand salut!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Trop longtemps, dans la misère,",
+        "Tu vécus sans vrai bonheur.",
+        "Se peut-il que tu préfères",
+        "Fuir encor loin du Sauveur?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! ton âme est angoissé,",
+        "En vain tu cherchas la paix;",
+        "Par sa croix qui fut dressée,",
+        "Christ la donne et pour jamais."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À Jésus dis ta souffrance,",
+        "Parle-lui de ton péché,",
+        "Mets en lui ton espérance,",
+        "Car en lui Dieu ta cherché."
+      ]
+    }
+  ]
+}

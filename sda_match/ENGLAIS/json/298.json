@@ -1,0 +1,66 @@
+{
+  "number": "298",
+  "title": "I Lay My Sins on Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I lay my sins on Jesus,",
+        "The spotless Lamb of God;",
+        "He bears them all, and frees us",
+        "From the accursed load,",
+        "From the accursed load."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I bring my guilt to Jesus,",
+        "To wash my crimson stains",
+        "White in His blood most precious,",
+        "Till not a stain remains,",
+        "Till not a stain remains."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I lay my wants on Jesus,",
+        "All fullness dwells in Him;",
+        "He healeth my diseases,",
+        "He doth my soul redeem,",
+        "He doth my soul redeem."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I long to be like Jesus,",
+        "Meek loving, lowly, mild;",
+        "I long to be like Jesus,",
+        "The Father\u0027s holy child,",
+        "The Father\u0027s holy child."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "I long to be with Jesus",
+        "Amid the heav\u0027nly throng,",
+        "To sing with them His praises,",
+        "And learn the angels\u0027song,",
+        "And learn the angels\u0027song."
+      ]
+    }
+  ]
+}

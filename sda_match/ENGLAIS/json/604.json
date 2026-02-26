@@ -1,0 +1,50 @@
+{
+  "number": "604",
+  "title": "We Know Not the Hour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We know not the hour of the Master\u0027s appearing;",
+        "Yet signs all foretell that the moment is nearing",
+        "When He shall return \u0027tis a promise most cheering",
+        "But we know not the hour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "He will come (He will come), let us watch and be ready;",
+        "He will come (He will come), hallelujah! hallelujah!",
+        "He will come in the clouds of His Father\u0027s bright glory--",
+        "But we know not the hour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s light for the wise who are seeking salvation;",
+        "There\u0027s truth in the book of the Lord\u0027s revelation;",
+        "Each prophecy points to the great comsummation",
+        "But we know not the hour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We\u0027ll watch and we\u0027ll pray, with our lamps trimmed and burning;",
+        "We\u0027ll work and we\u0027ll wait till the Master\u0027s returning;",
+        "We\u0027ll sing and rejoice, every omen discerning",
+        "But we know not the hour."
+      ]
+    }
+  ]
+}

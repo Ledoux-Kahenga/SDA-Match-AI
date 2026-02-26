@@ -1,0 +1,50 @@
+{
+  "number": "186",
+  "title": "Moment si doux de la prière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Moment si doux de la prière,",
+        "Où Dieu, m\u0027élevant jusqu\u0027à lui,",
+        "Se révèle à moi comme un Père,",
+        "Comme un Sauveur, comme un appui."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh ! oui, je t\u0027aime, heure bénie,",
+        "Je te désire avec ardeur,",
+        "Car déjà souvent dans la vie,",
+        "Tu m\u0027as sauvé du tentateur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Doux moment de paix, heure sainte",
+        "Où, sur les ailes de la foi,",
+        "Mon caeur s\u0027élève sans contrainte,",
+        "Je ne saurais vivre sans toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sois donc toujours toute ma joie,",
+        "Tout mon refuge et mon secours,",
+        "Et que jamais Dieu ne me voie",
+        "Passer sans toi l\u0027un de mes jours!"
+      ]
+    }
+  ]
+}

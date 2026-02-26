@@ -1,0 +1,47 @@
+{
+  "number": "172",
+  "title": "The Strife Is O\u0027er",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Alleluia, alleluia, alleluia!",
+        "The strife is o\u0027er, the battle done;",
+        "Now is the victor\u0027s triumph won!",
+        "Now be the song of praise begun. Alleluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The pow\u0027rs of death have done their worst,",
+        "But Christ their legions has dispersed.",
+        "Let shouts of holy joy outburst. Alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The three sad days have quickly sped,",
+        "He rises glorious from the dead.",
+        "All glory to our risen head! Alleluia!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, by the stripes which wounded You,",
+        "From death\u0027s sting free Your servants too,",
+        "That we may live and sing to You. Alleluia!"
+      ]
+    }
+  ]
+}

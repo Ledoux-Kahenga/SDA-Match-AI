@@ -1,0 +1,58 @@
+{
+  "number": "294",
+  "title": "Doué du langage des anges...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Doué du langage des anges,",
+        "En vain, Seigneur, de tes louanges",
+        "Je remplirais tout l\u0027univers;",
+        "Sans amour, ma gloire n\u0027égale",
+        "Que la gloire de la cymbale",
+        "Qui dun vain bruit frappe les airs. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand je sonderais les abîmes",
+        "Des mystères les plus sublimes;",
+        "Quand je lirais dans l\u0027avenir",
+        "Sans amour, ma science est vaine,",
+        "Comme le songe dont à peine",
+        "Il reste un léger souvenir. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand mes mains de mon héritage",
+        "Aux pauvres feraient le partage,",
+        "Quand même, pour le nom chrétien",
+        "Bravant les croix les plus infâmes,",
+        "Je livrerais mon corps aux flammes,",
+        "Si je n\u0027aime, je ne suis rien. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ils cesseront, les saints oracles,",
+        "Le don des langues, les miracles;",
+        "La science aura son déclin :",
+        "L\u0027amour, la charité divine,",
+        "Éternelle en son origine,",
+        "Jamais ne connaîtra de fin. (bis)"
+      ]
+    }
+  ]
+}

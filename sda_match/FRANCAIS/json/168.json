@@ -1,0 +1,48 @@
+{
+  "number": "168",
+  "title": "Peuple chrétien, c\u0027est le jour...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Peuple chrétien, c\u0027est le jour du Seigneur;",
+        "Lève les yeux, laisse-là ton labeur;",
+        "Sourd à la voix du plaisir qui t\u0027appelle,",
+        "Viens t\u0027abreuver à la source éternelle!",
+        "Assemblons-nous dans le saint lieu, (bis)",
+        "Pour donner gloire à notre Dieu :",
+        "Gloire à Dieu! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Après la halte, un vaillant pèlerin",
+        "D\u0027un pas plus sûr se remet en chemin;",
+        "Ainsi bientôt, pleins d\u0027un nouveau courage,",
+        "Nous reprendrons le bâton de voyage,",
+        "Mais aujourd\u0027hui, dans le saint lieu, (bis)",
+        "Nous donnons gloire à notre Dieu :",
+        "Gloire à Dieu! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour de foi, d\u0027espérance et d\u0027amour,",
+        "Nos chants joyeux salûront ton retour,",
+        "En attendant le « sabbat qui nous reste »,",
+        "Le vrai repos dans la cité céleste,",
+        "Quand pour jamais, dans le saint lieu, (bis)",
+        "Nous rendrons gloire à notre Dieu :",
+        "Gloire à Dieu! (bis)"
+      ]
+    }
+  ]
+}

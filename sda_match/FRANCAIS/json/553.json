@@ -1,0 +1,72 @@
+{
+  "number": "553",
+  "title": "Bon Sauveur, Berger fidèle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Bon Sauveur, Berger fidèle,",
+        "Conduis-nous par ton amour;",
+        "Et de ta main paternelle",
+        "Nourris-nous au jour le jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Béni sois-tu, tendre Maître,",
+        "Jésus, nous sommes à toi,",
+        "À toi seul nous voulons être,",
+        "Béni sois-tu, notre Roi"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans tes riches pâturages",
+        "Apprends-nous à te chercher;",
+        "Que sous tes divins ombrages",
+        "Nous sachions toujours marcher."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui nous reçus par grâce,",
+        "Bien que faibles et pécheurs,",
+        "Par ta puissance efficace",
+        "Purifie encor nos coeurs."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, nous voulons te plaire,",
+        "T\u0027obéir, garder ta loi :",
+        "Oh! pour cela daigne faire",
+        "Que nous vivions par la foi."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Bon Sauveur, Berger fidèle,",
+        "Pour que nous suivions tes pas,",
+        "Remplis-nous d\u0027un nouveau zèle",
+        "Et porte-nous dans tes bras."
+      ]
+    }
+  ]
+}

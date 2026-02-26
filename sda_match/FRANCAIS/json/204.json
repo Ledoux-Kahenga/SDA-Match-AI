@@ -1,0 +1,52 @@
+{
+  "number": "204",
+  "title": "Des pays de l\u0027aurore...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Des pays de l\u0027aurore",
+        "Aux plaines du couchant,",
+        "Partout où l\u0027homme adore",
+        "S\u0027élève un cri touchant;",
+        "C\u0027est la clameur immense",
+        "Des peuples à genoux :",
+        "« N\u0027est-il pas de clémence,",
+        "Point de grâce pour nous? »",
+        "En vain dans sa détresse,",
+        "L\u0027homme sous tous les cieux,",
+        "Fait et détruit sans cesse",
+        "Des temples pour ses dieux;",
+        "Toute prière est vaine;",
+        "Tous ces dieux sont mortels,",
+        "Et tu meurs, foule humaine,",
+        "Au pied de tes autels!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O vous à qui le Père",
+        "Par Christ s\u0027est révélé,",
+        "Pour qui, sur le calvaire,",
+        "L\u0027Agneau fut immolé!",
+        "C\u0027est vous, c\u0027est vous qu\u0027appelle",
+        "Le cri des malheureux,",
+        "Car la bonne nouvelle,",
+        "Elle est aussi pour eux.",
+        "À toute âme flétrie,",
+        "À tout coeur désolé,",
+        "Parlez de la patrie",
+        "Dont il est exilé!",
+        "Dites-leur : « Crois, espère! »",
+        "Et, leur prenant la main,",
+        "Conduisez-les au Père",
+        "Par Christ, le seul chemin!"
+      ]
+    }
+  ]
+}

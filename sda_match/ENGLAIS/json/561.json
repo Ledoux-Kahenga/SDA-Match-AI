@@ -1,0 +1,50 @@
+{
+  "number": "561",
+  "title": "We Plow the Fields",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We plow the fields, and scatter The good seed on the land,",
+        "But it is fed and watered By God\u0027s almighty hand.",
+        "He sends the snow in winter, The warmth to swell the grain,",
+        "The breezes and the sunshine, And soft refreshing rain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "All good gifts around us",
+        "Are sent from heaven above;",
+        "Then thank the Lord, O thank the Lord",
+        "For all His love."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He only is the Maker Of all things near and far;",
+        "He paints the wayside flower, He lights the evening star.",
+        "The winds and waves obey Him, By Him the birds are fed;",
+        "Much more, to us His children, He gives our daily bread."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We thank Thee then, O Father, For all things bright and good,",
+        "The seed-time and the harvest, Our life, our health, and food.",
+        "Accept the gifts we to offer For all Thy love imparts,",
+        "And, what Thou most desirest, Our humble, thankful hearts."
+      ]
+    }
+  ]
+}

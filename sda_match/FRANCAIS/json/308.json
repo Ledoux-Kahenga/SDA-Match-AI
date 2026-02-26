@@ -1,0 +1,58 @@
+{
+  "number": "308",
+  "title": "Éternel Dieu, mon Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Éternel Dieu, mon Sauveur et mon Père,",
+        "Je te bénis, je t\u0027adore à genoux.",
+        "Quand mes péchés attiraient ta colère,",
+        "Ton grand amour détourna ton courroux.",
+        "Quand mes péchés attiraient ta colère,",
+        "Ton grand amour détourna ton courroux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne crains point; j\u0027ai cette confiance",
+        "Que mon salut, c\u0027est toi-même, ô mon Dieu!",
+        "L\u0027hymne joyeux de ma reconnaissance",
+        "S\u0027élève à toi jusque dans le saint lieu.",
+        "L\u0027hymne joyeux de ma reconnaissance",
+        "S\u0027élève à toi jusque dans le saint lieu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Venez puiser aux sources de sa grâce,",
+        "Coeurs altérés de justice et de paix;",
+        "Là, le péché disparaît et s\u0027efface",
+        "C\u0027est le pardon, c\u0027est la vie à jamais.",
+        "Là, le péché disparaît et s\u0027efface",
+        "C\u0027est le pardon, c\u0027est la vie à jamais."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Louez son nom, célébrez sa mémoire;",
+        "Car il est grand, le Dieu qui nous sauva.",
+        "Dites partout sa clémence et sa gloire;",
+        "Magnifiez le Seigneur Jéhovah!",
+        "Dites partout sa clémence et sa gloire;",
+        "Magnifiez le Seigneur Jéhovah!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "117",
+  "title": "Or, vers minuit...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Or, vers minuit se fit entendre",
+        "Un cri disant : « Voici l\u0027Époux! »",
+        "C\u0027est Jésus, voyez-le descendre!",
+        "Autour de lui rallions-nous."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Que l\u0027Église aujourd\u0027hui s\u0027apprête",
+        "Pour l\u0027heure de ce rendez-vous,",
+        "C\u0027est la veille d\u0027un jour de fête :",
+        "Voici l\u0027Époux, voici l\u0027Époux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ce cri, Seigneur! à nos oreilles",
+        "Retentit souvent de nos jours;",
+        "Tu viendras terminer nos veilles",
+        "Et nous délivrer à toujours."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cette espérance glorieuse",
+        "Ranime nos coeurs abattus.",
+        "Oh! quelle perspective heureuse",
+        "D\u0027être bientôt avec Jésus!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tes morts aussi, de leur poussière,",
+        "Entendront ta voix comme nous,",
+        "Et comme nous, loin de la terre,",
+        "Iront au-devant de l\u0027Époux."
+      ]
+    }
+  ]
+}

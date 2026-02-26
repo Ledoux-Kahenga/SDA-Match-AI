@@ -1,0 +1,61 @@
+{
+  "number": "372",
+  "title": "How Beauteous Are Their Feet",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "How beauteous are their feet",
+        "Who stand on Zion\u0027s hill;",
+        "Who bring salvation on their tongues,",
+        "And words of peace reveal!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "How charming is their voice,",
+        "So sweet the tidings are:",
+        "\"Zion, behold thy Savior King;",
+        "He reigns and triumphs here!\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "How happy are our ears,",
+        "That hear the joyful sound",
+        "Which kings and prophets waited for,",
+        "And sought, but never found!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "How blessed are our eyes,",
+        "That see this heavenly light;",
+        "Prophets and kings desired it long,",
+        "But died without the sight!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "The watchmen join their voice,",
+        "And tuneful notes employ;",
+        "Jerusalem breaks forth in songs,",
+        "And deserts learn the joy."
+      ]
+    }
+  ]
+}

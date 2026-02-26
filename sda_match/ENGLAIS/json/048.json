@@ -1,0 +1,39 @@
+{
+  "number": "048",
+  "title": "Softly Now the Light of Day",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Softly now the light of day",
+        "Fades upon out sight away:",
+        "Free from care, from labor free,",
+        "Lord, we would commune with Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thou, whose all pervading eye",
+        "Nought escapes, without, within,",
+        "Pardon each infirmity,",
+        "Open fault, and secret sin."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Soon from us the light of day",
+        "Shall forever pass away;",
+        "Then, from sin and sorrow free,",
+        "Take us, Lord, to dwell with Thee."
+      ]
+    }
+  ]
+}

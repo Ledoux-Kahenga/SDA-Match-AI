@@ -1,0 +1,61 @@
+{
+  "number": "628",
+  "title": "La Pâque",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sous l\u0027oeil de Dieu, le roi tremble et s\u0027agite.",
+        "La nuit qui tombe inspire la terreur;",
+        "Mais dans Gosen veille I\u0027Israélite.",
+        "Le châtiment va frapper l\u0027oppresseur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À vos linteaux quand Dieu verra le signe,",
+        "Il passera loin du sang protecteur.",
+        "De son amour il est le gage insigne,",
+        "Car c\u0027est le sang rédempteur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027Agneau se meurt, ô divin sacrifice!",
+        "Quel deuil sa mort cause à tout son troupeau!",
+        "Le sang versé nous transmet la justice.",
+        "Regardez bien : est-il sur le linteau?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne vois rien, hélas! rien sur ma porte...",
+        "Ange de Dieu, suspends ton bras vengeur!",
+        "GrâCe, oh! fais grâce, attends, vois je le porte.",
+        "Mon coeur est pur par le sang du Sauveur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ne veux-tu pas, pécheur, de cette grâce",
+        "Que seul Jésus t\u0027offre au prix de sa mort?",
+        "Viens à la croix, l\u0027abri seul efficace;",
+        "Viens, la nuit tombe et l\u0027ange au glaive sort..."
+      ]
+    }
+  ]
+}

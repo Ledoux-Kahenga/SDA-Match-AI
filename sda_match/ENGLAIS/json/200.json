@@ -1,0 +1,60 @@
+{
+  "number": "200",
+  "title": "The Lord Is Coming",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is coming, let this be",
+        "The herald note of jubilee;",
+        "And when we meet and when we part",
+        "The salutation from the heart."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "The Lord is coming, let this be",
+        "The herald note of jubilee,",
+        "The herald note of jubilee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is coming! sound it forth",
+        "From east to west, from south to north;",
+        "Speed on! speed on the tidings glad,",
+        "That none who love Him may be sad."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is coming, swift and sure",
+        "And all His judgments shall endure,",
+        "And none can hope to escape His wrath,",
+        "Who walk not in the narrow path."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "This earth, with her ten thousand wrongs",
+        "Will soon be tuned to nobler songs;",
+        "Our praise shall then, in realms of light,",
+        "With all His universe unite."
+      ]
+    }
+  ]
+}

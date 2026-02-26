@@ -1,0 +1,48 @@
+{
+  "number": "037",
+  "title": "O Sing, My Soul, Your Maker\u0027s Praise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O sing my soul, your Maker\u0027s praise",
+        "In grateful hymns ascending;",
+        "Whose steadfast love has crowned your days",
+        "With heav\u0027nly gifts un ending.",
+        "I sought the Lord, He heard my cry;",
+        "His holy angels hover nigh",
+        "The tents of those who love Him."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is good to those who seek",
+        "His face in time of sorrow,",
+        "Providing comfort to the weak",
+        "And grace for each tomorrow.",
+        "Though grief may tarry for a night,",
+        "The morn shall break in joy and light",
+        "With blessings from His presence."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord will turn His face in peace",
+        "When troubled souls draw near Him;",
+        "His loving kindness shall not cease",
+        "To those who trust and fear Him.",
+        "Our God will not forsake His own;",
+        "Eternal is His heav\u0027nly throne;",
+        "His kingdom stands forever."
+      ]
+    }
+  ]
+}

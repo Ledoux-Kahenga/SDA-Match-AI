@@ -1,0 +1,50 @@
+{
+  "number": "190",
+  "title": "Jesus Loves Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus loves me! this I know,",
+        "For the Bible tells me so;",
+        "Little ones to Him belong",
+        "They are weak but He is strong"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Yes, Jesus loves me!",
+        "Yes, Jesus loves me!",
+        "Yes, Jesus loves me!",
+        "The Bible tells me so."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus loves me! He who died",
+        "Heaven\u0027s gate to open wide:",
+        "He will wash away my sin,",
+        "Let His little child come in."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, take this heart of mine,",
+        "Make it pure and wholly thine;",
+        "On the cross You died for me,",
+        "I will love and live for Thee."
+      ]
+    }
+  ]
+}

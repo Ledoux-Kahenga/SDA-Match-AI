@@ -1,0 +1,58 @@
+{
+  "number": "140",
+  "title": "O Seigneur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Seigneur, dont l\u0027amour immense",
+        "Nourrit tout être sous les cieux,",
+        "Tu nous donnas, dans ta clémence,",
+        "Des commandements précieux.",
+        "Avec amour, persévérance,",
+        "Nous les gardons d\u0027un coeur joyeux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ton joug n\u0027est pas un esclavage;",
+        "Ta loi fait tout notre bonheur;",
+        "Notre foi saisit l\u0027héritage",
+        "Que ta croix mérite au pécheur.",
+        "Tu nous gardes pendant l\u0027orage,",
+        "Tu fais cesser toute douleur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si l\u0027ennemi vient plein d\u0027envie",
+        "Semer d\u0027écueils notre chemin,",
+        "C\u0027est ton bras qui garde la vie",
+        "De tes enfants. Chaque matin",
+        "Avec ardeur notre âme crie :",
+        "Jésus, sois mon secours divin!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Par ton Esprit fais-nous renaitre,",
+        "Et remplis-nous d\u0027humilité.",
+        "De nos péchés fais disparaître",
+        "La trace, en ta grande bonté!",
+        "Nous te consacrons tout notre être,",
+        "Pour vivre en toi l\u0027Éternité."
+      ]
+    }
+  ]
+}

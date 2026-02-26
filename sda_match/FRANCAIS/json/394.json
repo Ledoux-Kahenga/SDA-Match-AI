@@ -1,0 +1,62 @@
+{
+  "number": "394",
+  "title": "Contempler mon Dieu",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Contempler mon Dieu sur son trône,",
+        "Vivre avec Jésus dans le ciel,",
+        "Jeter à ses pieds ma couronne,",
+        "C\u0027est là le bonheur éternel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Dans le ciel, dans le ciel",
+        "Vivre avec Jésus dans le ciel",
+        "Dans le ciel, dans le ciel",
+        "Dans le ciel",
+        "C\u0027est là le bonheur éternel"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Unir ma voix aux chants des anges,",
+        "Bénir, louer Emmanuel,",
+        "Chanter à jamais ses louanges,",
+        "C\u0027est là le bonheur éternel."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jouir d\u0027une paix infinie,",
+        "Revoir mes amis dans le ciel,",
+        "Posséder l\u0027immortelle vie,",
+        "C\u0027est là le bonheur éternel."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Retrouver les saints dans la gloire",
+        "Près du trône de l\u0027Éternel,",
+        "Célébrer la même victoire,",
+        "C\u0027est là le bonheur éternel."
+      ]
+    }
+  ]
+}

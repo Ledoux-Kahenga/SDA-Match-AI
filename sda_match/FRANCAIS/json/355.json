@@ -1,0 +1,81 @@
+{
+  "number": "355",
+  "title": "L\u0027heure du départ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027heure du départ s\u0027avance;",
+        "Amis, à genoux!",
+        "L\u0027Esprit avec abondance",
+        "Se répand sur nous.",
+        "Pourquoi faut-il dans la plaine,",
+        "Redescendre encor?",
+        "Ici, notre coupe est pleine,",
+        "C\u0027est un saint Thabor!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Au loin la tempête gronde",
+        "Et Satan rugit;",
+        "Tandis qu\u0027il trouble le monde,",
+        "Dieu nous réunit.",
+        "Sainte et bienheureuse armée,",
+        "Marche avec Jésus!",
+        "C\u0027est lui qui t\u0027a rassemblée,",
+        "Marche et ne crains plus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! Si Dieu passe en revue",
+        "Ses vaillants soldats,",
+        "C\u0027est pour la lutte inconnue",
+        "Qui vient à grands pas.",
+        "Nous avons pour capitaine",
+        "Jésus, le vainqueur,",
+        "Et la victoire est certaine",
+        "Contre l\u0027oppresseur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Après ces beaux jours de fête,",
+        "Avant-goût des cieux,",
+        "Allons tous à la conquête,",
+        "Fermes et joyeux.",
+        "Lorsque Dieu nous encourage",
+        "À plus de ferveur,",
+        "Disons-lui : « Pour ton ouvrage",
+        "Nous voici, Seigneur! »"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Descendons de la montagne,",
+        "Jésus suit nos pas;",
+        "Son Esprit nous accompagne,",
+        "Oh! ne craignons pas!",
+        "Prions, travaillons encore",
+        "Jusqu\u0027à ce beau jour",
+        "Où pour nous luira l\u0027aurore",
+        "Du divin séjour!"
+      ]
+    }
+  ]
+}

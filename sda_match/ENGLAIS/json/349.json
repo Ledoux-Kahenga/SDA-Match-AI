@@ -1,0 +1,60 @@
+{
+  "number": "349",
+  "title": "God is Love",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Here in Christ we gather,",
+        "Love of Christ our calling.",
+        "Christ, our love, is with us,",
+        "Gladness be His greeting",
+        "Let us fear Him, yes, and love Him,",
+        "God eternal.",
+        "Loving Him, let each love",
+        "Christ in all his brethren."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "God is love, and where true love is",
+        "God Himself is there."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "When we Christians gather,",
+        "Members of one body,",
+        "Let there be in us no",
+        "Discord but one spirit.",
+        "Banished now be anger,",
+        "Strife, and every quarrel.",
+        "Christ, our God, be always",
+        "Present here among us."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Grant us love\u0027s fulfillment,",
+        "Joy with all the blessed,",
+        "When we see Your face,",
+        "O Savior, in its glory.",
+        "Shine on us, O purest",
+        "Light of all creation,",
+        "Be our bliss while endless",
+        "Ages sing Your praises."
+      ]
+    }
+  ]
+}

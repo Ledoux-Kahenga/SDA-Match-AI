@@ -1,0 +1,50 @@
+{
+  "number": "577",
+  "title": "In the Heart of Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "In the heart of Jesus There is love for you,",
+        "Love most pure and tender, Love most deep and true;",
+        "Why should you be lonely, Why for friendship sigh,",
+        "When the heart of Jesus Has a full supply?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In the mind of Jesus There is thought for you,",
+        "Warm as summer sunshine, Sweet as morning dew;",
+        "Why should you be fearful, Why take anxious thought,",
+        "Since the mind of Jesus Cares for those He bought?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In the field of Jesus There is work for you;",
+        "Such as even angels Might rejoice to do;",
+        "Why stand idly sighing For some lifework grand,",
+        "While the field of Jesus Seeks your reaping hand?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "In the home of Jesus There\u0027s a place for you;",
+        "Glorious, bright, and joyous, Calm and peaceful too;",
+        "Why then, like a wanderer, Roam with weary pace,",
+        "If the home of Jesus Holds for you a place?"
+      ]
+    }
+  ]
+}

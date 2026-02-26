@@ -1,0 +1,50 @@
+{
+  "number": "169",
+  "title": "Come, You Faithful",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, you faithful, raise the strain",
+        "Of triumphant gladness;",
+        "God has brought His people",
+        "Now rejoice, Jerusalem,",
+        "And with true affection",
+        "Welcome in unwearied strains",
+        "Jesus\u0027 resurrection."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis the spring of souls today;",
+        "Christ has burst His prison",
+        "From the frost and gloom of death",
+        "Light and life have risen",
+        "All the winter of our sins,",
+        "Long and dark, is flying",
+        "From His ligth, to whom we give",
+        "Thanks and praise undying."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "\"Alleluia!\" now we cry",
+        "To our King immortal,",
+        "Who, triumphant, burst the",
+        "Bars of the tomb\u0027s dark portal",
+        "\"Alleluia!\" with the Son,",
+        "God the Father praising;",
+        "\"Alleluia!\" yet again to",
+        "the Spirit raising."
+      ]
+    }
+  ]
+}

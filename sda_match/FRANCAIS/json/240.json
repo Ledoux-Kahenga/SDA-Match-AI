@@ -1,0 +1,52 @@
+{
+  "number": "240",
+  "title": "Nous voguons vers un beau rivage",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nous voguons vers un beau rivage",
+        "Que Jésus nous prépara;",
+        "Nous ne craignons aucun naufrage,",
+        "Sa grâce nous conduira."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Viens avec nous, la voile est prête;",
+        "Frère, viens; que rien ne t\u0027arrête.",
+        "Plus d\u0027ouragan, de tempête,",
+        "Au séjour du Dieu d\u0027amour.",
+        "Plus d\u0027ouragan, de tempête,",
+        "Au séjour du Dieu d\u0027amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour notre céleste patrie",
+        "Voici l\u0027heure du départ;",
+        "À venir Jésus te convie;",
+        "Demain il serait trop tard."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Devant nous, de la cité sainte",
+        "Bientôt va s\u0027ouvrir le port;",
+        "De nos coeurs bannissant la crainte,",
+        "Chantons dans un saint transport."
+      ]
+    }
+  ]
+}

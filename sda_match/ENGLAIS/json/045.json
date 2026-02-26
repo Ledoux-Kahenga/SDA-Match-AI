@@ -1,0 +1,71 @@
+{
+  "number": "045",
+  "title": "Open Now Thy Gates of Beauty",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Open now thy gates of beauty,",
+        "Zion, let me enter there,",
+        "Where my soul in joyful duty",
+        "Waits for God Who answers prayer.",
+        "Oh, how bless\u0027d is this place,",
+        "Filled with solace, light, and grace!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Gracious God, I come before Thee,",
+        "Come Thou also unto me;",
+        "Where we find Thee and adore Thee,",
+        "There a heav\u0027n on earth must be.",
+        "To my heart, oh, enter Thou,",
+        "Let it be Thy temple now!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Here Thy praise is gladly chanted,",
+        "Here Thy seed is duly sown;",
+        "Let my soul, where it is planted,",
+        "Bring forth precious sheaves alone,",
+        "So that all I hear may be",
+        "Fruitful unto life in me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thou my faith increase and quicken,",
+        "Let me keep Thy gift divine,",
+        "Howsoe\u0027er temptations thicken;",
+        "May Thy Word still o\u0027er me shine",
+        "As my guiding star through life,",
+        "As my comfort in my strife."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Speak, O God, and I will hear Thee,",
+        "Let Thy will be done indeed;",
+        "May I undisturbed draw near Thee",
+        "While Thou dost Thy people feed.",
+        "Here of life the fountain flows;",
+        "Here is balm for all our woes."
+      ]
+    }
+  ]
+}

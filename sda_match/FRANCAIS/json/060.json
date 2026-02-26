@@ -1,0 +1,61 @@
+{
+  "number": "060",
+  "title": "J\u0027ai quitté le ciel pour toi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai quitté le ciel pour toi,",
+        "J\u0027ai connu ta misère extrême;",
+        "Perdu, mourant loin de moi,",
+        "Ignorant mon amour suprême."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Je suis ton Sauveur, ton Ami,",
+        "Reviens à moi dans ta tristesse;",
+        "Oh ! Sois sauvé dès aujourd\u0027hui,",
+        "Et tu chanteras d\u0027allégresse."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai vécu, pécheur, pour toi,",
+        "J\u0027ai souffert l\u0027angoisse profonde;",
+        "N\u0027ai-je pas été le Roi",
+        "Rejeté, méprisé du monde?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai subi la croix pour toi,",
+        "Je suis mort pour ta délivrance;",
+        "Si tu voulais croire en moi,",
+        "Je te remplirais de puissance."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je vis maintenant pour toi,",
+        "Là-haut, dans la maison du Père;",
+        "Oh! viens, suis-moi par la foi,",
+        "Oui, jusqu\u0027à ton heure dernière."
+      ]
+    }
+  ]
+}

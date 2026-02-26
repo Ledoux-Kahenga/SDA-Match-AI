@@ -1,0 +1,72 @@
+{
+  "number": "403",
+  "title": "Marchons, frères, bon courage",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Marchons, frères, bon courage!",
+        "De Jésus suivons les pas!",
+        "Bravons les coups de l\u0027orage,",
+        "Du ciel il nous tend les bras."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ne bâtissons plus sur le sable;",
+        "Laissons le terre et ses douleurs;",
+        "Ici-bas rien n\u0027est durable;",
+        "Espérons, vivons ailleurs!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le Seigneur nous encourage,",
+        "Car nous voguons vers les cieux.",
+        "Aidons-nous dans le voyage,",
+        "Par Jésus victorieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Là-haut règne la lumière,",
+        "Dans la ville aux portes d\u0027or.",
+        "Notre âme, dans la prière,",
+        "Vers le ciel prend son essor."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Voici le port! c\u0027est la vie",
+        "Qui nous attend dans les cieux :",
+        "Vers Sion, vers la patrie,",
+        "Vole encor mon chant pieux."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Au ciel, au ciel est notre Père.",
+        "Vers lui cesseront nos douleurs;",
+        "Laissons les chants de la terre :",
+        "Notre espérance est ailleurs."
+      ]
+    }
+  ]
+}

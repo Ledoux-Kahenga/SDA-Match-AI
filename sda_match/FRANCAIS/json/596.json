@@ -1,0 +1,55 @@
+{
+  "number": "596",
+  "title": "Flots mugissants...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Flots mugissants, flots en furie,",
+        "Entourez-moi, je n\u0027ai pas peur :",
+        "Quoi qu\u0027il en soit, paix infinie,",
+        "Puisqu\u0027à la barre est mon Sauveur.",
+        "Choeur",
+        "Le gouvernail, (bis) de ma nacelle,",
+        "Oh! quel repos (bis) Jésus le tient,",
+        "Si dans la nuit (bis) mon coeur chancelle,",
+        "Avec Jésus (bis) oui tout est bien."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Et vous, récifs, écueils, menaces,",
+        "Qui présagez plus d\u0027un malheur,",
+        "Calme, je puis vous voir en face,",
+        "Puisqu\u0027à la barre est mon Sauveur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jour après jour, nouveaux orages,",
+        "Nouveaux périls; point de frayeur!",
+        "Bientôt j\u0027atteins le grand rivage,",
+        "Puisqu\u0027à la barre est mon Sauveur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Avec Jésus pour mon Pilote,",
+        "Pour moi tout est paix et bonheur.",
+        "En sûreté, mon esquif flotte,",
+        "Puisqu\u0027à la barre est mon Sauveur."
+      ]
+    }
+  ]
+}

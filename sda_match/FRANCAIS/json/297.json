@@ -1,0 +1,51 @@
+{
+  "number": "297",
+  "title": "T\u0027aimer, Jésus, te connaître...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "T\u0027aimer, Jésus, te connaître,",
+        "Se reposer sur ton sein;",
+        "T\u0027avoir pour son roi, son maître,",
+        "Pour son breuvage et son pain;",
+        "Savourer en paix ta grâce;",
+        "De ta mort, puissant Sauveur!",
+        "Goûter la sainte efficace,",
+        "Quelle ineffable douceur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô bonheur inexprimable!",
+        "J\u0027ai l\u0027Éternel pour berger;",
+        "Toujours tendre et secourable,",
+        "Son coeur ne saurait changer.",
+        "Dans sa charité suprême,",
+        "Il descendit ici-bas",
+        "Chercher sa brebis qu\u0027il aime,",
+        "Et la prendre dans ses bras."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il donna pour moi sa vie;",
+        "Il me connaît par mon nom;",
+        "À sa table il me convie;",
+        "J\u0027ai ma place en sa maison.",
+        "Il veut bien de ma faiblesse,",
+        "De tous mes maux s\u0027enquérir.",
+        "Qu\u0027il est bon! Il veut sans cesse",
+        "Me pardonner, me guérir."
+      ]
+    }
+  ]
+}

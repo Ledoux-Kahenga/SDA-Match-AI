@@ -1,0 +1,81 @@
+{
+  "number": "421",
+  "title": "For All the Saints",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For all the saints",
+        "Who from their labors rest,",
+        "Who Thee by faith",
+        "Before the world confessed.",
+        "Thy name, O Jesus,",
+        "Be forever blest.",
+        "Alleluia!",
+        "Alleluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thou wast their Rock,",
+        "Their Fortress and their Might;",
+        "Thou, Lord, their Captain",
+        "In the well-fought fight;",
+        "Thou, in the darkness drear,",
+        "Their one true Light.",
+        "Alleluia!",
+        "Alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O may Thy soldiers,",
+        "Faithful, true, and bold,",
+        "Fight as the saints",
+        "Who nobly fought of old,",
+        "And win with them",
+        "The victor\u0027s crown of gold.",
+        "Alleluia!",
+        "Alleluia!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And when the strife is fierce,",
+        "The warfare long,",
+        "Steals on the ear",
+        "The distant triumph song,",
+        "And hearts are brave again,",
+        "And arms are strong.",
+        "Alleluia!",
+        "Alleluia!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "From earth\u0027s wide bounds,",
+        "From ocean\u0027s farthest coast,",
+        "Thro\u0027 gates of pearl",
+        "Streams in the countless host,",
+        "Singing to Father,",
+        "Son, and Holy Ghost,",
+        "Alleluia!",
+        "Alleluia!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "219",
+  "title": "Contemplez, ô chrétiens!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Contemplez, ô chrétiens, vous qui fuyez le monde,",
+        "Le divin Rédempteur descendant au Jourdain.",
+        "Il s\u0027offre à ce tombeau que représente l\u0027onde...",
+        "Mais en vainqueur, Jésus se relève soudain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Les siens veulent aussi dans cet instant propice,",
+        "Animés d\u0027un saint zèle, imiter le Sauveur,",
+        "Et, selon sa Parole, accomplir la justice,",
+        "Dans la joie obéir, trouvant la paix du coeur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Baptisés en ton nom, nous vivons sur la terre",
+        "Pour mourir au péché, ne plus vivre qu\u0027en toi;",
+        "Pour suivre en ces bas lieux ton sentier solitaire,",
+        "Puis avec toi régner dans ta gloire, ô grand Roi!"
+      ]
+    }
+  ]
+}

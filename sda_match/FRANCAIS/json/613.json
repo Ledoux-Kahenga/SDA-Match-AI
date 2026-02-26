@@ -1,0 +1,81 @@
+{
+  "number": "613",
+  "title": "Le Colporteur Vaudois",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Regardez, ma belle et noble dame,",
+        "Ces chaînes d\u0027or, ces joyaux précieux.",
+        "Les voyez-vous ces perles dont la flamme",
+        "Effacerait un éclair de vos yeux?",
+        "Voyez encor ces vêtements de soie",
+        "Qui pourraient plaire à plus d\u0027un souverain.",
+        "Quand près de vous un heureux sort m\u0027envoie,",
+        "Achetez donc au pauvre pèlerin."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La noble dame,à l\u0027âge où l\u0027on est vaine,",
+        "Prit les joyaux, les quitta, les reprit,",
+        "Les enlaça dans ses cheveux d\u0027ébène,",
+        "Se trouva belle et puis elle sourit.",
+        "Que te faut-il, vieillard, des mains d\u0027un page",
+        "Dans un instant tu vas le recevoir.",
+        "Oh! Pense à moi, si ton pèlerinage",
+        "Te reconduit auprès de ce manoir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais l\u0027étranger d\u0027une voix plus autère",
+        "Lui dit : Ma fille, il me reste un trésor,",
+        "Plus précieux que les biens de la terre,",
+        "Plus éclatant que les perles et l\u0027or.",
+        "On voit pâlir, aux clartés dont il brille,",
+        "Les diamants dont les rois sont épris.",
+        "Quels jours heureux luiraient pour vous, ma fille,",
+        "Si vous aviez la perle de grand prix!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Montre-la-moi, vieillard, je t\u0027en conjure,",
+        "Ne puis-je pas te l\u0027acheter aussi?",
+        "Et l\u0027étranger, sous son manteau de bure,",
+        "Chercha longtemps un vieux livre noirci.",
+        "Ce bien, dit-il, vaut mieux qu\u0027une couronne.",
+        "Nous l\u0027appelons la Parole de Dieu.",
+        "Je ne vends pas ce trésor, je le donne,",
+        "Il est à vous, le ciel vous aide, adieu."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Il s\u0027éloigna.  Bientôt la noble dame",
+        "Lut et relut le livre du Vaudois.",
+        "La vérité pénétra dans son âme,",
+        "Et du Sauveur elle entendit la voix.",
+        "Puis un matin, loin des tours crénelées,",
+        "Loin des plaisirs dont le monde est épris,",
+        "On la trouva dans les humbles vallées",
+        "Où les Vaudois adoraient Jésus-Christ."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "number": "172",
+  "title": "Sur la terre se lève...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur la terre se lève",
+        "L\u0027aube d\u0027un saint sabbat,",
+        "Comme une douce trève",
+        "Après un dur combat,",
+        "Comme un ruisseau limpide",
+        "Qui donne sa fraîcheur",
+        "À quelque terre aride",
+        "Et fait naître la fleur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous voulons, ô bon Père,",
+        "Te donner notre coeur,",
+        "Marcher dans ta lumière",
+        "Toujours avec bonheur.",
+        "Reçois le sacrifice",
+        "Accompli par la foi",
+        "Vêtus de ta justice,",
+        "Nous ne vivrons qu\u0027en toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Délivre-nous des peines,",
+        "Du péché, de l\u0027erreur,",
+        "Libère-nous des chaînes",
+        "Du puissant séducteur.",
+        "Ta présence adorable",
+        "Assure le pardon,",
+        "La paix sûre et durable",
+        "De ta grâce est le don.",
+        "Amen!"
+      ]
+    }
+  ]
+}

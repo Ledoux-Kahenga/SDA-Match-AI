@@ -1,0 +1,58 @@
+{
+  "number": "345",
+  "title": "Plus que vainqueurs!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Plus que vainqueurs! Telle est notre devise;",
+        "Plus que vainqueurs, bien que persécutés!",
+        "Car la victoire à la foi fut acquise",
+        "Par le Sauveur qui nous a rachetés.",
+        "Car la victoire à la foi fut acquise",
+        "Par le Sauveur qui nous a rachetés."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Suivons le Christ jusque sur le Calvaire;",
+        "Ayons toujours sa mort devant nos yeux.",
+        "Si nous souffrons avec lui sur la terre,",
+        "Nous régnerons avec lui dans les cieux.",
+        "Si nous souffrons avec lui sur la terre,",
+        "Nous régnerons avec lui dans les cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Osons braver les injures du monde",
+        "Pour confesser le beau nom de Jésus.",
+        "Que sur lui seul tout notre espoir se fonde,",
+        "Et notre espoir ne sera pas confus.",
+        "Que sur lui seul tout notre espoir se fonde,",
+        "Et notre espoir ne sera pas confus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Amis, croyons au pouvoir invisible",
+        "Que le Sauveur a caché dans sa croix;",
+        "Saisissons-la comme une arme invincible,",
+        "Pour triompher au nom du Roi des rois.",
+        "Saisissons-la comme une arme invincible,",
+        "Pour triompher au nom du Roi des rois."
+      ]
+    }
+  ]
+}

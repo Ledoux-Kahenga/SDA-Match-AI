@@ -1,0 +1,61 @@
+{
+  "number": "260",
+  "title": "Hover O\u0027er Me, Holy Spirit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hover o\u0027er me, Holy Spirit,",
+        "Bathe my trembling heart and brow;",
+        "Fill me with Thy hallowed presence,",
+        "Come, O come and fill me now."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Fill me now, fill me now,",
+        "Jesus, come and fill me now.",
+        "Fill me with Thy hallowed presence,",
+        "Come, O come and fill me now."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thou canst fill me, gracious Spirit,",
+        "Though I cannot tell Thee how;",
+        "But I need Thee, greatly need Thee;",
+        "Come, O come and fill me now."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I am weakness, full of weakness;",
+        "At Thy sacred feet I bow;",
+        "Blest, divine, eternal Spirit,",
+        "Fill with love, and fill me now."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Cleanse and comfort, bless and save me;",
+        "Bathe, O, bathe my heart and brow;",
+        "Thou art comforting and saving,",
+        "Thou art sweetly filling now."
+      ]
+    }
+  ]
+}

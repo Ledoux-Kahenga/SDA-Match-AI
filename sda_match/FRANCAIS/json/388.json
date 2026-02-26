@@ -1,0 +1,74 @@
+{
+  "number": "388",
+  "title": "Une nacelle en silence",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Une nacelle en silence",
+        "Vogue sur un lac d\u0027azur;",
+        "Tout doucement elle avance,",
+        "Sous un ciel tranquille et pur.",
+        "Mais soudain le vent s\u0027élève,",
+        "Chassant un nuage noir,",
+        "Et les vagues qu\u0027il soulève",
+        "Font trembler, car c\u0027est le soir.",
+        "Et les vagues qu\u0027il soulève",
+        "Font trembler, car c\u0027est le soir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Grande est alors la détresse",
+        "Des voyageurs éperdus;",
+        "Grande est aussi leur faiblesse,",
+        "Leur foi ne les soutient plus.",
+        "Mais il en est un qui veille",
+        "Sur eux tous, bien qu\u0027endormi.",
+        "Ah! faudra-t-il qu\u0027on l\u0027éveille!",
+        "N\u0027est-il plus leur tendre ami?",
+        "Ah! faudra-t-il qu\u0027on l\u0027éveille!",
+        "N\u0027est-il plus leur tendre ami?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "« Maître, es-tu donc insensible?",
+        "Tu le vois, nous périssons!",
+        "Tout miracle t\u0027est possible,",
+        "Sauve-nous, nous t\u0027en prions! »",
+        "D\u0027eux aussitôt il s\u0027approche,",
+        "Puis il dit au vent : « Tais-toi! »",
+        "Et tendrement leur reproche",
+        "D\u0027avoir eu si peu de foi.",
+        "Et tendrement leur reproche",
+        "D\u0027avoir eu si peu de foi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi souvent dans la vie",
+        "L\u0027orage assombrit nos coeurs,",
+        "Bien que pour nous Jésus prie",
+        "Prêt à calmer nos tenreurs.",
+        "Comptons mieux sur sa tendresse,",
+        "Son coeur ne saurait changer;",
+        "De sa brebis en détresse",
+        "Il est toujours le Berger!",
+        "De sa brebis en détresse",
+        "Il est toujours le Berger!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "number": "467",
+  "title": "Life Is Great! So Sing About It",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Life is great! So sing about it,",
+        "As we can and as we should-",
+        "Shop and buses, towns and people,",
+        "Village, farmland, field and wood,",
+        "Life is great and life is given;",
+        "Life is lovely, free and good."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Life is great!- what ever happens,",
+        "Snow or sunshine, joy or pain,",
+        "Hardship, grief or disillusion,",
+        "Suffering that I can\u0027t explain-",
+        "Life is great if someone loves me,",
+        "Holds my hand and calls my name."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Love is great!- the love of lovers,",
+        "Whispered words and longing eyes;",
+        "Love that gazes at the cradle",
+        "Where a child of loving lies;",
+        "Love that lasts when youth has faded,",
+        "Bends with age, but never dies."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Love is giving and receiving-",
+        "Boy and girl, or friend with friend;",
+        "Love is bearing and forgiving",
+        "All the hurts that hate can send;",
+        "Love\u0027s the greatest way of living,",
+        "Hoping, trusting to the end."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "God is great! in Christ He loved us,",
+        "As we should, but never can-",
+        "Love that suffered, hoped and trusted",
+        "When disciples turned and ran,",
+        "Love that broke through death forever.",
+        "Praise that loving, living Man!"
+      ]
+    }
+  ]
+}

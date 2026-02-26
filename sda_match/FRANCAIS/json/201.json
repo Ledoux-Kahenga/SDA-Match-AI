@@ -1,0 +1,66 @@
+{
+  "number": "201",
+  "title": "La voix de Christ nous appelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La voix de Christ nous appelle;",
+        "Il est temps de s\u0027éveiller :",
+        "« La moisson est vaste et belle!",
+        "Qui veut pour moi travailler? »",
+        "C\u0027est ton Sauveur, ô mon frère,",
+        "Dont l\u0027appel s\u0027adresse à toi.",
+        "Réponds-lui, d\u0027un coeur sincère :",
+        "« Me voici, Maître, prends-moi! »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sans franchir les mers bruyantes,",
+        "Tu peux annoncer Jésus.",
+        "Que d\u0027âmes insouciantes,",
+        "De coeurs souffrants et perdus!",
+        "Autour de nous l\u0027oeuvre est grande",
+        "Mais petite est notre foi.",
+        "À Jésus qui nous commande",
+        "Répondons : « Maître aide-moi! »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si d\u0027un sublime langage",
+        "Tu n\u0027as pas reçu le don,",
+        "Tu peux rendre témoignage",
+        "Qu\u0027en Jésus est le pardon;",
+        "À ton frère tu peux dire",
+        "Ce que Christ a fait pour toi.",
+        "Pour que lui-même t\u0027inspire,",
+        "Dis-lui : « Maître enseigne-moi! »"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Mais que nul ne nous entende",
+        "Dire encor : « Je ne puis rien! »",
+        "Lorsque Jésus nous commande",
+        "De faire et d\u0027aimer le bien.",
+        "Poursuivons l\u0027oeuvre bénie",
+        "Avec zèle, amour et foi,",
+        "Puis, notre tâche finie,",
+        "Nous dirons : « Maître, prends-moi! »"
+      ]
+    }
+  ]
+}

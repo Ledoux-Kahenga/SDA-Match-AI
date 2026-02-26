@@ -1,0 +1,45 @@
+{
+  "number": "377",
+  "title": "Go Forth, Go Forth With Christ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Go forth, go forth with Christ,",
+        "Who called you to this day,",
+        "He who has led, will lead",
+        "And keep you in His way:",
+        "His word is fast, His promise sure",
+        "To all who serve Him and endure."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Go forth, go forth with Christ,",
+        "With purpose not your own,",
+        "Each vict\u0027ry you shall gain",
+        "Through Him your Lord alone:",
+        "To guard you in fidelity",
+        "His Spirit shall your strength\u0027ner be."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Go forth, go forth with Christ,",
+        "His Priesthood you shall share,",
+        "Who bought us by His blood",
+        "To be His servants here:",
+        "Walk in the way your Savior trod,",
+        "Go forth with Him, go forth with God."
+      ]
+    }
+  ]
+}

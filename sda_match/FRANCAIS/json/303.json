@@ -1,0 +1,61 @@
+{
+  "number": "303",
+  "title": "Que suis-je sur la terre?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Que suis-je sur la terre?",
+        "Un vermisseau d\u0027un jour!",
+        "Mais en Jésus j\u0027espere :",
+        "J\u0027ai tout en son amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027importe ma misère!",
+        "Jésus est mon trésor,",
+        "Trésor moins éphémère",
+        "Qu\u0027au riche tout son or."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027importe ma faiblesse!",
+        "Jésus est fort pour moi.",
+        "Je crois à sa promesse,",
+        "Je lutte par la foi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027importent ma souffrance,",
+        "Mon deuil ou mon souci!",
+        "Jésus, ma délivrance,",
+        "A tout souffert aussi."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027importe la mort même,",
+        "La pierre du tombeau!",
+        "Pourvu que Jésus m\u0027aime,",
+        "Mon sort est le plus beau."
+      ]
+    }
+  ]
+}

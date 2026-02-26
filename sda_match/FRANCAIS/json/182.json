@@ -1,0 +1,50 @@
+{
+  "number": "182",
+  "title": "Parle, parle Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Parle, parle Seigneur, ton serviteur écoute :",
+        "Je dis ton serviteur, car enfin je le suis;",
+        "Je le suis, je veux l\u0027être, et marcher dans ta route, (bis)",
+        "Et les jours et les nuits. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Remplis-moi d\u0027un esprit qui me fasse comprendre",
+        "Ce qu\u0027ordonnent de moi tes saintes volontés,",
+        "Et réduis mes désirs au seul désir d\u0027entendre (bis)",
+        "Tes hautes vérités. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Parle, parle, ô mon Dieu! ton serviteur fidèle",
+        "Pour écouter ta voix réunit tous ses sens,",
+        "En tes divins accents. (bis)",
+        "Et trouve les douceurs de vie éternelle (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Parle, pour consoler mon âme inquiétée;",
+        "Parle, pour la conduire à quelque amendement;",
+        "Parle, afin que ta gloire, ainsi plus exaltée, (bis)",
+        "Croisse éternellement! (bis)"
+      ]
+    }
+  ]
+}

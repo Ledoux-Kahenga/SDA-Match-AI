@@ -1,0 +1,66 @@
+{
+  "number": "237",
+  "title": "Pour toi, j\u0027ai donné ma vie...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour toi, j\u0027ai donné ma vie,",
+        "Pour toi, j\u0027ai versé mon sang;",
+        "Ton âme, à Satan ravie,",
+        "Échappe à son bras puissant.",
+        "L\u0027amour qui se sacrifie,",
+        "L\u0027as-tu saisi par la foi?",
+        "Pour toi, j\u0027ai donné ma vie :",
+        "Pécheur, qu\u0027as-tu fait pour moi?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour toi, j\u0027ai quitté mon Père",
+        "Mon trône dans les hauts cieux,",
+        "Le séjour de la lumière,",
+        "Les alléluias joyeux.",
+        "Pauvre, isolé sur la terre,",
+        "Moi, le grand et puissant Roi,",
+        "Pour toi, j\u0027ai quitté mon Père :",
+        "Toi, qu\u0027as-tu laissé pour moi?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour toi, j\u0027ai pris la souffrance,",
+        "Pour toi, j\u0027ai versé des pleurs;",
+        "J\u0027ai, dans mon amour immense,",
+        "Bu ta coupe de douleurs;",
+        "Mon pardon, ma délivrance,",
+        "Mon salut tout est à toi!",
+        "Pour toi, j\u0027ai pris la souffrance :",
+        "Toi, qu\u0027as-tu souffert pour moi?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Veux-tu me donner ta vie?",
+        "Veux-tu me donner ton coeur?",
+        "Renoncer à ta folie,",
+        "Et du mal être vainqueur?",
+        "Ton âme heureuse et bénie",
+        "Vivra d\u0027amour et de foi.",
+        "Veux-tu me donner ta vie?",
+        "Pécheur, je suis mort pour toi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "568",
+  "title": "Make Me a Captive, Lord",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Make me a captive, Lord, And then I shall be free;",
+        "Force me to render up my sword, And I shall conqueror be.",
+        "I sink in life\u0027s alarms When by myself I stand;",
+        "Imprison me within Thine arms, And strong shall be my hand."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My heart is weak and poor Till it a master find;",
+        "It has no spring of action sure-- It varies with the wind.",
+        "It cannot freely move Till Thou has wrought its chain;",
+        "Enslave it with Thy matchless love, And deathless it shall reign."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "My will is not my own Till Thou hast made it Thine;",
+        "If it would reach a monarch\u0027s throne, It must its crown resign;",
+        "It only stands unbent, Amid the clashing strife,",
+        "When on Thy bosom it has leant, And found in Thee its life."
+      ]
+    }
+  ]
+}

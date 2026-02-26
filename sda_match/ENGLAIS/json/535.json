@@ -1,0 +1,50 @@
+{
+  "number": "535",
+  "title": "I Am Trusting Thee, Lord Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I am trusting Thee, Lord Jesus,",
+        "Trusting only Thee;",
+        "Trusting Thee for full salvation,",
+        "Great and free."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I am trusting Thee for pardon;",
+        "At Thy feet I bow;",
+        "For Thy grace and tender mercy,",
+        "Trusting now."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I am trusting Thee to guide me;",
+        "Thou alone shalt lead;",
+        "Every day and hour supplying",
+        "All my need."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I am trusting Thee, Lord Jesus;",
+        "Never let me fall;",
+        "I am trusting Thee forever,",
+        "And for all."
+      ]
+    }
+  ]
+}

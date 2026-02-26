@@ -1,0 +1,70 @@
+{
+  "number": "118",
+  "title": "The First Noel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The first noel the angel did say",
+        "Was to certain poor shepherds in fields where they lay;",
+        "In fields where they lay keeping their sheep,",
+        "On a cold winter\u0027s night that was so deep."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Noel, Noel, Noel, Noel,",
+        "Born is the King of Israel"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "They looked up and saw a star",
+        "Shining in the east, beyond them far,",
+        "And to the earth it gave great light,",
+        "And so it continued both day and night."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And by the light of that same star,",
+        "Three wise men came from country far,",
+        "To seek for a King was their intent,",
+        "And to follow the star wherever it went."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "This star drew nigh to the northwest,",
+        "O\u0027er Bethlehem it took its rest,",
+        "And there it did both stop and stay,",
+        "Right over the place where Jesus lay."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Then entered in those wise men three,",
+        "Full reverently upon the knee,",
+        "And offered there, in His presence,",
+        "Their gold, and myrrh, and frankincense."
+      ]
+    }
+  ]
+}

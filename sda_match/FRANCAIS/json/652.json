@@ -1,0 +1,36 @@
+{
+  "number": "652",
+  "title": "Quand la nuit étend son voile",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand la nuit étend ses voiles",
+        "Et que l\u0027ombre va venir,",
+        "À vous voir, essaim d\u0027étoiles,",
+        "Je me sens le coeur frémir.",
+        "Sous le dôme bleu des nues,",
+        "Dans le frais jardin des cieux,",
+        "De mon coeur si bien connues,",
+        "Je vous suis toujours des yeux. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Alphabet dont Diou compose",
+        "Ce langage aux lettres d\u0027or,",
+        "Que la nuit, quand tout repose,",
+        "Il nous parle et parle encor.",
+        "Ô splendours que Dieu marie,",
+        "Pour écrire au ciel obscur,",
+        "Le plus doux des noms : Patrie,",
+        "Sur le livre fait d\u0027azur. (bis)"
+      ]
+    }
+  ]
+}

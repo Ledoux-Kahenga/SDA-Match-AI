@@ -1,0 +1,71 @@
+{
+  "number": "492",
+  "title": "En ce monde de tristesse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "En ce monde de tristesse,",
+        "Seigneur, conduis-moi,",
+        "Prends pitié de ma faiblesse,",
+        "Tiens-moi près de toi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ô tout-puissant Roi (bis)",
+        "Toujours, toujours garde-moi,",
+        "Dans la paix en toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si je perds toute espérance,",
+        "Ranime ma foi!",
+        "Aide-moi dans la souffrance",
+        "À m\u0027attendre à toi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si mes amis me délaissent,",
+        "Oh! reste avec moi!",
+        "Fais, ô Dieu, qu\u0027ils reconnaissent",
+        "Que je suis à toi!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand passera cette terre,",
+        "Prends-moi près de toi!",
+        "Ton nom que j\u0027aime et révère",
+        "Sera tout pour moi."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Pour être un jour sur ton trône",
+        "Assis avec toi,",
+        "Et posséder ta couronne,",
+        "Seigneur, conduis-moi!"
+      ]
+    }
+  ]
+}

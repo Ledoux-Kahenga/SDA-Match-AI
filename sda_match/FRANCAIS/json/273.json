@@ -1,0 +1,66 @@
+{
+  "number": "273",
+  "title": "Seigneur! je nai rien...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur! je nai rien à toffrir",
+        "Quun coeur fatigué de souffrir,",
+        "Et qui, sans toi, ne peut guérir :",
+        "Je nai que ma misère.",
+        "Prends-moi tel que je suis,",
+        "Sans vertu, sans appui,",
+        "Tel que je suis, (bis)",
+        "Ô mon céleste Frère!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jai transgressé ta sainte loi;",
+        "Le péché vainqueur règne en moi;",
+        "Pour me présenter devant toi,",
+        "Je nai que ma souillure.",
+        "Prends-moi tel que je suis,",
+        "Sans vertu, sans appui,",
+        "Tel que je suis, (bis)",
+        "Lave mon âme inpure!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Faible est ma chair, faible est mon coeur;",
+        "Pour repousser le tentateur,",
+        "Ô mon divin Libérateur!",
+        "Je nai que ma faiblesse.",
+        "Prends-moi tel que je suis,",
+        "Sans vertu, sans appui,",
+        "Tel que je suis, (bis)",
+        "Subviens à ma détresse!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ton sang versé me blanchira,",
+        "Ton Saint-Esprit maffranchira,",
+        "Ta richesse menrichira,",
+        "Ô mon céleste Maître!",
+        "Prends-moi, faible et pécheur,",
+        "Sans vertu ni vigueur;",
+        "Ô mon Sauveur! Rends-moi vainqueur,",
+        "Et tel que je dois être!"
+      ]
+    }
+  ]
+}

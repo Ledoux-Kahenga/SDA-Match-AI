@@ -1,0 +1,62 @@
+{
+  "number": "472",
+  "title": "A Song of Heaven and Homeland",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sometimes I hear strange music,",
+        "Like none e\u0027er heard before,",
+        "Come floating softly earthward",
+        "As thro\u0027 heav\u0027n\u0027s open door:",
+        "It seems like angel voices,",
+        "In strains of joy and love,",
+        "That swell the mighty chorus",
+        "Around the throne above."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O sweet, celestial music,",
+        "Heard from a land afar-",
+        "The song of Heav\u0027n and Homeland,",
+        "Thro\u0027 doors God leaves ajar!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Now soft, and low, and restful,",
+        "It floods my soul with peace,",
+        "As if God\u0027s benediction",
+        "Bade all earth\u0027s troubles cease.",
+        "Then grander than the voices,",
+        "Of wind, and wave, and sea-",
+        "It fills the dome of heaven",
+        "With glorious harmony."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "This music haunts me ever,",
+        "Like something heard in dreams-",
+        "It seems to catch the cadence",
+        "Of heav\u0027nly winds and streams,",
+        "My heart is filled with rapture,",
+        "To think, some day to come,",
+        "I\u0027ll sing it with the angels-",
+        "The song of heav\u0027n and home."
+      ]
+    }
+  ]
+}

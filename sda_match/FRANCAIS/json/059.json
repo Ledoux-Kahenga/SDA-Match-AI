@@ -1,0 +1,66 @@
+{
+  "number": "059",
+  "title": "Saint envoyé du Père",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Saint envoyé du Père,",
+        "Comment te recevoir?",
+        "Désiré de la terre,",
+        "Son salut, son espoir?",
+        "Dans mon âme ravie",
+        "Viens resplendir, Seigneur,",
+        "Et faire de ma vie",
+        "Un hymne à ton honneur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027étais sans espérance,",
+        "Le ciel m\u0027était fermé.",
+        "J\u0027errais dans la souffrance,",
+        "De remords consumé;",
+        "Mais dans ma sombre voie",
+        "Tu m\u0027apparais, Seigneur.",
+        "Une ineffable joie",
+        "Succède à ma douleur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est ta seule tendresse",
+        "Qui dirige tes pas",
+        "Vers l\u0027âme pécheresse",
+        "Qui gémit ici-bas.",
+        "Touché de sa misère,",
+        "Tu viens... et dans ce jour",
+        "Tu quittes pour la terre",
+        "Ton glorieux séjour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bannis l\u0027inquiétude,",
+        "Pauvre coeur désolé!",
+        "Dans sa sollicitude",
+        "Jésus t\u0027a consolé.",
+        "Tu ne peux rien toi-même;",
+        "Remets ton avenir",
+        "À ce Sauveur qui t\u0027aime",
+        "Et qui veut te bénir."
+      ]
+    }
+  ]
+}

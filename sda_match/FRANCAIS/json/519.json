@@ -1,0 +1,73 @@
+{
+  "number": "519",
+  "title": "Joie au ciel!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Joie au ciel!",
+        "Écoutez, écoutez ces cantiques.",
+        "Le prodigue est de retour!",
+        "Il revient, il revient!",
+        "Ouvrez-vous, saints portiques!",
+        "Il revient affamé de pardon et d\u0027amour.",
+        "Son Père l\u0027attend :",
+        "«C\u0027est lui plus de doute,",
+        "Voici mon enfant!»",
+        "Plein de tendresse,",
+        "Il court, il presse",
+        "Dans ses bras le fils repentant."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Joie au ciel!",
+        "Écoutez, écoutez ces cantiques.",
+        "Le prodigue est de retour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Joie au ciel!",
+        "Écoutez, écoutez sa prière,",
+        "Car il pleure et se repent :",
+        "«J\u0027ai péché, j\u0027ai péché contre toi, tendre père,",
+        "Et j\u0027ose espérer d\u0027être encor ton enfant.»",
+        "Le père s\u0027écrie :",
+        "«Mon fils est sauvé!",
+        "Il vient à la vie!",
+        "Il est retrouvé!»",
+        "Le fils écoute,",
+        "Et son coeur doute",
+        "Qu\u0027un si beau jour se soit levé."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Joie au ciel!",
+        "«Apportez des vêtements de fête",
+        "Pour le voyageur lassé.",
+        "Qu\u0027au banquet de l\u0027amour ma demeure s\u0027apprête",
+        "Et dans nos chants joyeux oublions le passé!",
+        "Oui, que tout s\u0027efface,",
+        "Qu\u0027il ne reste plus",
+        "Mémoire ni trace",
+        "Des jours disparus.",
+        "Au fils que j\u0027aime,",
+        "Aujourd\u0027hui même,",
+        "Mon coeur et mes biens sont rendus.»"
+      ]
+    }
+  ]
+}

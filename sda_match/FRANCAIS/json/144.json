@@ -1,0 +1,51 @@
+{
+  "number": "144",
+  "title": "Sur ton Église universelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur ton Église universelle,",
+        "Objet constant de ton amour.",
+        "Oh! que ta grâce paternelle,",
+        "Seigneur! se répande en ce jour.",
+        "Tes enfants, avec confiance,",
+        "Partout fléchissent les genoux;",
+        "En toi seul est notre espérance,",
+        "Jésus! sois au milieu de nous!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Des promesses de ta Parole,",
+        "Daigne, seigneur, te souvenir!",
+        "Que ton Esprit saint nous console",
+        "Et nous apprenne à te bénir!",
+        "Ouvre nos yeux à ta lumière;",
+        "Change et maîtrise notre coeur,",
+        "Et que ton Église en prière",
+        "Obtienne une ère de bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que l\u0027Évangile se répande",
+        "De l\u0027aurore jusqu\u0027au couchant;",
+        "Que de tous côtés l\u0027on entende",
+        "Monter vers toi le même chant!",
+        "Que les peuples les plus sauvages",
+        "Viennent se ranger sous la croix,",
+        "Et que tous rendent leurs hommages",
+        "À l\u0027invincible Roi des rois!"
+      ]
+    }
+  ]
+}

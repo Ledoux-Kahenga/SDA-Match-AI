@@ -1,0 +1,39 @@
+{
+  "number": "085",
+  "title": "Jésus, agneau de Dieu!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, agneau de Dieu! Du sang de l\u0027alliance",
+        "Répandu sur la croix pour de pauvres pécheurs,",
+        "Jusqu\u0027à la fin des temps durera ta puissance,",
+        "Et tous les rachetés seront plus que vainqueurs."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le brigand converti trouva dans ce refuge,",
+        "Une pleine espérance à ses derniers moments;",
+        "Coupable comme lui, tremblant devant mon juge,",
+        "C\u0027est là que j\u0027ai cherché la fin de mes tourments."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la sainte cité par mon Dieu préparée,",
+        "Je chanterai l\u0027amour et le nom glorieux",
+        "Du berger qui chercha sa brebis égarée,",
+        "Et la prit dans ses bras pour la porter aux cieux."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "071",
+  "title": "Come Thou Almighty King",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Thou almighty King,",
+        "Help us Thy name to sing,",
+        "Help us to praise!",
+        "Father all glorious,",
+        "O\u0027er all victorious,",
+        "Come, and reign over us,",
+        "Ancient of Days!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Thou incarnate Word,",
+        "Gird on Thy mighty sword,",
+        "Our prayer attend;",
+        "Come, and Thy people bless,",
+        "And give Thy Word success;",
+        "Spirit of holiness,",
+        "On us descend!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Come, holy Comforter,",
+        "Thy sacred witness bear,",
+        "In this glad hour:",
+        "Thou who almighty art,",
+        "Now rule in every heart,",
+        "And ne\u0027er from us depart,",
+        "Spirit of power!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "To Thee, great One in Three,",
+        "Eternal praises be,",
+        "Hence, evermore:",
+        "Thy sovereign majesty",
+        "May we in glory see,",
+        "And to eternity",
+        "Love and adore!"
+      ]
+    }
+  ]
+}

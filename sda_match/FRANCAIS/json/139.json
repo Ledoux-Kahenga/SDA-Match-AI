@@ -1,0 +1,66 @@
+{
+  "number": "139",
+  "title": "Oh! Que ton joug est facile!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Que ton joug est facile!",
+        "Oh! Combien j\u0027aime ta loi!",
+        "Dieu saint, Dieu de l\u0027Évangile!",
+        "Elle est toujours devant moi.",
+        "De mes pas, c\u0027est la lumière,",
+        "C\u0027est le repos de mon coeur :",
+        "Mais pour la voir toute entière,",
+        "Ouvre mes yeux, bon Sauveur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Non, ta loi n\u0027est point pénible",
+        "Pour quiconque est né de toi;",
+        "Toute victoire est possible",
+        "À qui combat avec foi.",
+        "Seigneur! Dans ta forteresse",
+        "Aucun mal ne m\u0027atteindra;",
+        "Si je tremble, en ma faiblesse,",
+        "Ta droite me soutiendra."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "D\u0027un triste et rude esclavage",
+        "Affranchi par Jésus-Christ,",
+        "J\u0027ai part à ton héritage,",
+        "Aux secours de ton Esprit.",
+        "Au lieu d\u0027un maître sévère,",
+        "Prêt à juger, à punir,",
+        "Je sers le plus tendre Père,",
+        "Toujours prêt à me bénir."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu qui guides, qui consoles!",
+        "J\u0027ai connu que le bonheur",
+        "Est de garder tes paroles,",
+        "Et je les serre en mon coeur.",
+        "Fais-moi marcher dans ta voie",
+        "Et me plaire en tes statuts.",
+        "Si je cherche en toi ma joie,",
+        "Je ne serai pas confus."
+      ]
+    }
+  ]
+}

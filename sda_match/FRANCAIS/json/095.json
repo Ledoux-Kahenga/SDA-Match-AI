@@ -1,0 +1,61 @@
+{
+  "number": "095",
+  "title": "Je ne sais pourquoi...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais pourquoi, dans sa grâce",
+        "Jésus m\u0027a tant aimé,",
+        "Pourquoi par son sang il efface",
+        "Ma dette, mon péché."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Mais je sais qu\u0027en lui j\u0027ai la vie",
+        "Il m\u0027a sauvé dans son amour;",
+        "Et gardé par sa main meurtrie,",
+        "J\u0027attends l\u0027heure de son retour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais comment la lumière",
+        "Éclaire tout mon coeur,",
+        "Comment je compris ma misère",
+        "Et reçus mon Sauveur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais quelle est la mesure",
+        "De joie et de douleur",
+        "Que pour moi, faible créature,",
+        "Réserve mon Sauveur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne sais quand de la victoire",
+        "L'heure enfin sonnera,",
+        "Quand L'Agneau, L'Époux dans sa gloire,",
+        "Avec lui me prendra."
+      ]
+    }
+  ]
+}

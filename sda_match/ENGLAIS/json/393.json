@@ -1,0 +1,54 @@
+{
+  "number": "393",
+  "title": "Lord of the Sabbath",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of the Sabbath and its light,",
+        "I hail Thy hallowed day of rest;",
+        "It is my weary soul\u0027s delight,",
+        "The solace of my careworn breast,",
+        "The solace of my careworn breast."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O sacred day of peace and joy,",
+        "Thy hours are ever dear to me;",
+        "Ne\u0027er may a sinful thought destroy",
+        "The holy calm I find in thee,",
+        "The holy calm I find in thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "How sweetly now they glide along!",
+        "How hallowed is the calm they yield!",
+        "Transporting is their rapturous song,",
+        "And heavenly visions seem revealed,",
+        "And heavenly visions seem revealed."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O Jesus, let me ever hail",
+        "Thy presence with the day of rest;",
+        "Then will Thy servant never fail",
+        "To deem Thy Sabbath doubly blest,",
+        "To deem Thy Sabbath doubly blest."
+      ]
+    }
+  ]
+}

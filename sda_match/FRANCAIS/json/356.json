@@ -1,0 +1,58 @@
+{
+  "number": "356",
+  "title": "Mon Dieu! quelle guerre cruelle!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Dieu! quelle guerre cruelle!",
+        "Je trouve deux hommes en moi.",
+        "L\u0027un veut que, plein d\u0027amour pour toi,",
+        "Mon coeur te soit toujours fidèle;",
+        "L\u0027autre, à tes volontés rebelle,",
+        "Se révolte contre ta loi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027un, tout esprit et tout céleste,",
+        "Veut qu\u0027au ciel sans cesse attaché,",
+        "Et des biens éternels touché,",
+        "Je compte pour rien tout le reste;",
+        "Et l\u0027autre, par son poids funeste,",
+        "Me tient vers la terre penché."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hélas! en guerre avec moi-même,",
+        "Où pourrai-je trouver la paix?",
+        "Je veux, et n\u0027accomplis jamais;",
+        "Je veux, mais ô misère extrême!",
+        "Je ne fais pas le bien que j\u0027aime",
+        "Et fais le mal que je hais."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô grace! ô rayon salutaire!",
+        "Viens me mettre avec moi d\u0027accord;",
+        "Et, domptant par un doux effort",
+        "Cet homme qui t\u0027est si contraire,",
+        "Fais ton esclave volontaire",
+        "De cet esclave de la mort!"
+      ]
+    }
+  ]
+}

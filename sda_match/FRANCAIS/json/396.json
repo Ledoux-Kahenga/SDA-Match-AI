@@ -1,0 +1,50 @@
+{
+  "number": "396",
+  "title": "Sainte Sion",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sainte Sion, ô patrie éternelle!",
+        "Palais sacré qu\u0027habite le grand Roi.",
+        "Où doit sans fin régner l\u0027âme fidèle,",
+        "Quoi de plus doux que de penser à toi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans tes parvis tout est joie, allégresse,",
+        "Chants de triomphe, ineffables plaisirs;",
+        "Là, plus de deuil, plus de maux, de tristesse;",
+        "Là, plus d\u0027ennuis, de langueurs, de soupirs."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tes habitants ne craignent plus l\u0027orage;",
+        "Ils sont au port, ils y sont pour jamais.",
+        "Leur ciel est pur, il n\u0027a plus de nuage;",
+        "Dieu dans leur coeur fait demeurer sa paix."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Sauveur! qui, par ton sacrifice,",
+        "À ton enfant ouvris ces nouveaux dieux,",
+        "Tu m\u0027as couvert de ta sainte justice;",
+        "Vers ta Sion j\u0027élève tous mes voeux."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "146",
+  "title": "Mon âme, en doux transports",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon âme, en doux transports fais éclater ta joie!",
+        "Oui, devant mon Sauveur, (bis)",
+        "Aux saints enfants de Dieu qu\u0027aujourd\u0027hui l\u0027on me voie",
+        "Raconter mon bonheur! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, le bon Berger, me tient sous sa houlette,",
+        "Et je connais sa voix, (bis)",
+        "Je suis en son amour et ma ioie est parfaite",
+        "Au sentier de ses lois. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quel est donc mon désir et ma plus chère attente,",
+        "O mon Roi, mon Seigneur! (bis)",
+        "Oh! c\u0027est que toujours plus, par ta grâce puissante;",
+        "Tu règnes sur mon coeur! (bis)"
+      ]
+    }
+  ]
+}

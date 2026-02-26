@@ -1,0 +1,54 @@
+{
+  "number": "039",
+  "title": "Oui, ton amour...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, ton amour est un amour sublime;",
+        "Il est plus haut que la plus haute cime,",
+        "Il est profond comme l\u0027azur des cieux.",
+        "Que suis-je, ô Dieu!",
+        "Pour en sonder l\u0027abîme mystérieux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pourtant, Seigneur, si je ne puis comprendre",
+        "Ah ! Que du moins ma voix se fasse entendre,",
+        "Et que mon coeur, par l\u0027amour soulevé,",
+        "Chante aujourd\u0027hui l\u0027amour puissant et tendre",
+        "Qui m\u0027a sauvé!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Quel amour! Il m\u0027entoure, il m\u0027inonde.",
+        "C\u0027est une mer calme, pure, profonde,",
+        "Qui se déroule au regard de ma foi.",
+        "Doux océan, que murmure ton onde? ...",
+        "\"Pour toi, pour toi.\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, c\u0027est pour moi, je le crois et j\u0027adore",
+        "Ô Christ Sauveur! Qu\u0027il retentisse encore",
+        "Ce mot divin, ce mot de ton amour!",
+        "Redis-le-moi, jusqu\u0027à la douce aurore",
+        "De ton retour!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "594",
+  "title": "Heir of the Kingdom",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Heir of the kingdom, O why dost thou slumber?",
+        "Why art thou sleeping so near thy blest home?",
+        "Wake thee, arouse thee, and gird on thine armor,",
+        "Speed, for the moments are hurrying on."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Heir of the kingdom, say, why dost thou linger?",
+        "How canst thou tarry in sight of the prize?",
+        "Up, and adorn thee, the Savior is coming;",
+        "Haste to receive Him descending the skies."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Earth\u0027s mighty nations, in strife and commotion,",
+        "Tremble with terror, and sink in dismay;",
+        "Listen, \u0027tis nought but the chariot\u0027s loud rumbling;",
+        "Heir of the kingdom, no longer delay."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Stay not, O stay not for earth\u0027s vain allurements!",
+        "See how its glory is passing away;",
+        "Break the strong fetters the foe hath bound o\u0027er thee;",
+        "Heir of the kingdom, turn, turn thee away."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Keep the eye single, the head upward lifted;",
+        "Watch for the glory of earth\u0027s coming King;",
+        "Lo! o\u0027er the mountaintops light is now breaking;",
+        "Heirs of the kingdom, rejoice ye and sing."
+      ]
+    }
+  ]
+}

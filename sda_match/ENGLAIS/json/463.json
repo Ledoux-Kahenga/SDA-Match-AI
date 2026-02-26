@@ -1,0 +1,42 @@
+{
+  "number": "463",
+  "title": "Peace, Perfect Peace",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Peace, perfect peace, in this dark world of sin?",
+        "The blood of Jesus whispers peace within."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Peace, perfect peace, by thronging duties pressed?",
+        "To do the will of Jesus: this is rest."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Peace, perfect peace, with loved ones far away?",
+        "In Jesus\u0027 keeping we are safe, and they."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Peace, perfect peace, our future all unknown?",
+        "Jesus we know, and He is on the throne."
+      ]
+    }
+  ]
+}

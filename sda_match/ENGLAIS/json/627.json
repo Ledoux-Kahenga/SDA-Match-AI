@@ -1,0 +1,50 @@
+{
+  "number": "627",
+  "title": "Jacob\u0027s Ladder",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We are climbing Jacob\u0027s ladder,",
+        "We are climbing Jacob\u0027s ladder,",
+        "We are climbing Jacob\u0027s ladder,",
+        "Soldiers of the cross."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Every round goes higher, higher,",
+        "Every round goes higher, higher,",
+        "Every round goes higher, higher,",
+        "Soldiers of the cross."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sinner, do you love my Jesus?",
+        "Sinner, do you love my Jesus?",
+        "Sinner, do you love my Jesus?",
+        "Soldiers of the cross."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "If you love him, why not serve him?",
+        "If you love him, why not serve him?",
+        "If you love him, why not serve him?",
+        "Soldiers of the cross."
+      ]
+    }
+  ]
+}

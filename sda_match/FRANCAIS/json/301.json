@@ -1,0 +1,72 @@
+{
+  "number": "301",
+  "title": "La foi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La foi fait tomber sous nos yeux",
+        "Les plus fortes murailles;",
+        "La foi nous rend victorieux",
+        "Et gagne les batailles."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La foi nous ouvre les trésors",
+        "De la toute-puissance,",
+        "Les plus faibles deviennent forts",
+        "Sous sa sainte influence."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Couverts de ce saint bouclier,",
+        "Nous n\u0027avons nulle crainte.",
+        "Qui sait en Dieu se confier",
+        "Du mal brave l\u0027atteinte."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que n\u0027ont pas souffert les héros",
+        "Dont nous suivons la trace!",
+        "Que de dangers, que de travaux,",
+        "Mais quelle sainte audace!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Que leur victoire et leurs combats",
+        "Enflamment notre zèle!",
+        "Croyons et courons sur leurs pas :",
+        "Notre Chef nous appelle."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Qui croit en lui peut résister",
+        "Au plus terrible orage,",
+        "Le Seigneur le fait aborder",
+        "À l\u0027éternel rivage."
+      ]
+    }
+  ]
+}

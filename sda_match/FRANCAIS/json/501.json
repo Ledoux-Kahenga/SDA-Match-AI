@@ -1,0 +1,48 @@
+{
+  "number": "501",
+  "title": "Lève-toi, lève-toi...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lève-toi, lève-toi,",
+        "À l\u0027Appel du divin Roi!",
+        "C\u0027est aux cimes de lumière",
+        "Qu\u0027il te mène par la foi;",
+        "De ses pas sur cette terre",
+        "Suis les traces sans effroi.",
+        "Lève-toi, lève-toi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le front haut, le front haut,",
+        "Brave le plus dur assaut!",
+        "L\u0027ennemi t\u0027attend peut-être,",
+        "Mais il s\u0027enfuira bientôt",
+        "S\u0027il te voit, du Christ, ton Maître,",
+        "Élever le saint drapeau.",
+        "Le front haut, le front haut."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "En avant, en avant!",
+        "Garde en toi l\u0027espoir vivant!",
+        "Qu\u0027on entende sur la route",
+        "Malgré tout monter ton chant;",
+        "Chasse au loin l\u0027ombre du doute,",
+        "Va d\u0027un coeur simple et fervent,",
+        "En avant, en avant!"
+      ]
+    }
+  ]
+}

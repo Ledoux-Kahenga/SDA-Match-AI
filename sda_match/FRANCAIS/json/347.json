@@ -1,0 +1,66 @@
+{
+  "number": "347",
+  "title": "Debout, sainte cohorte",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Debout, sainte cohorte,",
+        "Soldats du Roi des rois!",
+        "Tenez d\u0027une main forte",
+        "L\u0027étendard de la croix!",
+        "Au sentier de la gloire",
+        "Jésus-Christ vous conduit;",
+        "De victoire en victoire",
+        "Il mène qui le suit,"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La trompette résonne;",
+        "Debout ! Vaillants soldats!",
+        "L\u0027immortelle couronne",
+        "Est le prix des combats.",
+        "Si l\u0027ennemi fait rage,",
+        "Soyez fermes et forts;",
+        "Redoublez de courage,",
+        "S\u0027il redouble d\u0027efforts."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Debout pour la bataille,",
+        "Partez, n\u0027hésitez plus!",
+        "Pour que nul ne défaille,",
+        "Regardez à Jésus!",
+        "De l\u0027armure invincible,",
+        "Soldats, revêtez-vous!",
+        "Le triomphe est possible",
+        "Pour qui lutte à genoux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Debout, debout encore!",
+        "Luttez jusqu\u0027au matin;",
+        "Déjà brille l\u0027aurore",
+        "À l\u0027horizon lointain.",
+        "Bientôt, jetant nos armes",
+        "Aux pieds du Roi des rois!",
+        "Les chants après les larmes,",
+        "Le trône après la croix!"
+      ]
+    }
+  ]
+}

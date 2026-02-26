@@ -1,0 +1,62 @@
+{
+  "number": "099",
+  "title": "Mon Sauveur m\u0027aime",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Sauveur m\u0027aime,",
+        "Quel ferme appui pour ma foi!",
+        "L\u0027amour suprême",
+        "Descend vers moi",
+        "Dieu vint sur la terre",
+        "Vivre en homme de douleur;",
+        "Voyant ma misère,",
+        "Il m\u0027ouvre son coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jésus, Jésus,",
+        "Qui peut sonder ton amour?",
+        "Jésus, Jésus,",
+        "Je t\u0027aime en retour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Sauveur m\u0027aime,",
+        "Malgré mon indignité,",
+        "Toujours le même,",
+        "Plein de pitié.",
+        "Il voit ma souffrance,",
+        "Il enlève mon souci,",
+        "Son amour immense",
+        "Est mon sûr abri."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Sauveur m\u0027aime,",
+        "Comme un joyau précieux",
+        "Du diadème",
+        "Qu\u0027il porte aux cieux.",
+        "Sa vie éternelle,",
+        "Il la partage avec moi,",
+        "Sa gloire immortelle,",
+        "Il l\u0027offre à ma foi."
+      ]
+    }
+  ]
+}

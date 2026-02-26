@@ -1,0 +1,52 @@
+{
+  "number": "069",
+  "title": "Lord, Make Us More Holy",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, make us more holy;",
+        "Lord, make us more holy;",
+        "Lord, make us more holy",
+        "Until we meet again."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, make us more faithful;",
+        "Lord, make us more faithful;",
+        "Lord, make us more faithful",
+        "Until we meet again."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, make us more humble;",
+        "Lord, make us more humble;",
+        "Lord, make us more humble",
+        "Until we meet again."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, make us more loving;",
+        "Lord, make us more loving;",
+        "Lord, make us more loving",
+        "Until we meet again.",
+        "Like Jesus, the Savior,",
+        "Until we meet again."
+      ]
+    }
+  ]
+}

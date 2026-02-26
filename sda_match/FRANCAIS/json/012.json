@@ -1,0 +1,66 @@
+{
+  "number": "012",
+  "title": "Oui, je bénirai Dieu",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, je bénirai Dieu tout le temps de ma vie;",
+        "Les justes l\u0027entendront;",
+        "Des glorieux transports de mon âme ravie",
+        "Ils se réjouiront,",
+        "Ils se séjouiront."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Chrétiens, magnifions et louons tous ensemble",
+        "Le beau nom du Sauveur!",
+        "Ses élus, à leurs cris, sous son aile il rassemble,",
+        "Et chasse leur frayeur,",
+        "Et chasse leur frayeur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027ange de l\u0027Éternel se campe avec puissance",
+        "Autour de ses enfants;",
+        "Il les garde et soutient; il est leur délivrance",
+        "Dans leurs dangers pressants,",
+        "Dans leurs dangers pressants."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Venez et savourez, sous son paisible empire,",
+        "Sa fidèle bonté.",
+        "Oh! que l\u0027homme est heureux, qui vers Dieu se retire",
+        "En sa calamité,",
+        "En sa calamité."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu protège ses saints; il rachète leur âme;",
+        "Il garde tous leurs os.",
+        "Oui, l\u0027homme qui le craint et qui son nom réclame",
+        "Vivra dans le repos,",
+        "Vivra dans le repos."
+      ]
+    }
+  ]
+}

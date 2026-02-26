@@ -1,0 +1,54 @@
+{
+  "number": "598",
+  "title": "Il faisait nuit...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il faisait nuit, et battu par l\u0027orage,",
+        "Le frêle esquif luttait contre les flots;",
+        "Le vent toujours l\u0027éloignait de la plage,",
+        "Et déjouait l\u0027effort des matelots.",
+        "Choeur",
+        "Quand tout à coup une vive lumière",
+        "Jette l\u0027émoi dans leurs coeurs agités;",
+        "Tous ont cru, comme un ombre légère,",
+        "Quelqu\u0027un marcher sur les flots irrités."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mais, ô bonheur, une voix bien connue,",
+        "Des passagers a dissipé l\u0027effroi;",
+        "L\u0027ombre s\u0027efface et Jésus, à leur vue,",
+        "S\u0027offre et leur dit: «Rassurez-vous, c\u0027est moi!»",
+        "Choeur",
+        "«Maître, permets que jusqu\u0027à toi sur l\u0027onde",
+        "Je marche aussi», dit Céphas plein d\u0027ardeur.",
+        "«Viens!» dit Jésus, et sur la mer profonde,",
+        "L\u0027heureux disciple approche du Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais au fracas du vent, de la tempête,",
+        "Au bruit du flot qui roule et rebondit,",
+        "L\u0027effroi le gagne, il hésite, il s\u0027arrête;",
+        "Il a douté, sa foi s\u0027évanouit.",
+        "Choeur",
+        "Jésus entend ses accents de détresse,",
+        "Lui tend les bras et calme son émoi.",
+        "Que son approche est mêlé de tendresse",
+        "Quand il lui dit: «Pourquoi manquer de foi?»"
+      ]
+    }
+  ]
+}

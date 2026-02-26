@@ -1,0 +1,50 @@
+{
+  "number": "285",
+  "title": "Jesus Calls Us",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus calls us o\u0027er the tumult",
+        "Of our life\u0027s wild, restless sea;",
+        "Day by day His sweet voice soundeth,",
+        "Saying, \"Christian, follow me!\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus calls us from the worship",
+        "Of the vain world\u0027s golden store,",
+        "From each idol that would keep us,",
+        "Saying, \"Christian, love me more!\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In our joys and in our sorrows,",
+        "Days of toil and hours of ease,",
+        "Still He calls, in cares and pleasures,",
+        "\"Christian, love me more than these!\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus calls us! By Thy mercies,",
+        "Savior, may we hear Thy call,",
+        "Give our hearts to Thine obedience,",
+        "Serve and love Thee best of all."
+      ]
+    }
+  ]
+}

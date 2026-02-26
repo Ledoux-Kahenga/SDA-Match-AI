@@ -1,0 +1,50 @@
+{
+  "number": "021",
+  "title": "Immortal, Invisible, God Only Wise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Immortal, invisible, God only wise,",
+        "In light inaccessible hid from our eyes,",
+        "Most blessed, most glorious, the Ancient of Days,",
+        "Almighty, victorious, Thy great Name we praise."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Unresting, unhasting, and silent as light,",
+        "Nor wanting, nor wasting, Thou rulest in might;",
+        "Thy justice, like mountains, high soaring above",
+        "Thy clouds, which are fountains of goodness and love."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To all life Thou givest to both great and small;",
+        "In all life Thou livest, the true life of all;",
+        "We blossom and flourish like leaves on the tree,",
+        "And wither and perish - but naught changeth Thee."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Great Father of glory, pure Father of light,",
+        "Thine angels adore Thee, all veiling their sight;",
+        "All laud we would render; O help us to see",
+        "\u0027Tis only the splendour of light hideth Thee!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "310",
+  "title": "I Would Draw Nearer to Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I would draw nearer to Jesus, In His sweet presence abide,",
+        "Constantly trying to serve Him, Safe and secure at His side.",
+        "I would draw nearer to Jesus, I would draw nearer to Him;",
+        "Fully surrendered each moment, I would draw nearer to Him."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I would draw nearer to Jesus, Nothing withholding from Him,",
+        "Knowing He loves to be gracious, I would draw nearer to Him.",
+        "I would draw nearer to Jesus, I would draw nearer to Him;",
+        "Fully surrendered each moment, I would draw nearer to Him."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I would draw nearer to Jesus, Seeking His strength to be true,",
+        "Willing to tell of His goodness, Gladly His blest will to do.",
+        "I would draw nearer to Jesus, I would draw nearer to Him;",
+        "Fully surrendered each moment, I would draw nearer to Him."
+      ]
+    }
+  ]
+}

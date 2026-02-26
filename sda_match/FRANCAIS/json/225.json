@@ -1,0 +1,72 @@
+{
+  "number": "225",
+  "title": "Viens à la croix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à la croix, âme perdue,",
+        "Brebis sans berger :",
+        "Tu verras une main tendue",
+        "Pour te sauver."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à la croix, âme souillée,",
+        "Pécheur repentant;",
+        "Là tu seras purifiée",
+        "En un instant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à la croix, âme chargée",
+        "De pesants fardeaux;",
+        "Là tu trouveras, soulagée,",
+        "Le vrai repos."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à la croix, âme affaiblie,",
+        "Chrétien chancelant;",
+        "Là se trouvent force, énergie,",
+        "Secours puissant."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à la croix, âme assiégée",
+        "Par le tentateur;",
+        "Là ta victoire est assurée",
+        "Dans le Seigneur."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Dans tes soucis, tes deuils, tes larmes,",
+        "Entends cette voix",
+        "Qui te dit : Viens, dans tes alarmes,",
+        "Viens à la croix!"
+      ]
+    }
+  ]
+}

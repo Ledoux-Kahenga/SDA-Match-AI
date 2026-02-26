@@ -1,0 +1,39 @@
+{
+  "number": "485",
+  "title": "Ce que Jésus-Christ nous demande",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ce que Jésus-Christ nous demande",
+        "C\u0027est le meilleur de notre amour.",
+        "C\u0027est, avant que l\u0027ombre descende,",
+        "Le frais matin de notre jour. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est le pas joyeux qui s\u0027élance",
+        "Du voyageur à son départ;",
+        "C\u0027est, dans la moisson qui commence,",
+        "Les beaux épis qu\u0027on met à part. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! plaignons le retard funeste",
+        "De ceux qui, par le soir surpris,",
+        "N\u0027offrent au Seigneur que le reste",
+        "De nos jours que le monde a flétris! (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "306",
+  "title": "Draw Me Nearer",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I am thine, O Lord, I have heard Thy voice,",
+        "And it told Thy love to me;",
+        "But I long to rise in the arms of faith",
+        "And be closer drawn to Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Draw me nearer, nearer, blessed Lord,",
+        "To the cross where Thou hast died.",
+        "Draw me nearer, nearer, nearer, blessed Lord,",
+        "To Thy precious, bleeding side."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Consecrate me now to Thy service, Lord,",
+        "By the power of grace divine;",
+        "Let my soul look up with a steadfast hope,",
+        "And my will be lost in Thine."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O the pure delight of a single hour",
+        "That before Thy throne I spend,",
+        "When I kneel in prayer, and with Thee, my God,",
+        "I commune as friend with friend!"
+      ]
+    }
+  ]
+}

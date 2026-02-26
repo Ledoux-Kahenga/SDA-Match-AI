@@ -1,0 +1,54 @@
+{
+  "number": "125",
+  "title": "Joy to the World",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Joy to the world, the Lord is come!",
+        "Let earth receive her King;",
+        "Let every heart prepare Him room,",
+        "And heaven and nature sing, And heaven and nature sing,",
+        "And heaven, and heaven and nature sing."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Joy to the earth, the Savior reigns!",
+        "Let men their songs employ;",
+        "While fields and floods, rocks, hills, and plains,",
+        "Repeat the sounding joy, Repeat the sounding joy,",
+        "Repeat, repeat the sounding joy."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "No more let sin and sorrow grow,",
+        "Nor thorns infest the ground;",
+        "He comes to make His blessings flow",
+        "Far as the curse is found, Far as the curse is found,",
+        "Far as, far as the curse is found."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "He rules the world with truth and grace,",
+        "And makes the nations prove",
+        "The glories of His righteousness,",
+        "And wonders of His love, And wonders of His love,",
+        "And wonders, and wonders of His love."
+      ]
+    }
+  ]
+}

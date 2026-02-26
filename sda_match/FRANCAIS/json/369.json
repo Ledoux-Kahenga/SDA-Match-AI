@@ -1,0 +1,71 @@
+{
+  "number": "369",
+  "title": "En ce triste monde...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "En ce triste monde, aucune puissance",
+        "Ne peut m\u0027apporter le bonheur;",
+        "Mais de mon Sauveur la sainte présence",
+        "Donne paix et joie à mon coeur.",
+        "Mais de mon Sauveur la sainte présence",
+        "Donne paix et joie à mon coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans les jours mauvais, quand gronde l\u0027orage,",
+        "J\u0027implore le secours divin.",
+        "Mon Sauveur me donne et force et courage",
+        "Pour continuer mon chemin.",
+        "Mon Sauveur me donne et force et courage",
+        "Pour continuer mon chemin."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque dans la nuit nul rayon n\u0027éclaire",
+        "Le chemin où je dois marcher,",
+        "Dans l\u0027ombre soudain jaillit la lumière,",
+        "Et sa voix vient me rassurer.",
+        "Dans l\u0027ombre soudain jaillit la lumière,",
+        "Et sa voix vient me rassurer."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Malgré mes erreurs, iI soutient ma vie,",
+        "Il me comble de ses bontés;",
+        "Je serai biontôt au ciel, ma patrie,",
+        "Au séjour de ses rachetés.",
+        "Je serai biontôt au ciel, ma patrie,",
+        "Au séjour de ses rachetés."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour merveilloux, lorsque avec les anges,",
+        "Dans le ciel, tes heureux élus",
+        "Pourront entonner l\u0027hymne de louanges,",
+        "À ta gloire, ô Seigneur Jésus!",
+        "Pourront entonner l\u0027hymne de louanges,",
+        "À ta gloire, ô Seigneur Jésus!"
+      ]
+    }
+  ]
+}

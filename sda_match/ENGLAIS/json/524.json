@@ -1,0 +1,61 @@
+{
+  "number": "524",
+  "title": "\u0027Tis So Sweet to Trust in Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis so sweet to trust in Jesus,",
+        "Just to take Him at His word;",
+        "Just to rest upon His promise,",
+        "Just to know, \"Thus saith the Lord.\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jesus, Jesus, how I trust Him!",
+        "How I\u0027ve proved Him o\u0027er and o\u0027er!",
+        "Jesus, Jesus, precious Jesus!",
+        "O for grace to trust Him more!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O how sweet to trust in Jesus,",
+        "Just to trust His cleansing blood;",
+        "Just in simple faith to plunge me",
+        "\u0027Neath the healing, cleansing flood!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Yes, \u0027tis sweet to trust in Jesus,",
+        "Just from sin and self to cease;",
+        "Just from Jesus simply taking",
+        "Life and rest, and joy and peace."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027m so glad I learned to trust Thee,",
+        "Precious Jesus, Savior, friend;",
+        "And I know that Thou art with me,",
+        "Wilt be with me to the end."
+      ]
+    }
+  ]
+}

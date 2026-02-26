@@ -1,0 +1,54 @@
+{
+  "number": "299",
+  "title": "Jour après jour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jour après jour, durant le grand voyage,",
+        "Gardons la foi, l\u0027espérance et l\u0027amour!",
+        "Les coeurs en haut, dans la nuit, sous l\u0027orage,",
+        "Voguons en paix, vers la celeste plage,",
+        "Jour après jour, jour après jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jour après jour suivons notre boussole!",
+        "À nos côtés tout passe sans retour;",
+        "Mais nous gardons l\u0027éternelle Parole",
+        "Qui nous soutient, nous guide et nous console",
+        "Jour après jour, jour après jour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jour après jour, jusqu\u0027à l\u0027heure dernière",
+        "Persévérons, sans arrêt, sans détour!",
+        "Bourgeois des cieux sur la terre étrangère,",
+        "Soldats du Christ, marchons sous sa bannière",
+        "Jour après jour, jour après jour!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jour après jour, les yeux vers la patrie,",
+        "Suivons Jésus jusqu\u0027au divin séjour!",
+        "Là, pour jamais, ô Prince de la vie,",
+        "Nous bénirons ta clémence infinie,",
+        "Jour après jour , jour après jour!"
+      ]
+    }
+  ]
+}

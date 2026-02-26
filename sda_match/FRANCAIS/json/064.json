@@ -1,0 +1,61 @@
+{
+  "number": "064",
+  "title": "J\u0027ai suivi Jésus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai suivi Jésus dans la plaine,",
+        "Lorsqu\u0027il guérissait tous les maux,",
+        "Qu\u0027il brisait du péché la chaîne,",
+        "Et soulageait tous les fardeaux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Qu\u0027il m\u0027est doux de suivre sa trace",
+        "En tous lieux, en tous lieux",
+        "En me dirigeant par sa grâce,",
+        "Vers les cieux, vers les cieux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je l\u0027ai suivi sur la colline,",
+        "Où je l\u0027ai vu transfiguré",
+        "Et j\u0027entendis la voix divine :",
+        "C\u0027est ici mon Fils bien-aimé!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je l\u0027ai suivi jusqu\u0027au calvaire,",
+        "Injurié par mille voix,",
+        "Il s\u0027avançait vers l\u0027adversaire,",
+        "Portant tout seul sa lourde croix."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je le suivrai toute ma vie,",
+        "Où qu\u0027il aille, en triomphateur,",
+        "Jusqu\u0027à la céleste patrie,",
+        "Où tout est paix, gloire et splendeur."
+      ]
+    }
+  ]
+}

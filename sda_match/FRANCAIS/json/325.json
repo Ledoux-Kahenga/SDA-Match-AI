@@ -1,0 +1,63 @@
+{
+  "number": "325",
+  "title": "À Jésus, je m\u0027abandonne...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À Jésus, je m\u0027abandonne",
+        "Ce qu\u0027il me dit, je le crois",
+        "Et je prends ce qu\u0027il me donne",
+        "La couronne avec la croix."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Compter sur lui d\u0027heure en heure",
+        "Tant que dure le combat",
+        "Que l\u0027on vive ou que l\u0027on meure",
+        "Compter sur lui, tout est là",
+        "Que l\u0027on vive ou que l\u0027on meure",
+        "Compter sur lui, tout est là."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que si l\u0027ennemi se montre,",
+        "Mon coeur n\u0027en est point troublé",
+        "Avec Christ à sa rencontre",
+        "Je puis aller sans trembler."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Suis-je en paix, vers la lumière",
+        "Mon chant s\u0027élève attendri",
+        "Pour se changer en prière",
+        "Si l\u0027horizon s\u0027assombrit."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027on m\u0027approuve ou qu\u0027on me blâme",
+        "Et demain comme aujourd\u0027hui",
+        "Je ne veux, quoi qu\u0027on réclame,",
+        "Jamais compter que sur lui."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "number": "393",
+  "title": "Vers le ciel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Vers le ciel, vers le ciel,",
+        "J\u0027entends, Jésus, ton appel,",
+        "Et mon coeur vers toi s\u0027élance,",
+        "Dans la joyeuse espérance",
+        "De te voir, Emmanuel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quel bonheur, quel bonheur",
+        "D\u0027être auprès de toi, Seigneur!",
+        "D\u0027entrer dans la cité sainte,",
+        "Délivré de toute crainte,",
+        "À l\u0027abri du tentateur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ici-bas, ici-bas,",
+        "Tout se flétrit sous nos pas.",
+        "De toi mon âme est avide;",
+        "Je voudrais, d\u0027un vol rapide,",
+        "Alter, ô Dieu! dans tes bras."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Saint espoir, saint espoir!",
+        "Jésus veut me recevoir",
+        "À la table de sa grace;",
+        "Il me réserve une place,",
+        "Où j\u0027irai bientôt m\u0027asseoir."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux jour, heureux jour",
+        "Où s\u0027ouvrira le séjour",
+        "De mon Sauveur que j\u0027adore.",
+        "Quand brillera ton aurore?",
+        "Je l\u0027attends, ô Dieu d\u0027amour!"
+      ]
+    }
+  ]
+}

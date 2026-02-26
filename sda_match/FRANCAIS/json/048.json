@@ -1,0 +1,54 @@
+{
+  "number": "048",
+  "title": "Tu m\u0027as aimé, Seigneur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027as aimé, Seigneur! avant que la lumière",
+        "Brillât sur l\u0027univers que ta voix a formé,",
+        "Et que l\u0027astre du jour, parcourant sa carrière.",
+        "Versât la vie à flots sur la nature entière.",
+        "Mon Dieu, tu m\u0027as aimé! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Dieu! tu m\u0027as aimé, quand sur la croix infâme",
+        "On vit de Jésus-Christ le corps inanimé,",
+        "Et quand pour m\u0027arracher à la terrible flamme,",
+        "Ton saint Fils a porté les crimes de mon âme,",
+        "Mon Dieu, tu m\u0027as aimé! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Dieu! tu m\u0027as aimé, quand par l\u0027Esprit de vie",
+        "Le feu de ton amour, en mon coeur allumé,",
+        "Ouvrit les nouveaux cieux à mon âme ravie;",
+        "Quand la paix fut en moi de sainteté suivie,",
+        "Mon Dieu, tu m\u0027as aimé! (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027aimeras toujours! ni la chair ni le monde,",
+        "Ni la mort, de tes dons n\u0027arrêteront le cours.",
+        "Où le mal abonda, ta grâce surabonde.",
+        "À ton amour, ô Dieu! que mon amour réponde,",
+        "Toi qui m\u0027aimes toujours. (bis)"
+      ]
+    }
+  ]
+}

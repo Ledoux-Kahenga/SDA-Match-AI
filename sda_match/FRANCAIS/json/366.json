@@ -1,0 +1,74 @@
+{
+  "number": "366",
+  "title": "Veille au matin",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Veille au matin,",
+        "Quand un ciel sans nuage",
+        "Semble annoncer",
+        "Un jour calme et serein.",
+        "C\u0027est dans ton coeur",
+        "Que peut gronder l\u0027orage",
+        "Qui fait tomber le pèlerin."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Veille au matin,",
+        "Veille le soir,",
+        "Veille et prie toujours."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Veille à midi,",
+        "Quand les bruits de la terre",
+        "Font oublier le céleste séjour;",
+        "Trouve un instant",
+        "Pour être solitaire",
+        "Dans la prière",
+        "Et dans l\u0027amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Veille le soir,",
+        "Quand se fait le silence;",
+        "Pense aux bienfaits",
+        "De ton céleste Ami;",
+        "Cherche avec soin",
+        "Sa divine présence,",
+        "Verse en son coeur",
+        "Tout ton souci."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Veille toujours,",
+        "En tous lieux, à toute heure.",
+        "Car l\u0027ennemi te guette",
+        "À chaque instant,",
+        "Pour se glisser",
+        "Dans la sainte demeure",
+        "Où doit régner",
+        "Le Tout-Puissant."
+      ]
+    }
+  ]
+}

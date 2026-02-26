@@ -1,0 +1,61 @@
+{
+  "number": "269",
+  "title": "Come, Holy Spirit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Holy Spirit, heavenly Dove,",
+        "With all Thy quickening powers;",
+        "Kindle a flame of sacred love",
+        "In these cold hearts of ours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O raise our thoughts from things below,",
+        "From vanities and toys!",
+        "Then shall we with fresh courage go",
+        "To reach eternal joys."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Awake our souls to joyful songs;",
+        "Let pure devotions rise;",
+        "Till praise employs our thankful tongues,",
+        "And doubt forever dies."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Father, we would no longer live",
+        "At this poor, dying rate;",
+        "To Thee our thankful love we give,",
+        "For Thine to us is great."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Holy Spirit, heavenly Dove,",
+        "With all Thy quickening powers;",
+        "Come, shed abroad a Savior\u0027s love,",
+        "And that shall kindle ours."
+      ]
+    }
+  ]
+}

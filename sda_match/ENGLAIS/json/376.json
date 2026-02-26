@@ -1,0 +1,61 @@
+{
+  "number": "376",
+  "title": "All Things Are Thine",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "All things are Thine; no gift have we,",
+        "Lord of all gifts, to offer Thee;",
+        "And hence with grateful hearts today,",
+        "Thine own before Thy feet we lay."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thy will was in the builder\u0027s thought;",
+        "Thy hand unseen amidst us wrought;",
+        "Thro\u0027 mortal motive, scheme and plan,",
+        "Thy wise, eternal purpose ran."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "No lack Thy perfect fullness knew;",
+        "For human needs and longings grew",
+        "This house of prayer- this home of rest.",
+        "Here may Thy saints be often blessed."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "In weakness and in want we call",
+        "On Thee, for whom the heav\u0027ns are small;",
+        "Thy glory is Thy children\u0027s good,",
+        "Thy joy Thy tender Fatherhood."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "O Father! deign these walls to bless;",
+        "Make this the abode of righteousness,",
+        "And let these doors a gateway be",
+        "To lead us from ourselves to Thee!"
+      ]
+    }
+  ]
+}

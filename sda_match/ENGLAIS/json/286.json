@@ -1,0 +1,56 @@
+{
+  "number": "286",
+  "title": "Wonderful Words of Life",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sing them over again to me,",
+        "Wonderful words of life,",
+        "Let me more of their beauty see,",
+        "Wonderful words of life;",
+        "Words of life and beauty",
+        "Teach me faith and duty."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Beautiful words, wonderful words,",
+        "Wonderful words of life,",
+        "Beautiful words, wonderful words,",
+        "Wonderful words of life."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Christ, the bless\u0027d One, gives to all",
+        "Wonderful words of life;",
+        "Sinner, list to the loving call,",
+        "Wonderful words of life;",
+        "All so freely given,",
+        "Wooing us to heaven."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sweetly echo the Gospel call,",
+        "Wonderful words of life;",
+        "Offer pardon and peace to all,",
+        "Wonderful words of life;",
+        "Jesus, only Savior,",
+        "Sanctify forever."
+      ]
+    }
+  ]
+}

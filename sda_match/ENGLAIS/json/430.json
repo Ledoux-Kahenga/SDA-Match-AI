@@ -1,0 +1,50 @@
+{
+  "number": "430",
+  "title": "Joy By and By",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O there\u0027ll be joy when the work is done,",
+        "Joy when the reapers gather home,",
+        "Bringing the sheaves at set of sun",
+        "To the New Jerusalem."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Joy, (joy) joy, there\u0027ll be joy by and by,",
+        "Joy, (joy) joy, where the joys never die;",
+        "Joy, (joy) joy, for the day draweth nigh",
+        "When the workers gather home."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sweet are the songs that we hope to sing,",
+        "Grateful the thanks our hearts shall bring,",
+        "Praising forever Christ our King",
+        "In the New Jerusalem."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pure are the joys that await us there,",
+        "Many the golden mansions fair;",
+        "Jesus Himself doth them prepare,",
+        "In the New Jerusalem."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "number": "333",
+  "title": "Seigneur, sanctifie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, sanctifie",
+        "Nos jours, nos moments;",
+        "Fais que notre vie",
+        "T\u0027honore en tout temps.",
+        "Que de ta présence",
+        "Parmi nous, pécheurs,",
+        "L\u0027heureuse influence",
+        "Pénètre nos coeurs."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous voulons sans cesse",
+        "Marcher par la foi,",
+        "Et, dans la détresse,",
+        "Regarder à toi.",
+        "Heureux qui repose",
+        "Sur son bras puissant!",
+        "On a toute chose",
+        "En te possédant.",
+        "\u003cimg src\u003d\"sounder.gif\" alt border\u003d\"0\" align WIDTH\u003d\"20\" HEIGHT\u003d\"19\"\u003e\u003c/a\u003e"
+      ]
+    }
+  ]
+}

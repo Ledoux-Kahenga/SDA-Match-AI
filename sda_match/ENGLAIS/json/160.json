@@ -1,0 +1,50 @@
+{
+  "number": "160",
+  "title": "Ride On in Majesty",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ride on! ride on in majesty!",
+        "Hark, all the tribes hosanna cry;",
+        "O Savior meek, pursue Thy road",
+        "With palms and scattered garments strowed."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ride on! ride on in majesty!",
+        "In lowly pomp ride on to die;",
+        "O Christ, Thy triumphs now begin",
+        "O\u0027er captive death and conquered sin."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ride on! ride on in majesty!",
+        "The winged squadrons of the sky",
+        "Look down with sad and wondering eyes",
+        "To see the approaching sacrifice."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ride on! ride on in majesty!",
+        "In lowly pomp ride on to die;",
+        "Bow Thy meek head to mortal pain,",
+        "Then take, O God, Thy power and reign."
+      ]
+    }
+  ]
+}

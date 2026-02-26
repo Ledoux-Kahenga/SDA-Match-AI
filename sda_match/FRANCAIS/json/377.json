@@ -1,0 +1,61 @@
+{
+  "number": "377",
+  "title": "Mon âme est dans la détresse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon âme est dans la détresse,",
+        "Combien j\u0027ai besoin de toi!",
+        "Seigneur, viens en ta tendresse,",
+        "Et par la main, conduis-moi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À chaque heure du jour,",
+        "Sauveur tendre et secourable,",
+        "Toi, le Puissant, l\u0027Adorable,",
+        "Garde-moi dans ton amour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Fais-moi sentir ma faiblesse,",
+        "Revêts-moi d\u0027humilité,",
+        "Que je tnouve en toi sans cesse,",
+        "Force, joie et charité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, si tu n\u0027es mon Guide,",
+        "Je vais rester en chemin.",
+        "Sans toi la route est aride",
+        "Pour le pauvre pèlerin."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si tu me conduis, qu\u0027importe",
+        "Tout le terrestre avenir;",
+        "Ton amour me réconforte,",
+        "Amour qui ne peut finir..."
+      ]
+    }
+  ]
+}

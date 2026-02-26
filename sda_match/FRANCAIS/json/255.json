@@ -1,0 +1,61 @@
+{
+  "number": "255",
+  "title": "Si vous saviez...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Si vous saviez quel Sauveur je possède",
+        "Il est l\u0027ami, le plus tendre de tous.",
+        "Pour moi devant le Père, il intercède",
+        "Oh! Je voudrais qu\u0027il fût aussi pour vous!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Mon Sauveur vous aime;",
+        "Ah! cherchez en lui.",
+        "Votre ami suprême,",
+        "Votre seul appui!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si vous saviez la paix douce et profonde",
+        "Que mon Sauveur, en mon âme apporta",
+        "Pour cette paix, que peut donner le monde?",
+        "Elle jaillit pour vous de Golgotha."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si vous saviez quelle douce espérance",
+        "Le Dieu de paix fait rayonner des cieux!",
+        "Combien sa voix sait calmer la souffrance",
+        "Et son regard rendre le coeur joyeux!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand vous saurez combien Jésus vous aime",
+        "Quand vous saurez combien son joug est doux,",
+        "Ne gardez pas ce trésor pour vous-même,",
+        "Mais proclamez ce qu\u0027il a fait pour vous!"
+      ]
+    }
+  ]
+}

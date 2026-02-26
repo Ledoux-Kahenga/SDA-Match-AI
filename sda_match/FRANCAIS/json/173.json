@@ -1,0 +1,50 @@
+{
+  "number": "173",
+  "title": "Notre labeur est accompli",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Notre labeur est accompli,",
+        "Le saint sabbat va commencer.",
+        "Profite de ce jour béni,",
+        "Mon âme, pour te reposer."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Rends grâce à ton Dieu dont l\u0027amour",
+        "Te procure un repos si doux;",
+        "Ce jour plus que tout autre jour,",
+        "Bénis ton Sauveur à genoux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que de mon coeur reconnaissant",
+        "Monte librement vers les cieux",
+        "Ma prière comme mon chant,",
+        "En ce saint jour si précieux!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le sabbat est pour ton enfant,",
+        "Seigneur, le gage du repos",
+        "Qui sera pour chaque croyant",
+        "La fin des luttes et des maux."
+      ]
+    }
+  ]
+}

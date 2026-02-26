@@ -1,0 +1,72 @@
+{
+  "number": "373",
+  "title": "Jésus est celui qui nous aime",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est celui qui nous aime,",
+        "Il est notre unique recours",
+        "Son amour est toujours le même",
+        "Dans les bons et les mauvais jours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est celui qui pardonne",
+        "Nos fautes, nos égarements,",
+        "Car son grand amour qui rayonne",
+        "Fait grâce aux pécheurs repentants."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est celui qui console.",
+        "Quand le chagrin brise nos coeurs,",
+        "Il peut d\u0027une seule parole",
+        "Apaiser toutes nos douleurs."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est celui qui libère",
+        "Des pièges vains du tentateur.",
+        "De notre cruel adversaire,",
+        "On est, par lui, toujours vainqueur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est celui qui nous garde",
+        "Dans les luttes et le danger,",
+        "Ne craignons rien, même s\u0027il tarde,",
+        "Il est là pour nous protiger."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est celui qui nous donne",
+        "La joie et le repos du coeur.",
+        "L\u0027amour dont Il nous environne",
+        "Nous assure le vrai bonheur."
+      ]
+    }
+  ]
+}

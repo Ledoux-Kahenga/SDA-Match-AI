@@ -1,0 +1,76 @@
+{
+  "number": "455",
+  "title": "Gémissant sous l\u0027esclavage",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gémissant sous l\u0027esclavage,",
+        "Dans la sombre nuit,",
+        "Amis, reprenez courage :",
+        "Déjà l\u0027aube luit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! joyeuse espérance.",
+        "Voici la délivrance!",
+        "Nous connaissons la puissance",
+        "De notre grand Libérateur,",
+        "Et nous vous disons : confiance!",
+        "Venez, donnez-lui votre coeur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que de larmes, que de chutes",
+        "Dans la sombre nuit!",
+        "Voici la fin de vos luttes :",
+        "Déjà l\u0027aube luit."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Prenant en dégoût la vie,",
+        "Coeurs découragés!",
+        "Que pourrait votre énergie,",
+        "Pauvres naufragés,"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lui, qui fit tomber nos chaînes",
+        "Et nous affranchit,",
+        "Voit aussi vos luttes vaines",
+        "Dans la sombre nuit..."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! joyeuse espérance,",
+        "Voici la délivrance!",
+        "Croyez donc à la puissance",
+        "De notre Grand Libérateur,",
+        "Et venez avec confiance;",
+        "Venez, donnez-lui votre coeur!"
+      ]
+    }
+  ]
+}

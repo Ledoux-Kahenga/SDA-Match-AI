@@ -1,0 +1,58 @@
+{
+  "number": "184",
+  "title": "Divin Sauveur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Divin Sauveur, toi que le Père envoie,",
+        "Jésus, mon Roi!",
+        "Sombre est ma nuit, douloureuse est ma voie,",
+        "Oh! viens à moi !",
+        "Jour après jour, viens affermir mes pas,",
+        "J\u0027espère en toi, Christ, ne me laisse pas!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À chaque instant, je vois s\u0027ouvrir l\u0027abîme,",
+        "Jésus, mon Roi!",
+        "Tu peux encor lui ravir sa victime,",
+        "Délivre-moi!",
+        "Quand je succombe aux attraits d\u0027ici-bas,",
+        "Je n\u0027ai que toi, Christ, ne me laisse pas!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Brise en mon coeur tout orgueil, toute gloire,",
+        "Jésus, mon Roi!",
+        "Sur l\u0027ennemi donne-moi la victoire,",
+        "Demeure en moi!",
+        "Pour être fort dans mes rudes combats,",
+        "Je viens à toi, Christ, ne me laisse pas!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dans le désert, tu partages mes luttes,",
+        "Jésus, mon Roi!",
+        "Toi seul connais mes sanglots et mes chutes,",
+        "Reste avec moi!",
+        "Sauveur du monde et vainqueur du trépas,",
+        "Je suis à toi, Christ, ne me laisse pas!"
+      ]
+    }
+  ]
+}

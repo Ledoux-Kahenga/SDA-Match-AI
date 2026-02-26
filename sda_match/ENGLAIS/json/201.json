@@ -1,0 +1,51 @@
+{
+  "number": "201",
+  "title": "Christ Is Coming",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christ is coming! let creation",
+        "Bid her groans and travail cease;",
+        "Let the glorious proclamation",
+        "Hope restore and faith increase;",
+        "Christ is coming! Christ is coming!",
+        "Come, Thou blessed Prince of Peace!",
+        "(Prince of Peace!)",
+        "Come, Thou blessed Prince of Peace!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Earth can now but tell the story",
+        "Of Thy bitter cross and pain;",
+        "She shall yet behold Thy glory",
+        "When Thou comest back to reign;",
+        "Christ is coming! Christ is coming!",
+        "Let each heart repeat the strain.",
+        "(repeat the strain)",
+        "Let each heart repeat the strain."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "With that \"blessed hope\" before us,",
+        "Let no harp remain unstrung;",
+        "Let the mighty advent chorus",
+        "Onward roll from tongue to tongue:",
+        "Christ is coming! Christ is coming!",
+        "Come, Lord Jesus, quickly come!",
+        "(quickly come!)",
+        "Come, Lord Jesus, quickly come!"
+      ]
+    }
+  ]
+}

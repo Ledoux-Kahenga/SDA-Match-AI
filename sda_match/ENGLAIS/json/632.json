@@ -1,0 +1,39 @@
+{
+  "number": "632",
+  "title": "Until Then",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My heart can sing when I pause to remember,",
+        "A heartache here is but a stepping stone.",
+        "Along a trail, that\u0027s winding always upward,",
+        "This troubled world, is not my final home."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "But until then, my heart will go on singing,",
+        "Until then, with joy I\u0027ll carry on,",
+        "Until the day my eyes behold the city,",
+        "Until the day God calls me home."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The things of earth will dim and loose their value,",
+        "If we recall they\u0027re borrowed for awhile;",
+        "And things of earth that cause the heart to tremble,",
+        "Remember there, will only bring a smile."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": "092",
+  "title": "This Is My Father\u0027s World ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "This is my Father\u0027s world,",
+        "And to my listening ears",
+        "All nature sings, and round me rings",
+        "The music of the spheres.",
+        "This is my Father\u0027s world:",
+        "I rest me in the thought",
+        "Of rocks and trees, of skies and seas;",
+        "His hand the wonders wrought."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "This is my Father\u0027s world,",
+        "The birds their carols raise,",
+        "The morning light, the lily white,",
+        "Declare their maker\u0027s praise.",
+        "This is my Father\u0027s world:",
+        "He shines in all that\u0027s fair;",
+        "In the rustling grass I hear Him pass;",
+        "He speaks to me everywhere."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "This is my Father\u0027s world.",
+        "O let me ne\u0027er forget",
+        "That though the wrong seems oft so strong,",
+        "God is the ruler yet.",
+        "This is my Father\u0027s world:",
+        "Why should my heart be sad?",
+        "The Lord is King; let the heavens ring!",
+        "God reigns; let the earth be glad!"
+      ]
+    }
+  ]
+}

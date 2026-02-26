@@ -1,0 +1,66 @@
+{
+  "number": "400",
+  "title": "I Come With Joy",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I come with joy to meet my Lord,",
+        "Forgiven, loved and free,",
+        "In awe and wonder to recall",
+        "His life laid down for me,",
+        "His life laid down for me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I come with Christians far and near",
+        "To find, as all are fed,",
+        "Our true community of love",
+        "In Christ\u0027s communion bread,",
+        "In Christ\u0027s communion bread."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "As Christ breaks bread for us to share",
+        "Each proud division ends.",
+        "That love that made us makes us one,",
+        "And strangers now are friends,",
+        "And strangers now are friends."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And thus with joy we meet our Lord.",
+        "His presence always near,",
+        "Is in such friendship better known:",
+        "We see and praise Him here,",
+        "We see and praise Him here."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Together met, together bound,",
+        "We\u0027ll go our diff\u0027rent ways,",
+        "And as His people in the world,",
+        "We\u0027ll live and speak His praise,",
+        "We\u0027ll live and speak His praise."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": "125",
+  "title": "Ô Saint-Esprit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Saint-Esprit! Descends, descends",
+        "Sur cette assemblée en prière",
+        "En nos coeurs faibles, languissants,",
+        "Répands ta force et ta lumière"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Saint-Esprit! Dévoile-nous",
+        "Nos interdits et nos idoles",
+        "Esprit de Dieu, saint et jaloux",
+        "Consume nos désirs frivoles"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Saint-Esprit! à ta clarté",
+        "Nous voulons tous marcher sans crainte",
+        "Sur un chemin de saintété",
+        "Conduis-nous vers la cité sainte."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Saint-Esprit! rends-nous vainqueurs",
+        "Dans nos combats, dans nos détresses,",
+        "Et pour armer nos faibles coeurs",
+        "Verse en eux toutes tes richesses"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, pour rester toujours debout,",
+        "Ce qu\u0027il nous faut, c\u0027est ta puissance;",
+        "Par elle seule, jusqu\u0027au bout",
+        "Nous lutterons sans défaillance."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Saint-Esprit! viens comme au jour",
+        "De la première Pentecôte,",
+        "Et par ta grâce, ô Dieu d\u0027amour",
+        "Que ce lieu soit la chambre haute."
+      ]
+    }
+  ]
+}

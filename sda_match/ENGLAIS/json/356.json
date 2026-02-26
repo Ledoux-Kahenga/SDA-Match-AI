@@ -1,0 +1,50 @@
+{
+  "number": "356",
+  "title": "All Who Love and Serve Your City",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "All who love and serve your city,",
+        "All who bear its daily stress,",
+        "All who cry for peace and justice,",
+        "All who curse and all who bless."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In your day of loss and sorrow,",
+        "In your day of helpless strife,",
+        "Honor, peace, and love retreating,",
+        "Seek the Lord, who is your life."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "For all days are days of judgment,",
+        "And the Lord is waiting still,",
+        "Drawing near His friends who spurn Him,",
+        "Off\u0027ring peace from Calv\u0027ry\u0027s hill."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Risen Lord, shall yet the city",
+        "Be the city of despair?",
+        "Come today, our Judge, our Glory;",
+        "Be its name \"The Lord is there!\""
+      ]
+    }
+  ]
+}

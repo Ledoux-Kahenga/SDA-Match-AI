@@ -1,0 +1,50 @@
+{
+  "number": "066",
+  "title": "Adorable mystère",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Adorable mystère,",
+        "Le fils du Roi des rois",
+        "Descendit sur la terre,",
+        "Mourut sur une croix."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Honneur, honneur et gloire",
+        "Au Sauveur, au Seigneur!",
+        "Honneur, joie et victoire,",
+        "Honneur, gloire au Sauveur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Adorable mystère,",
+        "C\u0027est pour moi qu\u0027il mourut.",
+        "Il a pris ma misère,",
+        "Il m\u0027offre le salut."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Adorable mystère,",
+        "Vous tous qui connaissez",
+        "Son pouvoir salutaire,",
+        "Adorez, bénissez!"
+      ]
+    }
+  ]
+}

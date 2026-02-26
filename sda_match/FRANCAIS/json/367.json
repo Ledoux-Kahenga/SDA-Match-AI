@@ -1,0 +1,56 @@
+{
+  "number": "367",
+  "title": "Dans le désert...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans le désert où je poursuis ma route,",
+        "Vers le pays que je dois habiter,",
+        "Que nul ennui, nul effort ne me coûte,",
+        "Car c\u0027est des dieux que je dois hériter.",
+        "Que nul ennui, nul effort ne me coûte,",
+        "Car c\u0027est des dieux que je dois hériter."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Rédempteur, ô guide en qui j\u0027espère!",
+        "Protège-moi contre le faix du jour;",
+        "Pendant la nuit, que ta clarté m\u0027éclaire,",
+        "Et garde-moi sans cesse en ton amour.",
+        "Pendant la nuit, que ta clarté m\u0027éclaire,",
+        "Et garde-moi sans cesse en ton amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Chaque matin, ta bonté paternelle",
+        "Répand d\u0027en haut mon pain quotidien;",
+        "Et quand le soir, je m\u0027endors sous ton aile,",
+        "C\u0027est toi gui prends sauci du lendemain.",
+        "Et quand le soir, je m\u0027endors sous ton aile,",
+        "C\u0027est toi gui prends sauci du lendemain."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Rocher! que les eaux de ta grâce",
+        "Sortent do toi pour me désaltérer,",
+        "De ton Esprit que la sainte efficace",
+        "Préserve, ô Dieu! mon coeur de murmurer."
+      ]
+    }
+  ]
+}

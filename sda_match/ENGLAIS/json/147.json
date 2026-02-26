@@ -1,0 +1,54 @@
+{
+  "number": "147",
+  "title": "Christ Upon the Mountain Peak",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christ upon the mountain peak",
+        "Stands alone in glory blazing;",
+        "Let us, if we dare to speak,",
+        "With the saints and angels praise Him:",
+        "Alleluia, Alleluia, Alleluia."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Trembling at His feet we saw",
+        "Moses and Elijah speaking;",
+        "All the prophets and the law",
+        "Shout thro\u0027them their joyful greeting:",
+        "Alleluia, Alleluia, Alleluia."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Swift the cloud of glory came,",
+        "God proclaiming in the thunder",
+        "Jesus as His Son by name;",
+        "Nations cry aloud in wonder!",
+        "Alleluia, Alleluia, Alleluia."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "This is God\u0027s beloved Son:",
+        "Law and prophets fade before Him;",
+        "First and last, the only One,",
+        "Let creation now adore Him.",
+        "Alleluia, Alleluia, Alleluia."
+      ]
+    }
+  ]
+}

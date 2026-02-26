@@ -1,0 +1,51 @@
+{
+  "number": "611",
+  "title": "Sur mon chemin...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur mon chemin l\u0027éternité s\u0027avance;",
+        "Pour moi le temps fait un pas aujourd\u0027hui",
+        "Mais le Seigneur m\u0027a donné l\u0027espérance;",
+        "Elle subsiste et repose sur lui.",
+        "Combien de fois et des ans et des heures",
+        "Mes yeux lassés ont mesuré le cours!",
+        "Ô Dieu! disais-je, ouvre-moi ces demeures",
+        "Où dans ton sein je vivrai pour toujours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De ton amour la vivante étincelle",
+        "Brûle en mon coeur qu\u0027a rajeuni la foi;",
+        "Tu l\u0027allumas, ô Bonté paternelle!",
+        "Quand tu me dis : « Prie et regarde à moi ».",
+        "Je regardai. L\u0027Auteur de ma justice",
+        "D\u0027un nouveau jour illumina mes yeux;",
+        "Et je bénis ce parfait sacrifice",
+        "Qui m\u0027a rouvert le royaume des cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je sais, ô Dieu! que de ton alliance",
+        "Rien ne pourra jamais briser le sceau,",
+        "Et que je dois marcher sans défiance,",
+        "Ayant de Christ revêtu le manteau.",
+        "Aux mauvais jours si mon âme chancelle,",
+        "Si mes genoux fléchissent en chemin,",
+        "Ah! de ma foi ranime l\u0027étincelle,",
+        "Tends-moi du ciel ta secourable main."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "502",
+  "title": "Sun of My Soul",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sun of my soul, O Savior dear!",
+        "It is not night if Thou be near;",
+        "O may no earth-born cloud arise",
+        "To hide Thee from Thy servant\u0027s eyes."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "When soft the dews of kindly sleep",
+        "My weary eyelids gently steep,",
+        "Be my last thought how sweet to rest",
+        "Forever on my Savior\u0027s breast!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Abide with me from morn till eve,",
+        "For without Thee I cannot live;",
+        "Abide with me when night is nigh,",
+        "For without Thee I dare not die."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Be near and bless me when I wake,",
+        "Ere through the world my way I take;",
+        "Till in the ocean of Thy love",
+        "I lose myself in heaven above."
+      ]
+    }
+  ]
+}

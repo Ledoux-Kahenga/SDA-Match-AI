@@ -1,0 +1,66 @@
+{
+  "number": "385",
+  "title": "Quand sur la sombre route",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand sur la sombre route,",
+        "Nous côtoyons le doute,",
+        "Seigneur, conduis nos pas,",
+        "Que notre pied ne glisse pas!",
+        "Reste avec nous! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand gronde la tempête,",
+        "Quand nous courbons la tête,",
+        "Que ta puissante voix",
+        "Calme les flots comme autrefois!",
+        "Roste avec nous! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand l\u0027Église en prière",
+        "T\u0027implore pour un frère",
+        "Qui trahit son Sauveur,",
+        "Cherchant du monde la faveur :",
+        "Reste avec nous! (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand la souffrance amère,",
+        "Nous vainc, nous désespère,",
+        "Viens à notre secours,",
+        "À toi seul nous aurons recours :",
+        "Reste avec nous! (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Quand vers natre patrie,",
+        "L\u0027âme émue et ravie,",
+        "Nous prendrons notre essor,",
+        "Seigneur, nous te dirons encor :",
+        "Reste avec nous! (bis)"
+      ]
+    }
+  ]
+}

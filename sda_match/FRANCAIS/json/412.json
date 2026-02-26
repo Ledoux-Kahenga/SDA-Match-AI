@@ -1,0 +1,50 @@
+{
+  "number": "412",
+  "title": "Dès le matin, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dès le matin, Seigneur, nos âmes te bénissent;",
+        "Veuille, en ce jour nouveau, diriger tous nos pas;",
+        "Jamais pour tes enfants tes bontés ne tarissent,",
+        "Et ton amour pour nous ne se fatigue pas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Accomplis envers nous tes divines promesses;",
+        "Nourris-nous aujourd\u0027hui de ton céleste pain;",
+        "Sois notre défenseur dans toutes nos détresses;",
+        "Couvre-nous à jamais de l\u0027ombre de ta main."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui donnas ton Fils pour racheter nos âmes,",
+        "Toi qui l\u0027as immolé  pour sauver les pécheurs,",
+        "Fais jaillir en nos coeurs l\u0027amour que tu réclames,",
+        "Et de tous nos péchés rends-nous enfin vainqueurs."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Garde-nous en ta paix pendant notre voyage,",
+        "Jusqu\u0027au jour bienheureux, où, loin de tous les maux,",
+        "Nos âmes goûteront un bonheur sans nuages,",
+        "Quand tu viendras, Seigneur! nous prendre en ton repos."
+      ]
+    }
+  ]
+}

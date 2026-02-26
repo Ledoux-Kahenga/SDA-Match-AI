@@ -1,0 +1,66 @@
+{
+  "number": "408",
+  "title": "Plus haut que les hautes cimes",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Plus haut que les hautes cimes,",
+        "Dieu nous a fait entrevoir,",
+        "En des visions sublimes,",
+        "Son beau ciel, tout notre espoir.",
+        "Comme une gemme étincelante,",
+        "Sion brillait dans l\u0027éther bleu.",
+        "L\u0027épouse après la longue attente",
+        "Etait enfin près de son Dieu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vers cet accueillant rivage",
+        "Aux célestes horizons,",
+        "Tournons tous notre visage,",
+        "Bientôt nous arriverons.",
+        "Ici, parfois, la route est sombre",
+        "Et souvent les fardeaux sont lourds,",
+        "Mais près de Dieu pas même une ombre",
+        "Ne viendra ternir les beaux jours."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Les rachetés de la terre,",
+        "Les forts, les persévérants,",
+        "Seront sur la mer de verre,",
+        "Et chanteront triomphants.",
+        "Ils brilleront, pures étoiles,",
+        "Au ciel à perpétiuté,",
+        "Quand Dieu déchirera les voiles",
+        "Qui nous cachent l\u0027éternité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la radieuse aurore",
+        "D\u0027un printemps perpétuel,",
+        "Pour nous des fleurs vont éclore",
+        "Dans tous les jardins du ciel.",
+        "Les pleurs sont taris, c\u0027est la joie,",
+        "Le bonheur que rien ne ternit.",
+        "Devant Dieu tout genou se ploie",
+        "Et toute bouchre le bénit."
+      ]
+    }
+  ]
+}

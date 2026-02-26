@@ -1,0 +1,50 @@
+{
+  "number": "417",
+  "title": "J\u0027aime l\u0027heure où sur la terre...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027aime l\u0027heure où sur la terre",
+        "Lentement descend la nuit,",
+        "Où dans l\u0027ombre et le mystère,",
+        "Doucement s\u0027éteint le bruit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Alors jaillit la lumière",
+        "De l\u0027étoile au fond des cieux,",
+        "Et comme elle, ô divin Père,",
+        "Ton amour brille à nos yeux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans mon âme un grand silence",
+        "Succède aux clameurs du jour,",
+        "Je jouis de ta présence,",
+        "O Dieu de paix et d\u0027amour!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Emu de reconnaissance,",
+        "Je te bénis, ô mon Roi!",
+        "Et mon chant vers toi s\u0027élance",
+        "Sur les ailes de la foi."
+      ]
+    }
+  ]
+}

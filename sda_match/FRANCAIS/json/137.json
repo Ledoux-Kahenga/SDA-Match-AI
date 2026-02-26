@@ -1,0 +1,39 @@
+{
+  "number": "137",
+  "title": "Ta gloire, ô notre Dieu...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ta gloire, ô notre Dieu, brille dans ta Parole.",
+        "Elle est, pour tes enfants, un trésor précieux;",
+        "C\u0027est la voix d\u0027un ami qui soutient et console;",
+        "C\u0027est la lettre d\u0027amour écrite dans les cieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "En la lisant, notre âme est toujours rafraîchie,",
+        "Notre coeur déchargé des plus rudes fardeaux;",
+        "C\u0027est la source abondante où se puise la vie,",
+        "Le fleuve de la grâce aux salutaires eaux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O vous qui gémissez dans les sentiers du monde!",
+        "Vous dont le coeur s\u0027agite et s\u0027abat tour à tour.",
+        "Venez tous y trouver la paix pure et profonde",
+        "Que donnent l\u0027Evangile et l\u0027éternel amour."
+      ]
+    }
+  ]
+}

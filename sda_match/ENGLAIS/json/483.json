@@ -1,0 +1,52 @@
+{
+  "number": "483",
+  "title": "I Need Thee Every Hour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I need Thee every hour, Most gracious Lord;",
+        "No tender voice like Thine Can peace afford."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I need Thee, O I need Thee;",
+        "Every hour I need Thee;",
+        "O bless me now, my Savior, I come to Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I need Thee every hour; Stay Thou nearby;",
+        "Temptations lose their power When Thou art nigh."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I need Thee every hour, In joy or pain;",
+        "Come quickly and abide, Or life is vain."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I need Thee every hour; Teach me Thy will;",
+        "And Thy rich promises In me fulfill."
+      ]
+    }
+  ]
+}

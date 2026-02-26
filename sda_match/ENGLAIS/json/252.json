@@ -1,0 +1,61 @@
+{
+  "number": "252",
+  "title": "Come, Let Us Sing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, let us sing the song of songs-",
+        "The angels first began the strain-",
+        "The homage which to Christ belongs:",
+        "\"Worthy the Lamb, for He was slain!\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Slain to redeem us by His blood,",
+        "To cleanse from every sinful stain,",
+        "And make us kings and priests to God:",
+        "\"Worthy the Lamb, for He was slain!\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To Him who suffered on the tree,",
+        "Our souls, at His soul\u0027s price, to gain,",
+        "Blessing, and praise, and glory be:",
+        "\"Worthy the Lamb, for He was slain!\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "To Him, enthroned by filial right",
+        "All power in heaven and earth proclaim,",
+        "Honor, and majesty, and might:",
+        "\"Worthy the Lamb, for He was slain!\""
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Long as we live, and when we die,",
+        "And while in heaven with Him we reign,",
+        "This song our song of songs shall be:",
+        "\"Worthy the Lamb, for He was slain!\""
+      ]
+    }
+  ]
+}

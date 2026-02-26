@@ -1,0 +1,61 @@
+{
+  "number": "370",
+  "title": "Il est un roc séculaire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il est un roc séculaire,",
+        "Que Dieu, pour mon coeur lassé,",
+        "Comme un abri tutélaire",
+        "Au sein des flots a placé."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Mon rocher, ma forteresse,",
+        "Mon asile protecteur,",
+        "Mon recours dans la détresse,",
+        "C\u0027est Jésus, le Rédempteur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À mes pieds l\u0027océan gronde,",
+        "Le vent siffle autour de moi",
+        "Sur Christ, mon rocher, je fonde",
+        "Mon espérance et ma foi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "En vain l\u0027ouragan fait rage",
+        "Et nullo clarté ne luit;",
+        "Paisible au sein de l\u0027orage,",
+        "J\u0027attends l\u0027aube après la nuit."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jouet de l\u0027onde agitée,",
+        "Cet abri, l\u0027as-tu trouvé?",
+        "Viens, pauvre âme tourmentée,",
+        "Au rocher qui m\u0027a sauvé."
+      ]
+    }
+  ]
+}

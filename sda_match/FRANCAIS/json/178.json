@@ -1,0 +1,66 @@
+{
+  "number": "178",
+  "title": "Ô Maître suprême!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Maître suprême!",
+        "Parle à notre coeur,",
+        "Par ton Esprit sème",
+        "En nous le bonheur.",
+        "Seule ta Parole,",
+        "En des traits de feu,",
+        "Instruit et console",
+        "Dans la paix de Dieu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi que Marie",
+        "Venait autrefois,",
+        "Heureuse et ravie,",
+        "Entendre ta voix,",
+        "Ô Jésus! notre âme",
+        "Te cherche en ce jour",
+        "Et de toi réclame",
+        "L\u0027éternel amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Parole invincible,",
+        "En toi notre coeur,",
+        "Par la foi, paisible,",
+        "Trouve le bonheur.",
+        "Divine, la voie",
+        "Paraît à nos yeux,",
+        "Et nos chants de joie",
+        "Montent vers les cieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Vérité profonde,",
+        "Dis-nous le destin",
+        "Menaçant le monde",
+        "En ce jour prochain...",
+        "Oh ! sois notre guide,",
+        "Viens, et nous conduis",
+        "Vers le ciel limpide,",
+        "Loin des sombres nuits."
+      ]
+    }
+  ]
+}

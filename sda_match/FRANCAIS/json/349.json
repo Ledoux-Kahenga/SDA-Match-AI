@@ -1,0 +1,61 @@
+{
+  "number": "349",
+  "title": "Dès que l\u0027aube dépose",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dès que l\u0027aube dépose",
+        "Ses perles sur les fleurs,",
+        "Dès que s\u0027ouvre la rose",
+        "Aux brillantes couleurs,",
+        "Dès que l\u0027ombre s\u0027efface",
+        "Devant le jour qui luit,",
+        "À l\u0027oeuvre, le temps passe!",
+        "À l\u0027oeuvre avant la nuit!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Semez, priez, semez, priez,",
+        "Veillez le jour, veillez la nuit et priez,",
+        "Le Seigneur va venir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le soleil inonde",
+        "Et remplit lec ciel bleu,",
+        "Illuminant le monde",
+        "De ses rayons de feu,",
+        "À l\u0027oeuvre sans relâche,",
+        "À l\u0027oeuvre, le jour fuit",
+        "Si pénible est la tâche,",
+        "Bientôt viendra la nuit!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "À cette heure indécise,",
+        "Où le jour disparaît,",
+        "Où murmure la brise",
+        "À travers la forêt,",
+        "Quand le couchant se dore",
+        "Et que s\u0027éteint le bruit,",
+        "Frères, à l\u0027oeuvre encore,",
+        "Voici, voici la nuit!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "number": "235",
+  "title": "Christ Is Made the Sure Foundation",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christ is made the sure foundation,",
+        "Christ, our head and cornerstone,",
+        "Chosen of the Lord and precious,",
+        "Binding all the Church in one;",
+        "Holy Zion\u0027s help forever",
+        "And our confidence alone."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "To this temple where we call You,",
+        "Come, O Lord of hosts, and stay;",
+        "Come, with all Your loving kindness,",
+        "Hear Your people as they pray;",
+        "And Your fullest benediction",
+        "Shed within these walls today."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Grant, we pray to all Your faithful",
+        "All the gifts they ask to gain;",
+        "What they gain from You forever",
+        "With the blessed to retain;",
+        "And hereafter in Your glory",
+        "Evermore with You to reign."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Praise and honor to the Father,",
+        "Praise and honor to the Son,",
+        "Praise and honor to the Spirit,",
+        "Ever three and ever one:",
+        "One in might and one in glory",
+        "While unending ages run!"
+      ]
+    }
+  ]
+}

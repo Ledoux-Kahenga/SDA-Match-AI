@@ -1,0 +1,50 @@
+{
+  "number": "129",
+  "title": "As It Fell Upon a Night",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "As it fell upon a night",
+        "In the winter weather,",
+        "Angels bright in starry height",
+        "Began to sing together."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Shepherds sleeping on the plain",
+        "Woke to see the glory,",
+        "All amazed they stood and gazed",
+        "And heard the angels\u0027 story."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Unto you a child is born",
+        "In a manger lowly,",
+        "Humble, He, yet born to be",
+        "The King of Love most holy."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Happy angels from afar,",
+        "Cease your singing never!",
+        "In excelsis gloria!",
+        "For ever and for ever."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "368",
+  "title": "Watchman, Blow the Gospel Trumpet",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Watchman, blow the gospel trumpet,",
+        "Every soul a warning give;",
+        "Whosoever hears the message",
+        "May repent, and, turn and live."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Blow the trumpet, trusty watchman,",
+        "Blow it loud o\u0027er land and sea;",
+        "God commissions, sound the message!",
+        "Every captive may be free."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sound it loud o\u0027er every hilltop,",
+        "Gloomy shade and sunny plain;",
+        "Ocean depths repeat the message,",
+        "Full salvation\u0027s glad refrain."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sound it in the hedge and highway,",
+        "Earth\u0027s dark spots where exiles roam;",
+        "Let it tell all things are ready,",
+        "Father waits to welcome home."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sound it for the heavy laden,",
+        "Weary, longing to be free;",
+        "Sound a Savior\u0027s invitation,",
+        "Sweetly saying, \"Come to me.\""
+      ]
+    }
+  ]
+}

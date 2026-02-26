@@ -1,0 +1,51 @@
+{
+  "number": "384",
+  "title": "Viens, âme qui pleures",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, âme qui pleures,",
+        "Viens à ton Sauveur;",
+        "Dans tes tristes heures,",
+        "Dis-lui ta douleur;",
+        "Dis tout bas ta plainte",
+        "Au Seigneur Jésus,",
+        "Parle-lui sans crainte,",
+        "Et ne pleure plus."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dis tout à ce frère,",
+        "À ce tendre ami,",
+        "Ton épreuve amère,",
+        "Ton deuil, ton souci.",
+        "Il aime, il console",
+        "Les coeurs abattus;",
+        "Crois à sa parole,",
+        "Et ne pleure plus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Aux coeurs en détresse,",
+        "Ployant sous le faix,",
+        "Dis que Dieu les presse",
+        "De chercher sa paix.",
+        "Calme leurs alarmes,",
+        "Ois-leur que Jésus",
+        "À séché nos larmes...",
+        "Va, ne pleure plus."
+      ]
+    }
+  ]
+}

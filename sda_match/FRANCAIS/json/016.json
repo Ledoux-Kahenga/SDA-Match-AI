@@ -1,0 +1,50 @@
+{
+  "number": "016",
+  "title": "Ô Père...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Père, source et fin de toute créature",
+        "Dont le temple est partout où s\u0027étend la nature,",
+        "Dont la présence creuse et comble l\u0027infini,",
+        "Que ton nom soit partout dans toute âme béni!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton règne éternel, qui tous les jours se lève,",
+        "Avec l\u0027oeuvre sans fin recommence et s\u0027achève;",
+        "Que l\u0027amour divin, chaîne de ta bonté,",
+        "Toute volonté veuille avec ta bonté!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Donne à l\u0027homme d\u0027un jour, que ton sein fait éclore,",
+        "Ce qu\u0027il lui faut de pain pour vivre son aurore.",
+        "Remets-nous le tribut que nous avons remis",
+        "Nous-mêmes en pardonnant à tous nos ennemis."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "De peur que sur l\u0027esprit l\u0027argile ne l\u0027emporte,",
+        "Ne nous éprouve pas d\u0027une épreuve trop forte,",
+        "Mais toi-même, prêtant ta force à nos combats",
+        "Fais triompher du mal tes enfants d\u0027ici-bas."
+      ]
+    }
+  ]
+}

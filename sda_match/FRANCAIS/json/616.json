@@ -1,0 +1,51 @@
+{
+  "number": "616",
+  "title": "Nuit sans espoir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nuit sans espoir, ô triste nuit",
+        "Qui recouvrait le monde!",
+        "Sombre océan où rien ne luit,",
+        "Obscurité profonde!",
+        "Mais en Juda l\u0027on espérait",
+        "D\u0027une âme frémissante,",
+        "En Israël on attendait...",
+        "Ah! quelle longue attente! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mais quand le temps marqué fut là",
+        "Pour consoler la terre,",
+        "Le Dieu d\u0027amour se rappela",
+        "L\u0027attente séculaire :",
+        "Jésus, le Fils de son amour,",
+        "Naquit dans une étable;",
+        "Nous célébrons en ce beau jour",
+        "Ce bienfait adorable. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus-Christ, Prince de paix,",
+        "Qu\u0027ont salué les anges,",
+        "Règne sur nous, règne à jamais,",
+        "Nous dirons tes louanges.",
+        "Viens dissiper de ta clarté",
+        "L\u0027obscurité profonde,",
+        "Mets dans nos coeurs ta charité",
+        "Et rends la paix au monde. (bis)"
+      ]
+    }
+  ]
+}

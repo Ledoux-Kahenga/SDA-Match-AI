@@ -1,0 +1,51 @@
+{
+  "number": "075",
+  "title": "Portant sa croix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Portant sa croix, il monte",
+        "Le sinistre coteau;",
+        "Dans l\u0027opprobre et la honte,",
+        "Muet comme un agneau.",
+        "Ce Sauveur débonnaire,",
+        "Pour le pécheur mortel,",
+        "Va trouver au Calvaire",
+        "La mort d\u0027un criminel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sur cette croix sanglante,",
+        "Sous le divin courroux,",
+        "Regarde, âme tremblante,",
+        "L\u0027Agneau souffrant pour nous.",
+        "Il porte sur la tête",
+        "Nos péchés odieux;",
+        "Il veut payer ta dette,",
+        "Pour t\u0027introduire aux cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! charité profonde!",
+        "Insondable grandeur!",
+        "Le Créateur du monde",
+        "Veut être ton Sauveur.",
+        "Ainsi, plus de détresse,",
+        "Jésus est ton recours.",
+        "Il est ta forteresse!",
+        "Il t\u0027aime pour toujours."
+      ]
+    }
+  ]
+}

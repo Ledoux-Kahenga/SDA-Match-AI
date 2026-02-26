@@ -1,0 +1,51 @@
+{
+  "number": "281",
+  "title": "I Gave My Life for Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I gave my life for thee,",
+        "My precious blood I shed,",
+        "That thou might\u0027st ransom be,",
+        "And quickened from the dead;",
+        "I gave, I gave My life for thee,",
+        "What hast thou given for Me?",
+        "I gave, I gave My life for thee,",
+        "What hast thou given for Me?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My Fathers house of light,",
+        "My glory circled throne,",
+        "I left for earthly night,",
+        "For wanderings sad and lone;",
+        "I left, I left it all for thee,",
+        "Hast thou left aught for Me?",
+        "I left, I left it all for thee,",
+        "Hast thou left aught for Me?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I suffered much for thee,",
+        "More than thy tongue can tell,",
+        "Of bitterest agony,",
+        "To rescue thee from hell;",
+        "I\u0027ve borne, I\u0027ve borne it all for thee,",
+        "What hast thou borne for Me?",
+        "I\u0027ve borne, I\u0027ve borne it all for thee,",
+        "What hast thou borne for Me?"
+      ]
+    }
+  ]
+}

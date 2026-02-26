@@ -1,0 +1,45 @@
+{
+  "number": "233",
+  "title": "Christ, Whose Glory Fills the Skies",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christ, whose glory fills the skies,",
+        "Christ, the true, the only light,",
+        "Sun of Righteousness, arise,",
+        "Triumph o\u0027er the shades of night;",
+        "Dayspring from on high, be near;",
+        "Daystar, in my heart appear."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dark and cheerless is the morn",
+        "Unaccompanied by thee;",
+        "Joyless is the day\u0027s return,",
+        "Till Thy mercy\u0027s beams I see;",
+        "Till they inward light impart,",
+        "Cheer my eyes and warm my heart."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Visit then this soul of mine;",
+        "Pierce the gloom of sin and grief;",
+        "Fill me, Radiancy divine,",
+        "Scatter all my unbelief;",
+        "More and more Thyself display,",
+        "Shining to the perfect day."
+      ]
+    }
+  ]
+}

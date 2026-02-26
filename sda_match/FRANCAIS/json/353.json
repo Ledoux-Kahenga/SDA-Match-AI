@@ -1,0 +1,50 @@
+{
+  "number": "353",
+  "title": "Le temps est court",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le temps est court, hâtons-nous, l\u0027heure avance",
+        "Où l\u0027Éternel viendra juger les coeurs.",
+        "Cherche, ô mon âme, une bonne espérance,",
+        "Fuis le sommeil et la paix des pécheurs!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le temps est court, ô monde, pour ta gloire,",
+        "Pour tes faux biens, pour ta frivolité!",
+        "De ton orgueil périra la mémoire;",
+        "De ton éclat passera la beauté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le temps est court, âme triste et souffrante,",
+        "Enfant de Dieu sur la terre exilé,",
+        "Lève les yeux; encore un peu d\u0027attente,",
+        "Et vers ton Dieu tu seras consolé."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le temps est court pour finir notre tâche;",
+        "À l\u0027oeuvre donc, puisqu\u0027il est encor jour!",
+        "Agis, chrétiens, et combats sans relâche;",
+        "Ton Maître vient, sois prêt pour son retour."
+      ]
+    }
+  ]
+}

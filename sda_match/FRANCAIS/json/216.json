@@ -1,0 +1,84 @@
+{
+  "number": "216",
+  "title": "Seigneur, ton ange vole",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, ton ange vole",
+        "Par le milieu du ciel,",
+        "En semant ta Parole,",
+        "L\u0027Évangile éternel.",
+        "En semant ta Parole,",
+        "L\u0027Évangile éternel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Son aile est plus légère",
+        "S\u0027il passe en quelque lieu",
+        "D\u0027où monte la prière",
+        "De l\u0027Église de Dieu.",
+        "D\u0027où monte la prière",
+        "De l\u0027Église de Dieu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, que nos requêtes",
+        "S\u0027élèvent jusqu\u0027à toi,",
+        "Pour hâter les conquêtes",
+        "De ta divine foi.",
+        "Pour hâter les conquêtes",
+        "De ta divine foi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027aux plus lointains rivages",
+        "Le Sauveur soit connu,",
+        "Qu\u0027aux bords les plus sauvages",
+        "Il soit le bienvenu!",
+        "Qu\u0027aux bords les plus sauvages",
+        "Il soit le bienvenu!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Et comme l\u0027eau profonde",
+        "Couvre le sein des mers,",
+        "Que ta lumière inonde",
+        "Tous les peuples divers!",
+        "Que ta lumière inonde",
+        "Tous les peuples divers!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027un seul troupeau fidèle,",
+        "Formant un même coeur,",
+        "Suive d\u0027un même zèle",
+        "La voix d\u0027un seul pasteur!",
+        "Suive d\u0027un même zèle",
+        "La voix d\u0027un seul pasteur!"
+      ]
+    }
+  ]
+}

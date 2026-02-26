@@ -1,0 +1,62 @@
+{
+  "number": "280",
+  "title": "Père, je viens à toi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Père, je viens à toi,",
+        "Je t\u0027implore avec foi,",
+        "Seigneur, exauce-moi,",
+        "Dans ton amour.",
+        "Qu\u0027il est triste mon sort",
+        "Sans ton aide, ô Dieu fort!",
+        "Sois mon seul réconfort",
+        "Jour après jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Père, à toi j\u0027ai recours",
+        "Dès le matin.",
+        "Dans la tienne, oh! toujours",
+        "Garde ma main!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Soulage tous mes maux,",
+        "Allège mes fardeaux",
+        "Et sois mon seul repos",
+        "Dans le malheur.",
+        "Mon pas est chancelant;",
+        "Que ton bras tout-puissant",
+        "Donne à ton faible enfant",
+        "Force et vigueur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De ton sceau marque-moi.",
+        "Par ta grâce, ô mon Roi!",
+        "Que je marche avec toi",
+        "Jusqu\u0027à la mort!",
+        "Conduis-moi par la main",
+        "Tout au long du chemin",
+        "Et que j\u0027arrive enfin",
+        "Au divin port!"
+      ]
+    }
+  ]
+}

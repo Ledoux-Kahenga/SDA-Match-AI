@@ -1,0 +1,54 @@
+{
+  "number": "408",
+  "title": "Lord, Enthroned in Heavenly Splendor",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, enthroned in heav\u0027nly splendor,",
+        "First begotten from the dead,",
+        "You alone, our strong defender,",
+        "Lifting up Your people\u0027s head.",
+        "Alleluia, Jesus, true and  living Bread!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tho\u0027 the lowliest form now veil You",
+        "As of old in Bethlehem,",
+        "Here as there Your angels hail You",
+        "Branch and flow\u0027r of Jesse\u0027s stem.",
+        "Alleluia, We in worship join with them."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Paschal Lamb, Your off\u0027ring finished",
+        "Once for all when You were slain,",
+        "In its fullness undiminished",
+        "Shall forever more remain.",
+        "Alleluia, Cleansing souls from every stain."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Life imparting heav\u0027nly manna,",
+        "Stricken rock with streaming side,",
+        "Heav\u0027n and earth with loud hosanna",
+        "Worship You the Lamb who died.",
+        "Alleluia, Ris\u0027n, ascended, glorified!"
+      ]
+    }
+  ]
+}

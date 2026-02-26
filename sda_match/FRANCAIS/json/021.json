@@ -1,0 +1,42 @@
+{
+  "number": "021",
+  "title": "Ô toi dont les bienfaits",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô toi dont les bienfaits",
+        "Ne tarissent jamais",
+        "Ô Dieu de paix!",
+        "Pour louer tes présents",
+        "S\u0027unissent tes enfants;",
+        "Écoute leurs accents",
+        "Reconnaissants.",
+        "Pour louer tes présents",
+        "S\u0027unissent tes enfants;",
+        "Écoute leurs accents",
+        "Reconnaissants."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour combler tes faveurs",
+        "Ô Dieu ! Rends-nous meilleurs,",
+        "Change nos coeurs;",
+        "Nous voulons te bénir,",
+        "Nous voulons te servir,",
+        "Et mettre à t\u0027obéir",
+        "Notre plaisir.",
+        "Nous voulons te bénir,",
+        "Nous voulons te servir,",
+        "Et mettre à t\u0027obéir",
+        "Notre plaisir."
+      ]
+    }
+  ]
+}

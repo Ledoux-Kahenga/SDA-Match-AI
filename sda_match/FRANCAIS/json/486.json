@@ -1,0 +1,49 @@
+{
+  "number": "486",
+  "title": "Des paroles de charmes",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Des paroles de charmes pleines",
+        "Bouillonnent dans mon coeur,",
+        "Devant tes grâces souveraines,",
+        "Je m\u0027incline, ô Seigneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Tout pour le Roi, de jour en jour,",
+        "Combat de foi, oeuvre d\u0027amour, (bis)",
+        "Tout pour le Roi. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vaillant guerrier, ceins ton épée;",
+        "Sois vainqueur pour toujours!",
+        "Ta droite d\u0027exploits signalée",
+        "Sera notre recours."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vérité, douceur et justice",
+        "Règnent autour de toi :",
+        "À tous tu veux être propice...",
+        "Je t\u0027adore, ô mon Roi!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "number": "270",
+  "title": "J\u0027ai trouvé la voie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai trouvé, j\u0027ai trouvé la voie",
+        "Qui conduit au repos du coeur;",
+        "J\u0027ai trouvé la paix et la joie",
+        "En Jésus, le Libérateur.",
+        "Ô mes compagnons de misère,",
+        "Ensemble, invoquons son secours!",
+        "Il n\u0027attend que notre prière,",
+        "Le Sauveur qui sauve toujours",
+        "Il n\u0027attend que notre prière,",
+        "Le Sauveur qui sauve toujours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Par son sang, sa miséricorde",
+        "Efface nos iniquités;",
+        "Par son Esprit qu\u0027il nous accorde,",
+        "Il guérit nos infirmités;",
+        "Et plus le mal est incurable,",
+        "Et plus les fardeaux semblent lourds.",
+        "Plus il se montre secourable,",
+        "Le Sauveur qui sauve toujours.",
+        "Plus il se montre secourable,",
+        "Le Sauveur qui sauve toujours."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hélas! Ma trop longue ignorance",
+        "Ne connaissait auparavant,",
+        "Dans la lutte ou dans la souffrance,",
+        "Qu\u0027un Sauveur qui sauve souvent.",
+        "Mais de ma pauvre et triste vie",
+        "J\u0027ai vu se transformer le cours.",
+        "Depuis mon coeur se confie,",
+        "Au Sauveur qui sauve toujours.",
+        "Depuis mon coeur se confie,",
+        "Au Sauveur qui sauve toujours."
+      ]
+    }
+  ]
+}

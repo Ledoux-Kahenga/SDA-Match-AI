@@ -1,0 +1,77 @@
+{
+  "number": "185",
+  "title": "Jésus te confie...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus te confie",
+        "Une oeuvre d\u0027amour,",
+        "Utile et bénie",
+        "Jusqu\u0027à son retour;",
+        "Cette sainte tâche,",
+        "Veux-tu l\u0027accomplir,",
+        "Pour lui, sans relâche,",
+        "Sans jamais faiblir?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Prie, agis, jour après jour,",
+        "Sans broncher, suis ton Sauveur avec amour;",
+        "Sois fidèle , obéissant,",
+        "Et le Maître rendra ton travail puissant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Va chercher ton frère",
+        "Esclave enlacé,",
+        "Las de sa misère,",
+        "De son noir passé;",
+        "Arrache son âme",
+        "Au plaisir trompeur,",
+        "Le salut proclame,",
+        "En Christ, ton Sauveur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Va vers la jeunesse,",
+        "Que le tentateur",
+        "Veut leurrer sans cesse,",
+        "Loin du vrai bonheur;",
+        "Combattant le doute,",
+        "Parle-lui d\u0027amour;",
+        "Montre-lui la route",
+        "Du ciel, saint séjour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Va vers ceux qui meurent",
+        "Sans Dieu, sans espoir;",
+        "Dis à ceux qui pleurent",
+        "Quand tout semble noir :",
+        "\u0026quot; Jésus donne vie,",
+        "Bonheur, joie et paix",
+        "À qui se confie",
+        "En lui, pour jamais. \u0026quot;"
+      ]
+    }
+  ]
+}

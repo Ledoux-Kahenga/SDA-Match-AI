@@ -1,0 +1,50 @@
+{
+  "number": "426",
+  "title": "Ô Seigneur, Éternel!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Seigneur, Éternel! une nouvelle année,",
+        "Par ta grande bonté, nous est encore donnée.",
+        "Puissions-nous saintement le passer sous tes yeux,",
+        "Voyageurs ici-bas et marchant vers les cieux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que ce soit pour nous tous un an de bienveillance,",
+        "De grâce, de progrès, d\u0027amour, de délivrance.",
+        "Que notre âme, suivant les appels de Jésus,",
+        "Goûte au pied de la croix la paix de tes élus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nos jours sont dans tes mains, notre course est bornée;",
+        "Plusieurs ne verront plus une nouvelle année;",
+        "Veillons donc et prions, et s\u0027il faut déloger,",
+        "Bientôt nous serons tous auprès du bon berger."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Puissions-nous, rachetés par ton grand sacrifice,",
+        "Scellés de ton Esprit, couverts de ta justice,",
+        "Nous réjouir en toi, garder le bon dépôt!",
+        "Ô Seigneur Jésus, viens! Oui, Seigneur viens bientôt!"
+      ]
+    }
+  ]
+}

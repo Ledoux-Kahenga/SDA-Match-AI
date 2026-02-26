@@ -1,0 +1,50 @@
+{
+  "number": "173",
+  "title": "Good Christian Friends, Rejoice!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Good Christian friends, rejoice and sing!",
+        "Now is the triumph of our King!",
+        "To all the world glad news we bring:",
+        "Alleluia! Alleluia! Alleluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord of life is risen for aye;",
+        "Bring flowers of song to strew His way;",
+        "Let all mankind rejoice and say:",
+        "Alleluia! Alleluia! Alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Praise we in songs of victory",
+        "That love, that life which cannot die,",
+        "And sing with hearts uplifted high:",
+        "Alleluia! Alleluia! Alleluia!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thy name we bless, O risen Lord,",
+        "And sing today with one accord",
+        "The life laid down, the life restored:",
+        "Alleluia! Alleluia! Alleluia!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "042",
+  "title": "À toi la gloire!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi la gloire! Ô mon céleste Père,",
+        "Qui dans l\u0027abîme où j\u0027étais loin de toi,",
+        "Vins par Jésus m\u0027inonder de lumière",
+        "Et de l\u0027esclave, un beau jour, faire un roi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Amour sûblime",
+        "De l\u0027Éternel!",
+        "Pardon du crime,",
+        "C\u0027est le grand message du ciel."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Quel amour, quel amour insondable,",
+        "Divin Sauveur, t\u0027a fait descendre en moi!",
+        "Blasphémateur indigne et misérable,",
+        "À ton seul nom je frissonnais d\u0027effroi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "À toi ce coeur, ce pauvre coeur qui t\u0027aime!",
+        "À toi ma vie, ô toi qui m\u0027as sauvé!",
+        "Humble fleuron à ton pur diadème,",
+        "Je suis à toi, car ton sang m\u0027a lavé."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Garde, ô mon Dieu! Protège ta conquête,",
+        "Trop faible, hélas, pour combattre sans toi.",
+        "Et que bientôt, dans l\u0027éternelle fête,",
+        "Avec les tiens je contemple mon Roi!"
+      ]
+    }
+  ]
+}

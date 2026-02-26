@@ -1,0 +1,50 @@
+{
+  "number": "116",
+  "title": "Il reviendra!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il reviendra! Nous le verrons paraître,",
+        "Le Créateur de la terre et des cieux.",
+        "Nous l\u0027attendons! Jésus-Christ notre Maître",
+        "Va resplendir sur nos terrestres lieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il reviendra tout rayonnant de gloire,",
+        "Vêtu de force et d\u0027Immortalité,",
+        "Pour consommer se dernière victoire",
+        "Sur l\u0027ennemi de toute vérité."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Au près, au loin, Jésus, ton ange vole.",
+        "Son témoignase a partout retenti.",
+        "Chacun connaît de l\u0027un à l\u0027autre pôle",
+        "Que Dieu pardonne au pécheur repenti."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Garde, ô mon Dieu, ton humble enfant fidèle,",
+        "Jusqu\u0027au moment béni de ton retour.",
+        "Prépare-le pour la vie éternelle,",
+        "Qu\u0027il te reçoive en ce glorieux jour!"
+      ]
+    }
+  ]
+}

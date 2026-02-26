@@ -1,0 +1,74 @@
+{
+  "number": "391",
+  "title": "Avec allégresse!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Avec allégresse",
+        "Marcher vers le ciel,",
+        "Regarder sans cesse",
+        "Notre Emmanuel;",
+        "Puiser foi nouvelle",
+        "Dans ce doux regard,",
+        "De l\u0027âme fidèle,",
+        "C\u0027est la sûre part."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Frères, frères, les coeurs en haut!",
+        "Jésus nous appelle,",
+        "Il viendra bientôt.",
+        "Jésus nous appelle,",
+        "Il viendra bientôt."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Là, tout est lumière, Paix et sainteté;",
+        "Là, plus de misère,",
+        "Tout est charité.",
+        "Sur ce doux rivage",
+        "Ont cessé les pleurs;",
+        "Jésus, ton image",
+        "Est dans tous les coeurs."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Amis, bon courage!",
+        "L\u0027étoile qui luit",
+        "Dissipe l\u0027orage",
+        "Et la sombre nuit.",
+        "Veillons sur notre âme,",
+        "Jésus vient bientôt!",
+        "Lui seul nous réclame :",
+        "Tous les coeurs en haut!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Frères, frères, le ciel est près!",
+        "Jésus, Roi de gloire,",
+        "Y règne à jamais!",
+        "Jésus, Roi de gloire,",
+        "Y règne à jamais!"
+      ]
+    }
+  ]
+}

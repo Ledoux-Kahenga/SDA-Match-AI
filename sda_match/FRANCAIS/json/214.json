@@ -1,0 +1,82 @@
+{
+  "number": "214",
+  "title": "Chantons la victoire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Chantons la victoire",
+        "Du Roi glorieux,",
+        "Louons sa mémoire",
+        "Chère aux coeurs pieux.",
+        "Redressons la tête,",
+        "Un immense espoir",
+        "Au ciel se reflète",
+        "À l\u0027heure du soir.",
+        "Sur la pure cime",
+        "Qu\u0027embrase l\u0027amour,",
+        "Du règne sublime",
+        "S\u0027annonce le jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sous nos yeux le monde",
+        "Se meurt dans la nuit.",
+        "Le mal surabonde",
+        "Et la paix s\u0027enfuit.",
+        "Frères, la lumière",
+        "Viens sur nous du ciel,",
+        "Montrons à la terre",
+        "Son Emmanuel.",
+        "Ne prends nul relâche,",
+        "O peuple de Dieu!",
+        "Et sois pour la tâche",
+        "Baptisé de feu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vers tous les rivages",
+        "S\u0027en vont tes enfants :",
+        "Aux peuples sauvages",
+        "Les plus ignorants.",
+        "C\u0027est l\u0027appel suprême",
+        "Qu\u0027adresse en tous lieux",
+        "L\u0027Évangile même",
+        "Du grand Roi des cieux.",
+        "Que tout coeur l\u0027implore,",
+        "Que sur tous enfin",
+        "Se lève l\u0027aurore",
+        "Du salut divin!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Messagers, mes frères,",
+        "De ce dernier jour,",
+        "À vous nos prières,",
+        "À vous notre amour!",
+        "Lutte en la vallée,",
+        "Veille sur les monts,",
+        "Une est la mêlée",
+        "Où nous combattons.",
+        "Bientôt, dans sa gloire,",
+        "Reviandra Jésus...",
+        "Peuple de victoire",
+        "Marche et ne crains plus!"
+      ]
+    }
+  ]
+}

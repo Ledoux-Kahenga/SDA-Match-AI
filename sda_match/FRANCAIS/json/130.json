@@ -1,0 +1,50 @@
+{
+  "number": "130",
+  "title": "Nous t\u0027adorons, Dieu vivant",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nous t\u0027adorons, Dieu vivant et fidèle,",
+        "Qui nous sauvas d\u0027une mort éternelle,",
+        "En nous scellant pour ta gloire, à jamais, (bis)",
+        "Par la vertu de ton Esprit de paix. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu vins briser notre dur esclavage,",
+        "Et ton Esprit nous rend le témoignage",
+        "Qu\u0027en Jésus-Christ nous sommes adoptés (bis)",
+        "Pour tes enfants et pour tes rachetés. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nous voulons donc marcher à ta lumière,",
+        "Guide réleste, Esprit de notre Père!",
+        "Oui, nous voulons, docile à ta voix, (bis)",
+        "Suivre joyeux le chemin de la croix. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Assiste-nous dans toutes nos faiblesses,",
+        "Console-nous dans toutes nos tristesses,",
+        "Et, vers le ciel tournant tous nos désir, (bis)",
+        "Forme en nos coeurs d\u0027ineffables soupirs. (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "number": "451",
+  "title": "Plus haut que l\u0027azur des cieux",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Plus haut que l\u0027azur des cieux,",
+        "Espoir, espoir si doux!",
+        "Est un pays merveilleux,",
+        "Espoir, espoir si doux!",
+        "Là, Jésus réunira",
+        "Ceux que la mort sépara.",
+        "Le soleil de Dieu luira.",
+        "Espoir, espoir si doux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Là-haut cessent les douleurs,",
+        "Espoir, espoir si doux!",
+        "Dieu séchera tous les pleurs.",
+        "Espoir, espoir si doux!",
+        "Qu\u0027ils sont beaux, les saints palais,",
+        "Asile éternel de paix",
+        "Où la mort n\u0027entre jamais!",
+        "Espoir, espoir si doux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Là-haut, radieux espoir,",
+        "Espoir, espoir si doux!",
+        "Ce sera le grand revoir.",
+        "Espoir, espoir si doux!",
+        "Rassemblés près du Seigneur,",
+        "Nous jouirons d\u0027un bonheur",
+        "Éternel en sa splendeur.",
+        "Espoir, espoir si doux!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Là-haut, sur la harpe d\u0027or,",
+        "Espoir, espoir si doux!",
+        "Unis dans un saint transport,",
+        "Espoir, espoir si doux!",
+        "Les élus n\u0027ont qu\u0027un seul voeu,",
+        "Exalter l\u0027Amour de Dieu,",
+        "L\u0027Amour, l\u0027Amour de Dieu."
+      ]
+    }
+  ]
+}

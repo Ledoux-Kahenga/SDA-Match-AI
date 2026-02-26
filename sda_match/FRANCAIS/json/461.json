@@ -1,0 +1,47 @@
+{
+  "number": "461",
+  "title": "Aux jours d\u0027angoisse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Aux jours d\u0027angoisse et de souffrance,",
+        "Quand le coeur est rempli d\u0027effroi,",
+        "Jésus dit : «Ayez confiance, venez à moi»"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque soudain survient l\u0027orage,",
+        "Que nul abri ne s\u0027offre à toi,",
+        "De Jésus entends le message : «Venez à moi !»"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le péché te sollicite,",
+        "Quand tu sens vaciller ta foi,",
+        "Écoute sa voix qui t\u0027invite : «Venez à moi !»"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Il nous pardonne, Il nous console,",
+        "Il prend sur Lui tous nos fardeaux,",
+        "Et nous trouvons à son école",
+        "Le vrai repos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "number": "484",
+  "title": "Il faut que mon coeur chante!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut que mon coeur chante,",
+        "Ô Jésus, mon Sauveur!",
+        "Il faut qu\u0027il chante, chante",
+        "L\u0027amour du Rédempteur.",
+        "C\u0027est l\u0027époux de mon âme,",
+        "J\u0027entends sa douce voix.",
+        "De son Esprit la sainte flamme",
+        "Me fait baiser sa croix.",
+        "Jésus, tu vis en moi,  (bis)",
+        "Glorieuse réalité!",
+        "Mon Sauveur vit en moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut que mon coeur chante,",
+        "Ô Jésus, mon Sauveur!",
+        "Il faut qu\u0027il chante, chante",
+        "Ta puissance en mon coeur.",
+        "Tu veux de gloire en gloire",
+        "Transformer ton enfant,",
+        "Je t\u0027en bénis, j\u0027ose le croire,",
+        "Ô Seigneur tout-puissant!",
+        "Jésus, tu vis en moi, (bis)",
+        "Glorieuse réalité!",
+        "Mon Sauveur vit en moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut que mon coeur chante,",
+        "Ô Jésus, mon Sauveur!",
+        "Il faut qu\u0027il chante, chante",
+        "Ton retour, grand Vainqueur.",
+        "Au son de la trompette,",
+        "Bientôt il reviendra,",
+        "Ah! que notre lampe soit prête,",
+        "Quand il apparaîtra!",
+        "Jésus, tu reviendras, (bis)",
+        "Glorieuse réalité!",
+        "Jésus, tu reviendras."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "577",
+  "title": "Que je sois...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Que je sois comme un rayon d\u0027or",
+        "Qui vient du ciel et luit.",
+        "Que sans faiblir, je brille encor",
+        "Dans la plus sombre nuit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que je sois semblable à la fleur",
+        "Éclose sous mes pas,",
+        "Semant la joie et le bonheur",
+        "Chaque jour ici-bas."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Semblable aux doux hymnes d\u0027amour",
+        "Apaisant les douleurs,",
+        "Que ma vois répète à son tour :",
+        "Jésus tarit les pleurs."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que je sois toujours le soutien",
+        "Du pèlerin tremblant.",
+        "Force, santé, j\u0027offre mon bien",
+        "Au Seigneur tout-puissant."
+      ]
+    }
+  ]
+}

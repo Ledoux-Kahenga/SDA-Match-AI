@@ -1,0 +1,50 @@
+{
+  "number": "236",
+  "title": "I Love Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I love Thee, I love Thee, I love Thee, my Lord;",
+        "I love Thee, my Savior, I love Thee, my God.",
+        "I love Thee, I love Thee, and that Thou dost know;",
+        "But how much I love Thee my actions will show."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027m happy, I\u0027m happy, O, wondrous account!",
+        "My joys are immortal, I stand on the mount!",
+        "I gaze on my treasure and long to be there,",
+        "With Jesus and angels, and kindred so dear."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Jesus, my Savior, with Thee I am blest,",
+        "My life and salvation, my joy and my rest:",
+        "Thy name be my theme, and Thy love be my song;",
+        "Thy grace shall inspire both my heart and my tongue."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O, who\u0027s like my Savior? He\u0027s Salem\u0027s bright King;",
+        "He smiles, and He loves me, and helps me to sing.",
+        "I\u0027ll praise Him, I\u0027ll praise Him, with notes loud and clear",
+        "While rivers of pleasure my spirit do cheer."
+      ]
+    }
+  ]
+}

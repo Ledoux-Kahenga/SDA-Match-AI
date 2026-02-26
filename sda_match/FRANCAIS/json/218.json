@@ -1,0 +1,61 @@
+{
+  "number": "218",
+  "title": "Tel que je suis",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, pécheur rebelle",
+        "Au nom du sang versé pour moi,",
+        "Au nom de ta voix qui m\u0027appelle,",
+        "Jésus, je viens à toi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, dans ma souillure,",
+        "Ne cherchant nul remède en moi,",
+        "Ton sang lave mon âme impure,",
+        "Jésus, je viens à toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, je me réclame",
+        "De ta promesse par la foi;",
+        "Réponds-moi, délivre mon âme;",
+        "Jésus, je viens à toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, avac mes luttes,",
+        "Mes craintes, ma timide foi,",
+        "Avec mes doutes et mes chutes,",
+        "Jésus, je viens à toi."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, Dieu me convie;",
+        "Ô mon Sauveur! accepte-moi;",
+        "À toi dans la mort, dans la vie,",
+        "Jésus, je viens à toi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "401",
+  "title": "La Nuit aura bientôt disparu",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La nuit aura bientôt disparu, le jour naît;",
+        "Là-bas à lhorizon notre port apparaît.",
+        "Bientôt nous toucherons au terme du voyage.",
+        "Matelots, penchons-nous sur nos rames, courage!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Poussons au bord, matelots, droit au bord!",
+        "Ne craignons pas les vagues en furie.",
+        "Notre Pilote est là pour guider notre effort,",
+        "Bientôt nous foulerons le sol de la patrie."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Confiance au Pilote, amis, mais en lui seul!",
+        "Si du brouillard sur nous sétend lépais linceul,",
+        "Si louragan sélève, et quil tonne et quil gronde,",
+        "Point de peur, avec nous est le Maître de monde!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais voici du matin le lever radieux;",
+        "Les ombres de la nuit seffacent dans les cieux;",
+        "Tout danger est passé ; notre course est finie.",
+        "Gloire et louange soient à Dieu qui la bénie."
+      ]
+    }
+  ]
+}

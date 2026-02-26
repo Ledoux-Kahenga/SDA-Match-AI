@@ -1,0 +1,39 @@
+{
+  "number": "052",
+  "title": "Now the Day Is Over",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Now the day is over,",
+        "Night is drawing nigh,",
+        "Shadows of the evening",
+        "Steal across the sky."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Father, give the weary,",
+        "Calm and sweet repose;",
+        "With Thy tenderest blessing",
+        "May our eyelids close."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Through the long night watches,",
+        "May thine angels spread",
+        "Their white wings above me,",
+        "Watching round my bed."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "number": "653",
+  "title": "Chant du soir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le soir étend son ombre",
+        "Sur la terre qui se tait,",
+        "Ici-bas, tout est bien sombre,",
+        "Tout s\u0027efface et disparaît.",
+        "Du Seigneur la voix puissante,",
+        "Devient alors plus pressante;",
+        "Et des cieux la profondeur (bis)",
+        "Nous révèle sa grandeur.",
+        "Répéter : Du Seigneur, etc."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand la nuit fait le silence",
+        "Dans nos coeurs souvent distraits,",
+        "Ô mon Dieu, de ta clémence",
+        "Fais qu\u0027ils sentent les attraits!",
+        "Que ta paix sur nous demeure,",
+        "Que ta voix vienne à toute heure",
+        "Nous guider avec amour, (bis)",
+        "Vers ton glorieux séjour.",
+        "Répéter: Que ta paix, etc."
+      ]
+    }
+  ]
+}

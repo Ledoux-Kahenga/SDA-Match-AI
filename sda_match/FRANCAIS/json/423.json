@@ -1,0 +1,72 @@
+{
+  "number": "423",
+  "title": "Au seuil de chaque année",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Au seuil de chaque année",
+        "Par le temps entraînée,",
+        "Cantiques et prières",
+        "Montent à Dieu le Père."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Au milieu des alarmes,",
+        "Sous la croix, dans les larmes,",
+        "Qu\u0027ils nous soit une escorte",
+        "Et nous guide à main forte!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et que son soleil luise",
+        "Sur la juste entreprise,",
+        "Sur le travail austère",
+        "Des humbles de la terre!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027à tous ceux qui soupirent",
+        "Vers la paix qu\u0027ils désirent,",
+        "Il donne patience",
+        "Et vivante espérance!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Que dans les maladies,",
+        "Les douleurs ennemis,",
+        "Nous n\u0027ayons point de crainte :",
+        "Dieu règle leur étreinte."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Maître des destinées,",
+        "Des heures, des années,",
+        "Par ta grâce infinie",
+        "Dirige notre vie. Amen!"
+      ]
+    }
+  ]
+}

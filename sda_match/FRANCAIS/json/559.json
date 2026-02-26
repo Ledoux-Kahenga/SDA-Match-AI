@@ -1,0 +1,50 @@
+{
+  "number": "559",
+  "title": "Dans l\u0027eau fraîche et limpide",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans l\u0027eau fraîche et limpide,",
+        "Je lave mes deux mains;",
+        "Puis à Jésus, mon guide,",
+        "J\u0027accours tous les matins."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Petit pied, prends garde",
+        "Où tu me conduis!",
+        "Jésus me regarde",
+        "Partout où je suis"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux prêter l\u0027oreille",
+        "À la voix du Sauveur,",
+        "Et dès que je m\u0027éveille",
+        "Lui donner tout mon coeur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Comme une sentinelle,",
+        "Les yeux sur le danger,",
+        "Je veux rester fidèle",
+        "Et plaire au bon berger."
+      ]
+    }
+  ]
+}

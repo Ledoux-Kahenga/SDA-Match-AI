@@ -1,0 +1,50 @@
+{
+  "number": "224",
+  "title": "Tel que je suis sans rien à moi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, sans rien à moi,",
+        "Sinon ton sang versé pour moi",
+        "Et ta voix qui m\u0027appelle à toi,",
+        "Agneau de Dieu, je viens, je viens!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, bien vacillant,",
+        "En proie au doute à chaque instant,",
+        "Lutte au dehors, crainte au dedans,",
+        "Agneau de Dieu, je viens, je viens!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, ton coeur est prêt,",
+        "À prendre le mien, tel qu\u0027il est",
+        "Pour tout changer, Sauveur parfait!",
+        "Agneau de Dieu, je viens, je viens!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tel que je suis, ton grand amour",
+        "A tout pardonné sans retour",
+        "Je veux être à toi dès ce jour;",
+        "Agneau de Dieu, je viens, je viens!"
+      ]
+    }
+  ]
+}

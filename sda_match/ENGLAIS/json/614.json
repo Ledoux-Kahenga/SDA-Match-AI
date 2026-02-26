@@ -1,0 +1,62 @@
+{
+  "number": "614",
+  "title": "Sound the Battle Cry",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sound the battle cry,",
+        "See! the foe is nigh;",
+        "Raise the standard high",
+        "For the Lord;",
+        "Gird your armor on,",
+        "Stand firm, every one,",
+        "Rest your cause upon His holy word."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Rouse, then soldiers!",
+        "Rally round the banner!",
+        "Ready, steady, pass the word along;",
+        "Onward, forward, shout aloud hosanna!",
+        "Christ is Captain of the mighty throng."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Strong to meet the foe,",
+        "Marching on we go,",
+        "While our cause we know",
+        "Must prevail;",
+        "Shield and banner bright,",
+        "Gleaming in the light,",
+        "Battling for the right,",
+        "We ne\u0027er can fail."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Thou God of all,",
+        "Hear us when we call,",
+        "Help us, one and all,",
+        "By Thy grace;",
+        "When the battle\u0027s done,",
+        "And the victory won,",
+        "May we wear the crown",
+        "Before Thy face."
+      ]
+    }
+  ]
+}

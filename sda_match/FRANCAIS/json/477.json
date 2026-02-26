@@ -1,0 +1,75 @@
+{
+  "number": "477",
+  "title": "Que devient mon enfant",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Que devient mon enfant, ce soir?",
+        "Il suit une sombre voie,",
+        "Lui qui faisait tout mon espoir",
+        "Et ma couronne de joie."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Cherchez mon enfant, ce soir (bis)",
+        "Mon coeur est plein, je veux le revoir.",
+        "Cherchez mon enfant ce soir!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tout jeune encor, je crois le voir,",
+        "Lorsque, fervent et sincère,",
+        "Il disait à Dieu chaque soir",
+        "Son enfantine prière."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je le revois plus grand, plus fort,",
+        "Lorsqu\u0027aux jours de sa jeunesse,",
+        "Son coeur était candide encor",
+        "Et pour moi plein de tendresse."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! qui me rendra mon enfant",
+        "Comme autrefois plein de charmes?",
+        "Je veille et pleure en l\u0027attendant :",
+        "Cherchez le fils de mes larmes!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Combien j\u0027ai soif de te revoir,",
+        "Mon enfant, combien je t\u0027aime!",
+        "Oh! dans mes bras, reviens ce soir;",
+        "Entends mon appel suprême!",
+        "Final",
+        "Reviens mon enfant, ce soir! (bis)",
+        "Mon coeur est plein, je veux te revoir.",
+        "Reviens mon enfant, ce soir!"
+      ]
+    }
+  ]
+}

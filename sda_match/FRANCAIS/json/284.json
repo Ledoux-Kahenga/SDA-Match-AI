@@ -1,0 +1,54 @@
+{
+  "number": "284",
+  "title": "Seigneur, attire...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, attire mon coeur à toi;",
+        "Je te désire tout près de moi.",
+        "Ma délivrance, dans le danger,",
+        "C\u0027est ta présence, divin Berger",
+        "C\u0027est ta présence, divin Berger"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Par ta puissance, brise, soumets",
+        "Ma résistance, à tout jamais.",
+        "Courbe mon être, ma volonté.",
+        "Sois-en le Maître incontesté",
+        "Sois-en le Maître incontesté"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand je contemple, près de ta croix,",
+        "Ton grand exemple, Jésus, mon Roi.",
+        "Ah!  je n\u0027aspire qu\u0027à m\u0027immoler,",
+        "Tant je désire te ressembler.",
+        "Tant je désire te ressembler."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Prompt, je m\u0027élance pour t\u0027obéir,",
+        "Prompt, je m\u0027avance pour te servir",
+        "Mais, sous ton aile, loin du péché,",
+        "Sauveur fidèle, tiens-moi caché",
+        "Sauveur fidèle, tiens-moi caché"
+      ]
+    }
+  ]
+}

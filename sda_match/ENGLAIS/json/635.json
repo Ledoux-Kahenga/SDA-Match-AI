@@ -1,0 +1,39 @@
+{
+  "number": "635",
+  "title": "Lord of All Good",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of all good, our gifts we bring You now;",
+        "Use them Your holy purpose to fulfill.",
+        "Tokens of love and pledges they shall be",
+        "That our whole life is offered to Your will."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "We give our minds to understand Your ways;",
+        "Hands, voices, eyes to serve Your great design;",
+        "Hearts with the flame of your own love ablaze:",
+        "Thus for Your glory all our pow\u0027rs combine."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Father, whose bounty all creation shows;",
+        "Christ, by whose willing sacrifice we live;",
+        "Spirit, from whom all life in fullness flows:",
+        "To You with grateful hearts ourselves we give."
+      ]
+    }
+  ]
+}

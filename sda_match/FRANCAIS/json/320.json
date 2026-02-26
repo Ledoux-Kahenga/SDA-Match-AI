@@ -1,0 +1,81 @@
+{
+  "number": "320",
+  "title": "Quel ami fidèle et tendre!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quel ami fidèle et tendre!",
+        "Nous avons en Jésus-Christ,",
+        "Toujours prêt à nous entendre",
+        "À répondre à notre cri!",
+        "Il connaît nos défaillances,",
+        "Nos chutes de chaque jour.",
+        "Sévère en ses exigences,",
+        "Il est riche en son amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quel ami fidèle et tendre!",
+        "Nous avons en Jésus-Christ,",
+        "Toujours prêt à nous comprendre",
+        "Quand nous sommes en souci!",
+        "Disons-lui toutes nos craintes,",
+        "Ouvrons-lui tout notre coeur.",
+        "Bientôt ses paroles saintes",
+        "Nous rendront le vrai bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quel ami fidèle et tendre!",
+        "Nous avons en Jésus-Christ,",
+        "Toujours prêt à nous défendre",
+        "Quand nous presse l\u0027ennemi!",
+        "Il nous suit dans la mélée,",
+        "Nous entoure de ses bras,",
+        "Et c\u0027est lui qui tient l\u0027épée",
+        "Qui décide des combats."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quel ami fidèle et tendre!",
+        "Nous avons en Jésus-Christ,",
+        "Toujours prêt à nous apprendre",
+        "À vaincre en comptant sur lui!",
+        "S\u0027il nous voit vrais et sincères",
+        "À chercher la sainteté,",
+        "Il écoute nos prières",
+        "Et nous met en liberté."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Quel ami fidèle et tendre!",
+        "Nous avons en Jésus-Christ,",
+        "Bientôt il viendra nous prendre",
+        "Pour être au ciel avec lui.",
+        "Suivons donc l\u0027étroite voie",
+        "En comptant sur son secours.",
+        "Bientôt nous aurons la joie",
+        "De vivre avec lui toujours!"
+      ]
+    }
+  ]
+}

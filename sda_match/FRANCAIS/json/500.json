@@ -1,0 +1,54 @@
+{
+  "number": "500",
+  "title": "Jésus, je te suivrai partout",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, je te suivrai partout,",
+        "Jésus, je te suivrai partout,",
+        "Soit dans la tristesse,",
+        "Soit dans l\u0027allégresse,",
+        "Jésus, je te suivrai partout!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, je te suivrai partout,",
+        "Jésus, je te suivrai partout;",
+        "Si l\u0027épreuve abonde,",
+        "Ta paix est profonde,",
+        "Jésus, je te suivrai partout!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je te suivrai dès aujourd\u0027hui,",
+        "Je te suivrai dès aujourd\u0027hui.",
+        "Mon âme affranchie,",
+        "Vivra de ta vie,",
+        "Je te suivrai dès aujourd\u0027hui!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je te suivrai jusques au bout!",
+        "Je te suivrai jusques au bout!",
+        "Si pour moi tu plaides,",
+        "Seigneur, si tu m\u0027aides,",
+        "Je te suivrai jusques au bout!"
+      ]
+    }
+  ]
+}

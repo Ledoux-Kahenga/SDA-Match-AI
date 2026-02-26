@@ -1,0 +1,50 @@
+{
+  "number": "521",
+  "title": "Depth of Mercy",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Depth of mercy!--can there be",
+        "Mercy still reserved for me?",
+        "Can my God His wrath forbear?",
+        "Me, the chief of sinners, spare?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I have long withstood His grace,",
+        "Long provoked Him to His face,",
+        "Would not hearken to His calls,",
+        "Grieved Him by a thousand falls."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Now incline me to repent;",
+        "Let me now my sins lament;",
+        "Now my foul revolt deplore,",
+        "Weep, believe, and sin no more."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "There for me the Savior stands,",
+        "Shows His wounds and spreads His hands;",
+        "God is love! I know, I feel;",
+        "Jesus weeps, and loves me still."
+      ]
+    }
+  ]
+}

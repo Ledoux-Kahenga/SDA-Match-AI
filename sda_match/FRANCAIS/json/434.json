@@ -1,0 +1,57 @@
+{
+  "number": "434",
+  "title": "Quel bonheur d\u0027être en famille",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quel bonheur d\u0027être en famille,",
+        "D\u0027être aimé, surtout d\u0027aimer!",
+        "Au doux foyer qui pétille",
+        "L\u0027homme fort peut se former.",
+        "Entouré de ceux qu\u0027on aime,",
+        "On doit cultiver son coeur;",
+        "On se connaît mieux soi-même,",
+        "Et l\u0027on devient un vainqueur.",
+        "On se connaît mieux soi-même,",
+        "Et l\u0027on devient un vainqueur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La victoire est difficile,",
+        "Mais le combat bienfaisant.",
+        "Si parfois l\u0027amour vacille,",
+        "Ce n\u0027est pas pour bien longtemps.",
+        "On supporte avec tendresse,",
+        "On pardonne avec bonheure;",
+        "Le coeur rajeunit sans cesse;",
+        "L\u0027amour est le grand vainqueur.",
+        "Le coeur rajeunit sans cesse;",
+        "L\u0027amour est le grand vainqueur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027une humeur toujours sereine,",
+        "Avec la céleste paix,",
+        "Règne seule en souveraine",
+        "À mon foyer désormais!",
+        "Cher foyer, combien je t\u0027aime!",
+        "Combien je vais te choyer,",
+        "En attendant qu\u0027au ciel même",
+        "Se transporte mon foyer!",
+        "En attendant qu\u0027au ciel même",
+        "Se transporte mon foyer!"
+      ]
+    }
+  ]
+}

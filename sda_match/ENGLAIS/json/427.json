@@ -1,0 +1,61 @@
+{
+  "number": "427",
+  "title": "No Night There",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "In the land of fadeless day",
+        "Lies \"the city four-square;\"",
+        "It shall never pass away,",
+        "And there is \"no night there.\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "God shall \"wipe away all tears;\"",
+        "There\u0027s no death, no pain, nor fears;",
+        "And they count not time by years,",
+        "For there is \"no night there.\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "All the gates of pearl are made,",
+        "In \"the city four-square;\"",
+        "All the streets with gold are laid,",
+        "And there is \"no night there.\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And the gates shall never close",
+        "To \"the city four-square;\"",
+        "There life\u0027s crystal river flows,",
+        "And there is \"no night there.\""
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "There they need no sunshine bright,",
+        "In \"that city four-square;\"",
+        "For the Lamb is all the light,",
+        "And there is \"no night there.\""
+      ]
+    }
+  ]
+}

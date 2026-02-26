@@ -1,0 +1,61 @@
+{
+  "number": "629",
+  "title": "O Happy Band of Pilgrims",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O happy band of pilgrims,",
+        "If onward ye will tread",
+        "With Jesus as your fellow,",
+        "To Jesus as your Head!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O happy if ye labor",
+        "As Jesus did for men;",
+        "O happy if ye hunger",
+        "As Jesus hungered then!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The trials that beset you,",
+        "The sorrows ye endure,",
+        "The manifold temptations",
+        "That death alone can cure,"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "What are they but His jewels",
+        "Of right celestial worth?",
+        "What are they but the ladder",
+        "Set up to heaven on earth?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "O happy band of pilgrims,",
+        "Look upward to the skies,",
+        "Where such a light affliction",
+        "Shall win you such a prize!"
+      ]
+    }
+  ]
+}

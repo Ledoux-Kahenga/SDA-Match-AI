@@ -1,0 +1,71 @@
+{
+  "number": "011",
+  "title": "Heureux celui qui, par un juste choix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux celui qui, par un juste choix",
+        "S\u0027abstient du mal et vit dans l\u0027innocence",
+        "Qui, craignant Dieu, se soumet à ses lois!",
+        "Heureux celui qui, dans son alliance,",
+        "Garde avec soin ses statuts précieux,",
+        "Dont il a fait son unique science!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Par quel moyen l\u0027homme peut-il garder",
+        "Son âme pure, aux jours de la jeunesse?",
+        "À ta Parole il lui faut regarder.",
+        "C\u0027est là, Seigneur, ce que je fais sans cesse;",
+        "Le mal m\u0027entoure, et j\u0027y pourrais céder,",
+        "Mais dans mon coeur j\u0027ai serré ta promesse."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ta Parole est un lampe à mes pieds,",
+        "Qui devant moi chasse la nuit profonde;",
+        "Une lumière éclairant mes sentiers.",
+        "C\u0027est elle aussi dont la vertu féconde",
+        "Donne la grâce aux coeurs humiliés",
+        "Et la sagesse aux simples de ce monde"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui me vois à la poudre attaché,",
+        "Dans ta pitié viens me rendre la vie!",
+        "En moi le mal reste encore caché;",
+        "Romps les liens de mon âme asservie,",
+        "Et je courrai, triomphant du péché,",
+        "Le coeur au large, en ma route aplanie."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai fait mon choix; que ma vie, ô Seigneur,",
+        "À ta louange enfin soit consacrée!",
+        "Tends-moi la main, viens soutenir mon coeur!",
+        "Hélas ! je suis la brebis égarée;",
+        "En ta pitié, cherche ton serviteur,",
+        "Car de ta loi, mon âme est altérée."
+      ]
+    }
+  ]
+}

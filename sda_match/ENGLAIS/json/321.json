@@ -1,0 +1,50 @@
+{
+  "number": "321",
+  "title": "My Jesus, I Love Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My Jesus, I love Thee, I know Thou art mine;",
+        "For Thee all the follies of sin I resign.",
+        "My gracious Redeemer, my Savior art Thou;",
+        "If ever I loved Thee, my Jesus, \u0027tis now."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I love Thee because Thou hast first loved me,",
+        "And purchased my pardon on Calvary\u0027s tree;",
+        "I love Thee for wearing the thorns on Thy brow;",
+        "If ever I loved thee, my Jesus, \u0027tis now."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027ll love Thee in life, I will love Thee \u0027til death,",
+        "And praise Thee as long as Thou lendest me breath;",
+        "And say when the death dew lies cold on my brow,",
+        "If ever I loved Thee, my Jesus, \u0027tis now."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "In mansions of glory and endless delight;",
+        "I\u0027ll ever adore Thee in heaven so bright;",
+        "I\u0027ll sing with the glittering crown on my brow,",
+        "If ever I loved Thee, my Jesus, \u0027tis now."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "114",
+  "title": "There\u0027s a Wideness",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s a wideness, in God\u0027s mercy,",
+        "Like the wideness of the sea;",
+        "There is mercy, with the Savior,",
+        "Which is more than liberty."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There is welcome, for the sinner,",
+        "And more graces for the good;",
+        "There is mercy, with the Savior,",
+        "There is healing in His blood."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "For the love of God is broader",
+        "Than the measure of man\u0027s mind.",
+        "And the heart of the Eternal,",
+        "Is most wonderfully kind."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "If our love were but more simple,",
+        "We should take Him at His word;",
+        "And our lives would be all sunshine,",
+        "In the sweetness of our Lord."
+      ]
+    }
+  ]
+}

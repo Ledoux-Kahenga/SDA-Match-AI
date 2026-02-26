@@ -1,0 +1,50 @@
+{
+  "number": "338",
+  "title": "Les gains, les honneurs...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Les gains, les honneurs de la terre",
+        "Sont à mes yeux perte, chimère,",
+        "Dès que je contemple la croix",
+        "Où fut cloué le Roi des rois. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! dans sa suprême agonie,",
+        "Quels trésors de grâce infinie",
+        "Se  révèlent à notre coeur,",
+        "Et quel amour dans sa douleur. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027étais perdu, sans espérance;",
+        "Par son sang, j\u0027ai la délivrance,",
+        "Aussi sa croix reste à jamais",
+        "Mon sujet de gloire et de paix. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ton amour, ô sainte Victime,",
+        "Amour éternel et sublime,",
+        "Réclame mon coeur, chaque jour,",
+        "Heure après heure et sans retour. (bis)"
+      ]
+    }
+  ]
+}

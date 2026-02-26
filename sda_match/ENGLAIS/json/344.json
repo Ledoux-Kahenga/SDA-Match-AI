@@ -1,0 +1,50 @@
+{
+  "number": "344",
+  "title": "I Love Your Kingdom, Lord",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I love Thy kingdom, Lord,",
+        "The house of Thine abode,",
+        "The church our blest Redeemer saved",
+        "With His own precious blood."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I love Thy church, O God!",
+        "Her walls before Thee stand",
+        "Dear as the apple of Thine eye,",
+        "And graven on Thy hand."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Beyond my highest joy",
+        "I prize her heavenly ways,",
+        "Her sweet communion, solemn vows,",
+        "Her hymns of love and praise."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sure as Thy truth shall last,",
+        "To Zion shall be given",
+        "The brightest glories earth can yield,",
+        "And brighter bliss of heaven."
+      ]
+    }
+  ]
+}

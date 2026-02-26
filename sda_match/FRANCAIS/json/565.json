@@ -1,0 +1,126 @@
+{
+  "number": "565",
+  "title": "Le Seigneur m\u0027aime",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le Seigneur m\u0027aime",
+        "Bonheur suprême,",
+        "Le Seigneur m\u0027aime,",
+        "Il est amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Je redirai toujours :",
+        "Le Seigneur m\u0027aime (bis)",
+        "Il est amour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la misère,",
+        "La plus amère,",
+        "Dans la misère",
+        "J\u0027étais plongé."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la souffrance,",
+        "Sans espérance,",
+        "Dans la souffrance",
+        "Je gémissais."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Portant ma peine,",
+        "Ma lourde chaîne,",
+        "Portant ma peine,",
+        "J\u0027étais perdu."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu, dans sa grâce,",
+        "Prit à ma place,",
+        "Dieu, dans sa grâce,",
+        "Prit son cher Fils."
+      ]
+    },
+    {
+      "order": 6,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "En sacrifice",
+        "À la justice,",
+        "En sacrifice",
+        "Il vint s\u0027offrir."
+      ]
+    },
+    {
+      "order": 7,
+      "number": "7",
+      "isChorus": false,
+      "stanzas": [
+        "Le poids immense",
+        "De mon offense,",
+        "Le poids immense",
+        "Tomba sur lui."
+      ]
+    },
+    {
+      "order": 8,
+      "number": "8",
+      "isChorus": false,
+      "stanzas": [
+        "Sur le Calvaire",
+        "Loin de son Père,",
+        "Sur le Calvaire",
+        "Il vint mourir."
+      ]
+    },
+    {
+      "order": 9,
+      "number": "9",
+      "isChorus": false,
+      "stanzas": [
+        "Il purifie",
+        "Toute ma vie,",
+        "Il purifie",
+        "Avec son sang."
+      ]
+    },
+    {
+      "order": 10,
+      "number": "10",
+      "isChorus": false,
+      "stanzas": [
+        "À toi la gloire",
+        "Et la victoire,",
+        "À toi la gloire,",
+        "Agneau de Dieu."
+      ]
+    }
+  ]
+}

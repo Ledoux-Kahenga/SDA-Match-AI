@@ -1,0 +1,81 @@
+{
+  "number": "008",
+  "title": "L\u0027âme de douleur atteinte",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027âme de douleur atteinte",
+        "Je fais au Seigneur ma plainte;",
+        "Vers Dieu mon cri montera;",
+        "Sa bonté m\u0027exaucera.",
+        "À l\u0027heure de la détresse,",
+        "C\u0027est à lui que je m\u0027adresse,",
+        "La nuit même, en mon ennui,",
+        "Je lève mes mains vers lui."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mon âme, dans sa souffrance,",
+        "Refusait toute assistance;",
+        "De Dieu je me souvenais,",
+        "De mes maux je m\u0027étonnais;",
+        "Je repassais dans mes veilles",
+        "Des temps anciens les merveilles,",
+        "Et je restais abattu,",
+        "Sans courage et sans vertu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je me disais en moi-même :",
+        "Est-il vrai que mon Dieu m\u0027aime?",
+        "Dois-je croire désormais",
+        "Qu\u0027il m\u0027abandonne à jamais?",
+        "Ai-je épuisé ses largesses?",
+        "Oublierait-il ses promesses,",
+        "Et dans son juste courroux,",
+        "N\u0027a-il plus de pitié de nous?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Mais voici, j\u0027ai souvenance",
+        "De plus d\u0027une délivrance",
+        "Que le bras de l\u0027Éternel",
+        "Accomplit pour Israël.",
+        "De ses grands exploits la gloire",
+        "Me revint à la mémoire...",
+        "J\u0027irai redire en tout lieu :",
+        "Qui donc est grand comme Dieu?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Éternel, ta voix est sainte",
+        "Et je l\u0027adore avec crainte;",
+        "Tour à tour tu nous fais voir",
+        "Ta clémence et ton pouvoir :",
+        "Toi qui lances le tonnerre",
+        "Et qui fais trembler la terre,",
+        "Tu daignes nous diriger",
+        "Comme un fidèle berger."
+      ]
+    }
+  ]
+}

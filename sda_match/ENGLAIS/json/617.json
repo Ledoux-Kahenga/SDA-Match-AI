@@ -1,0 +1,50 @@
+{
+  "number": "617",
+  "title": "We Are Living, We Are Dwelling",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We are living, we are dwelling, In a grand and awful time,",
+        "In an age on ages telling-- To be living is sublime.",
+        "Hark! the waking up of nations, Gog and Magog to the fray;",
+        "Hark! what soundeth? Is creation Groaning for her latter day?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Christian, rouse and arm for conflict, Nerve thee for the battlefield;",
+        "Bear the helmet of salvation, And the mighty gospel shield;",
+        "Let the breastplate, peace, be on thee, Take the Spirit\u0027s sword in hand;",
+        "Boldly, fearlessly, go forth then, In Jehovah\u0027s strength to stand."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And the prince of evil spirits, Great deceiver of the world!",
+        "He who at the blessed Jesus Once his deadly weapons hurled,",
+        "Cometh with unwonted power, Knowing that his reign will cease",
+        "When the kingdom shall be given To the mighty Prince of Peace."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Christians, rouse! fight in this warfare, Cease not till the victory\u0027s won;",
+        "Till your Captain loud proclaimeth, \"Servant of the Lord, well done!\"",
+        "He, alone, who thus is faithful, Who abideth to the end,",
+        "Hath the promise, in the kingdom An eternity to spend."
+      ]
+    }
+  ]
+}

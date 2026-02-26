@@ -1,0 +1,28 @@
+{
+  "number": "398",
+  "title": "Bread of the World",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Bread of the world in mercy broken,",
+        "Wine of the soul in mercy shed,",
+        "By whom the words of life are spoken,",
+        "And in whose death our sins are dead;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Look on the heart by sorrow broken,",
+        "Look on the tears by sinners shed;",
+        "And be Thy feast to us the token",
+        "That by Thy grace our souls are fed. Amen."
+      ]
+    }
+  ]
+}

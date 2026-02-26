@@ -1,0 +1,50 @@
+{
+  "number": "654",
+  "title": "Lord, Bless Our Homes",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, bless our homes with peace and love and laughter,",
+        "With understanding and with loyalty.",
+        "May we together follow Christ the Master",
+        "And know the blessing of His sov\u0027reignty."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "May every heart receive His loving spirit",
+        "And know the truth that makes life truly free;",
+        "Then, in that spirit may we live united,",
+        "And find in God our deep security."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Forgive the hurts our selfishness inflicted",
+        "On those we love and those who love us best.",
+        "Christ, heal the scars and draw us all together",
+        "In Him whose will is peace and joy and rest."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Father, in gratitude for homes and loved ones,",
+        "We open now our hearts to all mankind.",
+        "Grand us Your spirit love for one another",
+        "So in Your peace may we our concord find."
+      ]
+    }
+  ]
+}

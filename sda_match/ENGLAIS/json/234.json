@@ -1,0 +1,52 @@
+{
+  "number": "234",
+  "title": "Christ Is the World\u0027s Light ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christ is the world\u0027s Light,",
+        "He and none other; born in our darkness,",
+        "He became our brother.",
+        "If we have seen Him, we have seen the Father:",
+        "Glory to God on high!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Christ is the world\u0027s Peace,",
+        "He and none other; no one can serve Him",
+        "And despise another.",
+        "Who else unites us one in God the Father?",
+        "Glory to God on high!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Christ is the world\u0027s Life,",
+        "He and none other; sold once for silver,",
+        "Murdered here, our brother,",
+        "He who redeems us reigns with God the Father."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Give God the glory,",
+        "God and none other; give God the glory,",
+        "Spirit, Son, and Father; give God the glory,",
+        "God in Man my brother; Glory to God on high!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "number": "581",
+  "title": "Douce cloche, chante...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Douce cloche, chante, chante,",
+        "Annonce le jour heureux,",
+        "Où la prière fervente",
+        "Des fidèles monte aux cieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Venons tous avec bonheur",
+        "À l\u0027école du Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Chante, douce cloche, chante,",
+        "Retentis dès le matin,",
+        "Ta voix est pure et charmante,",
+        "J\u0027aime ton son argentin."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sonne partout sur la terre",
+        "Annonce à tous le sabbat,",
+        "Le jour béni par le Père,",
+        "Qui rend fort dans le combat."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027heure fuit, le temps s\u0027envole,",
+        "Accourons dans le saint lieu;",
+        "Avec joie à cette école,",
+        "Apprenons à louer Dieu."
+      ]
+    }
+  ]
+}

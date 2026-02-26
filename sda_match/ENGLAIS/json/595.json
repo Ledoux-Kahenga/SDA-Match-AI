@@ -1,0 +1,61 @@
+{
+  "number": "595",
+  "title": "Let Every Lamp Be Burning",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Let every lamp be burning bright,",
+        "The darkest hour is nearing;",
+        "The darkest hour of earth\u0027s long night,",
+        "Before the Lord\u0027s appearing."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Then trim your lamps, my brethren dear,",
+        "Then trim your lamps with godly fear;",
+        "The Master\u0027s coming draweth near,",
+        "Let every lamp be burning."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though thousands calmly slumber on,",
+        "The last great message spurning,",
+        "Wel\u0027ll rest our living faith upon",
+        "His promise of returning."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "His word our lamp, His truth our guide,",
+        "We cannot be mistaken;",
+        "Though dangers rise on every side,",
+        "We shall not be forsaken."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Then let good works with faith appear,",
+        "To help the world around us;",
+        "Obedience bring the blessing near",
+        "When faith has firmly bound us."
+      ]
+    }
+  ]
+}

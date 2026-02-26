@@ -1,0 +1,61 @@
+{
+  "number": "651",
+  "title": "Saint des saints...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Saint des saints, tout mon coeur veut s\u0027élever à toi, (bis)",
+        "Tu me dis de chercher le regard de ta face;",
+        "Fais-moi sentir ta puissante efficace;",
+        "Esprit de Dieu, viens soutenir ma foi. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Éternel, par amour tu fus mon Créateur, (bis)",
+        "Mon corps est de ta main le merveilleux ouvrage;",
+        "Mon âme aussi, mon âme est ton image;",
+        "Et pour t\u0027aimer tu me donnas un\tcoeur. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ta bonté m\u0027accueillit an matin de mes jours, (bis)",
+        "Tu veillas au berceau de ma fragile vie;",
+        "Par ta faveur ma route fut choisie,",
+        "Mille bienfaits en marquèrent le cours. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Mais bientôt j\u0027oubliai, Seigneur, ce tendre soin; (bis)",
+        "Trop souvent en mon coeur je méconnus ta grâce,",
+        "Que de mépris, que d\u0027orgueil et d\u0027audace,",
+        "Que de détours dont tu fus le témoin! (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Devant toi je rougis et demeure confus; (bis)",
+        "Minis, Seigneur, ta pitié relève ma misère :",
+        "N\u0027as-tu pas mis entre elle et ta colère",
+        "L\u0027amour, la croix et le sang de\tJésus? (bis)"
+      ]
+    }
+  ]
+}

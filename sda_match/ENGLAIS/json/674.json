@@ -1,0 +1,45 @@
+{
+  "number": "674",
+  "title": "Shalom",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Shalom, good friends,",
+        "Shalom, good friends,",
+        "Shalom, shalom.",
+        "Till we meet again,",
+        "Till we meet again,",
+        "Shalom, shalom."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "May blessings attend you,",
+        "Angels defend,",
+        "Shalom, salom.",
+        "God's mercies befriend you",
+        "unto the end.",
+        "Shalom, shalom."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Till we meet again,",
+        "till we meet again,",
+        "Shalom, shalom.",
+        "May God be with you,",
+        "His peace be with you.",
+        "Shalom, shalom."
+      ]
+    }
+  ]
+}

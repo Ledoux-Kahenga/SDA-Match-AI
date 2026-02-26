@@ -1,0 +1,50 @@
+{
+  "number": "031",
+  "title": "Tell Out, My Soul",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tell out, my soul, the greatness of the Lord:",
+        "Unnumbered blessings give my spirit voice;",
+        "Tender to me the promise of His word;",
+        "In God my Savior shall my heart rejoice."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tell out, my soul, the greatness of His name:",
+        "Make known His might, the deeds His arm has done;",
+        "His mercy sure, from age to age the same;",
+        "His holy name, the Lord, the Mighty One."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tell out, my soul, the greatness of His might:",
+        "Pow\u0027rs and dominions lay their glory by;",
+        "Proud hearts and stubborn wills are put to flight,",
+        "The hungry fed, the humble lifted high."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tell out, my soul, the glories of His word:",
+        "Firm is His promise, and His mercy sure.",
+        "Tell out, my soul, the greatness of the Lord",
+        "To children\u0027s children and forever more."
+      ]
+    }
+  ]
+}

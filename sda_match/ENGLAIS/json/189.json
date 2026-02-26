@@ -1,0 +1,61 @@
+{
+  "number": "189",
+  "title": "All That Thrills My Soul",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Who can cheer the heart like Jesus,",
+        "By His presence all divine?",
+        "True and tender, pure and precious,",
+        "Oh, how blest to call Him mine!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "All that thrills my soul is Jesus;",
+        "He is more than life to me;",
+        "And the fairest of ten thousand,",
+        "In my blessed Lord I see."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Love of Christ so freely given,",
+        "Grace of God beyond degree,",
+        "Mercy higher than the heaven,",
+        "Deeper than the deepest sea."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Every need His hand supplying,",
+        "Every good in Him I see;",
+        "On His strength divine relying,",
+        "He is All in All to me."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "By the crystal flowing river",
+        "With the ransomed I will sing,",
+        "And forever and forever",
+        "Praise and glorify the King"
+      ]
+    }
+  ]
+}

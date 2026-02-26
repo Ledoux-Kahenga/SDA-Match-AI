@@ -1,0 +1,50 @@
+{
+  "number": "156",
+  "title": "Ô Seigneur! ô Sauveur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Seigneur! ô Sauveur! que nos lèvres te louent!",
+        "Mais qu\u0027avec nos accents nos oeuvres soient d\u0027accord!",
+        "Si par nos actions nos coeurs te désavouent,",
+        "Dans nos chants les plus beaux tout est vain, tout est mort. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu naquis pour servir, et servir fut ta gloire;",
+        "Servir est à jamais le sceau de tes enfants.",
+        "Qui fait peu t\u0027aime peu; gui se borne à te croire",
+        "Ne te croit point encore, ô Sauveur des croyants! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quoi! Seigneur! je croirais à tes saintes promesses,",
+        "Et pour tes ordres saints je n\u0027aurais point de foi!",
+        "Soumis pour espérer, pour goûter tes largesses,",
+        "Je ne le serais plus pour accepter ta loi! (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que de maux, de périls et de besoins m\u0027appellent!",
+        "Que de frères, d\u0027amis, Dieu jette dans mes bras!",
+        "Que d\u0027oeuvres à fonder! que d\u0027oeuvres qui chancellent!",
+        "Travaillons, le loisir n\u0027appartient qu\u0027aux ingrats. (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "206",
+  "title": "Face to Face",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Face to face with Christ my Savior,",
+        "Face to face, what will it be,",
+        "When with rapture I behold Him,",
+        "Jesus Christ, who died for me?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Face to face shall I behold Him,",
+        "Far beyond the starry sky;",
+        "Face to face in all His glory",
+        "I shall see Him by and by!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Only faintly now I see Him,",
+        "With the darkening veil between,",
+        "But a blessed day is coming,",
+        "When His glory shall be seen."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "What rejoicing in His presence,",
+        "When are banished grief and pain;",
+        "When the crooked ways are straightened,",
+        "And the dark things shall be plain!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Face to face! oh, blissful moment!",
+        "Face to face to see and know;",
+        "Face to face with my Redeemer,",
+        "Jesus Christ, who loves me so."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "number": "284",
+  "title": "For You I Am Praying",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I have a Savior, He\u0027s pleading in glory,",
+        "A dear, loving Savior, though earth friends be few;",
+        "And now He is watching in tenderness o\u0027er me,",
+        "But oh that my Savior were your Savior, too."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "For you I am praying, For you I am Praying,",
+        "For you am I praying, I\u0027m praying for you."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I have a Father; to me He has given",
+        "A hope for eternity, blessed and true;",
+        "And soon He will call to meet Him in heaven,",
+        "But oh that He\u0027d let me bring you with me, too!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I have a robe; \u0027tis resplendent in whiteness,",
+        "Awaiting in glory my wondering view;",
+        "Oh, when I receive it, all shining in brightness,",
+        "Dear friend, could I see you receiving one, too!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "When Jesus has found you, tell others the story,",
+        "That my loving Savior is your Savior, too;",
+        "Then pray that your Savior will bring them to glory,",
+        "And prayer will be answered-\u0027twas answered for you!"
+      ]
+    }
+  ]
+}

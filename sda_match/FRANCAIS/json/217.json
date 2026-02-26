@@ -1,0 +1,72 @@
+{
+  "number": "217",
+  "title": "Réjouis-toi, chrétien...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Réjouis-toi, chrétien, voici ton Maître,",
+        "Il va quitter son glorieux palais.",
+        "Trois messagers ici-bas vont paraître",
+        "Et préparer le royaume de paix."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Veille encor, bientôt dans la gloire",
+        "Notre Roi paraîtra des cieux.",
+        "C\u0027est pour Sion l\u0027immortelle victoire :",
+        "Voici le jour, frère, lève les yeux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le premier ange, au vol grand at rapide,",
+        "Sur tous les lieux répète solennel :",
+        "Crains le Seigneur, ô toi, monde perfide,",
+        "Le jugement va descendre du ciel!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Fuis Babylone! annonce le deuxième,",
+        "Le bon Berger rassemble ses troupeaux;",
+        "Il les conduit à la maison qu\u0027il aime",
+        "Et sur l\u0027impie iI répand ses fléaux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le troisième ange apporte son message,",
+        "Et les appels de la grâce ont pris fin.",
+        "Loin de l\u0027Agneau, funeste est le breuvage",
+        "Où l\u0027ennemi consomme son destin."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sauveur du monde, écoute la prière",
+        "De tes enfants sur le déclin du jour;",
+        "Fais, par l\u0027Esprit, qu\u0027ils portent la lumière",
+        "De l\u0027Évangile annoncant ton retour!"
+      ]
+    }
+  ]
+}

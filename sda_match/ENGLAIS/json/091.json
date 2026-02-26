@@ -1,0 +1,52 @@
+{
+  "number": "091",
+  "title": "Ye Watchers and Ye Holy Ones",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ye watchers and ye holy ones,",
+        "Bright seraphs, cherubim and thrones,",
+        "Raise the glad strain, Alleluia!",
+        "Cry out, dominions, princedoms, powers,",
+        "Virtues, archangels, angels\u0027 choirs:"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Alleluia! Alleluia!",
+        "Alleluia! Alleluia!",
+        "Alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O higher than the cherubim,",
+        "More glorious than the seraphim,",
+        "Lead their praises, Alleluia!",
+        "Thou bearer of th\u0027eternal Word,",
+        "Most gracious, magnify the Lord."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O friends, in gladness let us sing,",
+        "Supernal anthems echoing,",
+        "Alleluia! Alleluia!",
+        "To God the Father, God the Son,",
+        "And God the Spirit, Three in One."
+      ]
+    }
+  ]
+}

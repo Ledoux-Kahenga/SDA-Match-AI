@@ -1,0 +1,83 @@
+{
+  "number": "517",
+  "title": "Je chanterai ton grand amour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je chanterai ton grand amour,",
+        "L\u0027hiver, l\u0027été, la nuit, le jour;",
+        "Car cet amour est éternel,",
+        "Si grand et pourtant si réel. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Toujours, toujours",
+        "Je chanterai ton grand amour.",
+        "Toujours, toujours",
+        "Je chanterai ton grand amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je chanterai dès le matin,",
+        "Quand tout est clair sur mon chemin;",
+        "Je veux aussi chanter le soir,",
+        "Quand la nuit vient, quand tout est noir. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux chanter sans me lasser;",
+        "Tu m\u0027as aimé, toi, bon Berger.",
+        "J\u0027ai pleuré, tu m\u0027as consolé.",
+        "J\u0027étais perdu, tu m\u0027as trouvé. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je chanterai quand ton enfant",
+        "Est menacé de l\u0027ouragan,",
+        "Car vents et flots sont mesurés",
+        "Et par ta main sont dirigés. (bis)"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! chantons donc jusqu\u0027au grand jour,",
+        "Où réunis dans ton amour,",
+        "Grand Dieu! nous verrons tes splendeurs",
+        "Et nous dirons de tous nos coeurs : (bis)"
+      ]
+    },
+    {
+      "order": 6,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Toujours, toujours",
+        "Nous chanterons ton grand amour.",
+        "Toujours, toujours",
+        "Nous chanterons ton grand amour."
+      ]
+    }
+  ]
+}

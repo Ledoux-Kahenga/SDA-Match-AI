@@ -1,0 +1,50 @@
+{
+  "number": "405",
+  "title": "O God, Unseen, Yet Ever Near",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O God, unseen, yet ever near,",
+        "Reveal Thy presence now",
+        "While we in love that hath no fear,",
+        "Before Thy glory bow."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Here may Thy faithful people know",
+        "The blessings of Thy love,",
+        "The streams that thro\u0027  the dessert  flow,",
+        "The manna from above."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We come, obedient to Thy Word",
+        "To  feast on heav\u0027nly food,",
+        "Our meat, the body of our Lord,",
+        "Our drink, His precious blood."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thus may we all Thy words obey,",
+        "For we, O God, are Thine,",
+        "And go rejoicing on our way,",
+        "Renewed by strength divine."
+      ]
+    }
+  ]
+}

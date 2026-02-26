@@ -1,0 +1,54 @@
+{
+  "number": "068",
+  "title": "Pour moi, pécheur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour moi, pécheur,",
+        "Sous la douleur",
+        "Le Fils de Dieu succombe,",
+        "Et le corps de mon Sauveur",
+        "Descend dans la tombe."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le châtiment",
+        "Que le méchant",
+        "Méritait sur la terre,",
+        "Christ le subit, en souffrant",
+        "La mort au Calvaire."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, c\u0027est pour moi.",
+        "Jésus, mon Roi,",
+        "Que tu donnes ta vie;",
+        "Viens m\u0027assurer, par la foi,",
+        "Ta grâce infinie."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que racheté",
+        "Par ta bonté",
+        "Je marche en ta ]ustice,",
+        "Et que dans l\u0027éternité",
+        "Mon coeur te bénisse!"
+      ]
+    }
+  ]
+}

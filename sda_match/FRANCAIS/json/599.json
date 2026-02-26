@@ -1,0 +1,51 @@
+{
+  "number": "599",
+  "title": "Meurs! ô Jésus...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Meurs! ô Jésus, ô saint agneau,",
+        "Sur la croix!  (bis)",
+        "Meurs, là je vois ton front si beau,",
+        "Sur la croix!  (bis)",
+        "Te contemplant sous ta couronne,",
+        "Mon faible coeur toujours frisonne;",
+        "Mais ton divin amour rayonne",
+        "Sur la croix!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Viens! toi qui sauves de la mort",
+        "Par ta croix.  (bis)",
+        "Viens! toi seul qui conduis au port",
+        "Par ta croix.  (bis)",
+        "En Golgotha, mon espérance",
+        "Renaît au sein de la souffrance,",
+        "Et j\u0027ai trouvé la délivrance",
+        "Par ta croix."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Christ! je veux être par la foi",
+        "Vers ta croix. (bis)",
+        "Christ! à jamais grandir en toi",
+        "Vers ta croix. (bis)",
+        "C\u0027est mon bonheur et c\u0027est ma vie :",
+        "Posséder la paix infinie,",
+        "L\u0027amour et la part de Marie",
+        "Vers ta croix."
+      ]
+    }
+  ]
+}

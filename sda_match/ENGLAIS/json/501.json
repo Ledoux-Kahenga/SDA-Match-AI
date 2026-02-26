@@ -1,0 +1,59 @@
+{
+  "number": "501",
+  "title": "\u0027Tis the Blessed Hour of Prayer",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis the blessed hour of prayer, when our hearts lowly bend,",
+        "And we gather to Jesus, our Savior and Friend;",
+        "If we come to Him in faith, His protection to share,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Blessed hour of prayer, Blessed hour of prayer,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis the blessed hour of prayer, when the Savior draws near,",
+        "With a tender compassion His children to hear;",
+        "When He tells us we may cast at His feet every care,",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis the blessed hour of prayer, when the tempted and tried",
+        "To the Savior who loves them their sorrows confide;",
+        "With a sympathizing heart He removes every care;",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis the blessed hour of prayer, trusting Him we believe,",
+        "That the blessings we\u0027re needing we\u0027ll surely receive;",
+        "In the fullness of this trust we shall lose every care;",
+        "What a balm for the weary! O how sweet to be there!"
+      ]
+    }
+  ]
+}

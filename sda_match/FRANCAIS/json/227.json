@@ -1,0 +1,44 @@
+{
+  "number": "227",
+  "title": "Agneau, victime expiatoire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Agneau, victime expiatoire!",
+        "Nous contemplons ta charité,",
+        "Ta mort sanglante et ta victoire",
+        "Pour nous, ton peuple racheté.",
+        "Choeur",
+        "Réunis autour de ta table,",
+        "Nos coeurs celèbrent ton amour,",
+        "En t\u0027adorant, ô Sauveur charitable!",
+        "Nous attendons ton glorieux retour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Enfants d\u0027une race coupable,",
+        "Nous avons trouvé dana ta croix",
+        "Parfaite paix, grâce ineffable,",
+        "Joie et force tout à la fois."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "En toi revêtus de justice,",
+        "Lavés dans ton sang précieux,",
+        "Nous rappelons ton sacrifice",
+        "Qui nous ouvrit l\u0027accès des cieux."
+      ]
+    }
+  ]
+}

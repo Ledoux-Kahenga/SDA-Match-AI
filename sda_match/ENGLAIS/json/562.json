@@ -1,0 +1,51 @@
+{
+  "number": "562",
+  "title": "Come, Sing a Song of Harvest",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, sing a song of harvest, Of thanks for daily food!",
+        "To offer God the first-fruits Is old as gratitude."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Long, long ago, the reapers, Before they kept the feast,",
+        "Put first-fruits in a basket, And took it to the priest."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Shall we, sometimes forgetful Oh where creation starts,",
+        "With science in our pockets Lose wonder from our hearts?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "May God, the great Creator, To whom all life belongs,",
+        "Accept these gifts we offer, Our service and our songs."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "And lest the world go hungry While we ourselves are fed,",
+        "Make each of us more ready To share our daily bread."
+      ]
+    }
+  ]
+}

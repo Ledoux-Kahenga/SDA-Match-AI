@@ -1,0 +1,61 @@
+{
+  "number": "193",
+  "title": "Savior, Teach Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Savior, teach me day by day,",
+        "Love\u0027s sweet lesson to obey,",
+        "Sweeter lesson cannot be,",
+        "Loving Him who first loved me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "With a child\u0027s glad heart of love,",
+        "At Thy bidding may I move,",
+        "Prompt to serve and follow Thee,",
+        "Loving Him who first loved me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Teach me I am not my own,",
+        "I am Thine, and Thine alone;",
+        "Thine to keep, to rule, to save",
+        "From all sin that would enslave."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Love in loving finds employ,",
+        "In obedience all her joy;",
+        "Ever new that joy will be,",
+        "Loving Him who first loved me."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Teach me thus Thy steps to trace,",
+        "Strong to follow in Thy grace.",
+        "Learning how to love from Thee,",
+        "Loving Him who first loved me."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "number": "386",
+  "title": "The Sacred Anthem",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The sacred anthem slowly rang",
+        "Across the fields of praise,",
+        "When earth\u0027s first Sabbath made complete",
+        "All creatures and all days.",
+        "Walking with God, there,",
+        "Woman and man together share",
+        "The blessed Sabbath mood;",
+        "And in that green and golden world",
+        "Know all God\u0027s works are good."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "But now in our diminished lives",
+        "We sing a blemished song;",
+        "The earth is worn and disarrayed",
+        "And all our work goes wrong.",
+        "Still in our worship,",
+        "Joining in praise and fellowship,",
+        "By Sabbath radiance blessed,",
+        "We put our doubt and fear away",
+        "And rest within God\u0027s rest."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And arching over time and space",
+        "The Lord of Sabbaths wills",
+        "Renewal for the weary earth",
+        "And healing for our ills.",
+        "Hearts will rejoice then;",
+        "There will be no more weeping, when",
+        "We know and shall be known.",
+        "With hosts of the redeemed we\u0027ll sing",
+        "Around God\u0027s shining throne."
+      ]
+    }
+  ]
+}

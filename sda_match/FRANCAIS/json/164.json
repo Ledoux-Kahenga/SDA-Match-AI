@@ -1,0 +1,71 @@
+{
+  "number": "164",
+  "title": "Jour de repos...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jour de repos et de bonheur,",
+        "Consacré par le Créateur;",
+        "Viens comme une douce rosée,",
+        "Rafraîchir mon âme lassée.",
+        "Que j\u0027aime ton retour.",
+        "Heureux jour!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour de calme où mon esprit",
+        "Retrouve la paix qu\u0027il chérit;",
+        "Où je fuis les soins de la terre,",
+        "Pour chercher Dieu par la prière!",
+        "Oui, j\u0027aime ton retour,",
+        "Heureux jour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour de joie, où devant Dieu,",
+        "Rassemblés en un même lieu,",
+        "Des saints font monter leurs hommages",
+        "À l\u0027éternel Rocher des âges!",
+        "Qu\u0027il est beau ton retour",
+        "Heureux jour!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jour béni pour le pèlerin,",
+        "Seul et fatigué du chemin!",
+        "Il trouve en tes pures délices",
+        "Du repos des cieux, les prémices.",
+        "Que j\u0027aime ton retour,",
+        "Heureux jour!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dans les demeures, ô Jésus!",
+        "Que ta main prépare aux élus,",
+        "Ce jour choisi sera sans cesse",
+        "Un jour de suprême allégresse.",
+        "Pour nous dans ton séjour,",
+        "Quel beau jour!"
+      ]
+    }
+  ]
+}

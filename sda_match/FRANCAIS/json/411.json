@@ -1,0 +1,66 @@
+{
+  "number": "411",
+  "title": "Que ta lumière...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta lumière,",
+        "Dès le matin,",
+        "Luise, ô bon Père!",
+        "Sur mon chemin.",
+        "Oh! vivifie",
+        "Dès maintenant",
+        "Et sanctifie",
+        "Ton cher enfant."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sauveur fidèle,",
+        "Livré pour moi,",
+        "Ta voix m\u0027appelle,",
+        "Je viens à toi;",
+        "À ma faiblesse",
+        "Pense aujourd\u0027hui;",
+        "Dans la détresse",
+        "Sois mon appui."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Donne à mon âme,",
+        "Jour après jour,",
+        "La pure flamme",
+        "De ton amour.",
+        "Qu\u0027elle conduise",
+        "Auprès de toi",
+        "L\u0027âme indécise",
+        "Qui vit sans foi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Toute ma joie,",
+        "Ô mon Sauveur!",
+        "C\u0027est que l\u0027on voie",
+        "Ton nom vainqueur;",
+        "C\u0027est que l\u0027impie,",
+        "Sauvé par toi,",
+        "Enfin s\u0027écrie :",
+        "«Je suis à toi !»"
+      ]
+    }
+  ]
+}

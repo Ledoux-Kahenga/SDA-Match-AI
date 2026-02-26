@@ -1,0 +1,50 @@
+{
+  "number": "084",
+  "title": "Ô cieux! unissez-vous",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô cieux! unissez-vous aux transports de la terre!",
+        "Église du Seigneur, renouvelle tes chants;",
+        "Et qu\u0027en de saints accents! (bis)",
+        "De tous les coeurs pieux s\u0027élève la prière!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus vient de monter au séjour de la gloire;",
+        "L\u0027adversaire est vaincu, son peuple est racheté,",
+        "Et, ceint de majesté, (bis)",
+        "Il entre aux lieux très hauts avec cri de victoire."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tu règnes, ô Jésus! dans la toute-puissance,",
+        "Et sur notre univers ton sceptre est souverain;",
+        "L\u0027empire est dans ta main, (bis)",
+        "Et tu remplis les cieux de ta magnificence."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "En toi, Fils du Très-Haut! réside notre vie.",
+        "On ne voit point encor ce qu\u0027un jour nous serons;",
+        "Mais quand nous te verrons, (bis)",
+        "Tu nous revêtiras d\u0027une gloire infinie."
+      ]
+    }
+  ]
+}

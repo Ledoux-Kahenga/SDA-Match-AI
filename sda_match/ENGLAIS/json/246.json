@@ -1,0 +1,50 @@
+{
+  "number": "246",
+  "title": "Worthy, Worthy Is the Lamb",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Worthy, worthy is the Lamb,",
+        "Worthy, worthy is the Lamb,",
+        "Worthy, worthy is the Lamb,",
+        "That was slain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Glory, hallelujah!",
+        "Praise Him, hallelujah!",
+        "Glory, hallelujah!",
+        "To the Lamb!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Savior, let Thy kingdom come!",
+        "Now the power of sin consume;",
+        "Bring Thy blessed millennium,",
+        "Holy Lamb."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thus may we each moment feel,",
+        "Love Him, serve Him, praise Him still,",
+        "Till we all on Zion\u0027s hill",
+        "See the Lamb."
+      ]
+    }
+  ]
+}

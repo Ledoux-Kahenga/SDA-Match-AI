@@ -1,0 +1,63 @@
+{
+  "number": "644",
+  "title": "Debout! debout!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Debout! debout! vous qu\u0027a sauvés le Maître,",
+        "Venez, venez, c\u0027est un jour de bonheur!",
+        "Vous qu\u0027il a fait renaître,",
+        "Chantez à son honneur, à sa grandeur!",
+        "Dans la nuit de souffrance",
+        "Où vous périssiez tous,",
+        "Il a mis l\u0027espérance;",
+        "D\u0027en haut son soleil luit sur vous. (bis)",
+        "Gloire à Jésus!",
+        "Ne pleurez plus,",
+        "Proclamez à tout coeur",
+        "L\u0027amour de son Sauveur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Debout, debout! aujourd\u0027hui plus de larmes.",
+        "Priez, priez tous au pied de la croix,",
+        "Croyez aux saintes armes",
+        "Qu\u0027offre encore une fois le Roi des rois!",
+        "Lavés de la souillure",
+        "Par le sang de l\u0027Agneau,",
+        "Reprenez pour armure",
+        "La foi dans l\u0027amour du Très-Haut. (bis)",
+        "Gloire à Jésus!",
+        "Ne tardez plus,",
+        "Proclamez à tout coeur",
+        "La paix de son Sauveur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Debout, debout pour la croisade sainte!",
+        "Luttez, luttez pendant qu\u0027il en est temps!",
+        "Allez, partez sans crainte :",
+        "Dieu vous veut plus ardents. Serrez les rangs!",
+        "À l\u0027appel qui résonne",
+        "Sur les champs d\u0027ici-bas,",
+        "S\u0027unira la couronne,",
+        "Là-haut, après les durs combats. (bis)",
+        "Gloire à Jésus!",
+        "Ne craignez plus,",
+        "Proclamez à tout coeur",
+        "La force du Sauveur!"
+      ]
+    }
+  ]
+}

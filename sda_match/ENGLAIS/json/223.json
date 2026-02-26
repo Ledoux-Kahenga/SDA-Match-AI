@@ -1,0 +1,66 @@
+{
+  "number": "223",
+  "title": "Crown Him With Many Crowns",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Crown him with many crowns,",
+        "The Lamb upon His throne,",
+        "Hark! how the heavenly anthem drowns",
+        "All music but its own.",
+        "Awake, my soul, and sing",
+        "Of Him who died for thee,",
+        "And hail Him as thy matchless King",
+        "Through all eternity."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Crown Him the Lord of love!",
+        "Behold His hands and side,",
+        "Those wounds, yet visible above,",
+        "In beauty glorified;",
+        "No angel in the sky",
+        "Can fully bear that sight,",
+        "But downward bend His wondering eye",
+        "At mysteries so great."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Crown Him the Lord of peace!",
+        "Whose power a scepter sways",
+        "From pole to pole, that wars may cease,",
+        "And all be prayer and praise.",
+        "His reign shall know no end,",
+        "And round His pierced feet",
+        "Fair flowers of paradise extend",
+        "Their fragrance ever sweet."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Crown Him the Lord of years;",
+        "The potentate of time,",
+        "Creator of the rolling spheres,",
+        "Ineffably sublime!",
+        "All hail, Redeemer, hail!",
+        "For Thou hast died for me;",
+        "Thy praise shall never, never fail",
+        "Throughout eternity."
+      ]
+    }
+  ]
+}

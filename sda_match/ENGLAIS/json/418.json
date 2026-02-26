@@ -1,0 +1,58 @@
+{
+  "number": "418",
+  "title": "Day of Judgment, Day of Wonders!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Day of judgement, day of wonders!",
+        "Hark the trumpet\u0027s awful sound,",
+        "Louder than a thousand thunders,",
+        "Shakes the vast creation round!",
+        "How the summons",
+        "Will the sinner\u0027s heart confound!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "See the Lord in the glory nearing,",
+        "Clothed in majesty divine,",
+        "You who long for His appearing,",
+        "Then shall say, \"This God is mine!\"",
+        "Gracious Savior, Gracious Savior,",
+        "Own me in that day as Thine."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "At His call the dead awaken,",
+        "Rise to life form earth and sea!",
+        "All the powers of nature shaken",
+        "By His looks prepare to flee.",
+        "Careless sinner, Careless sinner,",
+        "What will then become of thee?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "But to those who have confessed",
+        "Loved and served the Lord below,",
+        "He will say, \"Come near, ye blessed,",
+        "See the kingdom I bestow;",
+        "You forever, You forever",
+        "Shall my love and glory know.\""
+      ]
+    }
+  ]
+}

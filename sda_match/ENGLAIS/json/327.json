@@ -1,0 +1,48 @@
+{
+  "number": "327",
+  "title": "I\u0027d Rather Have Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027d rather have Jesus than silver or gold;",
+        "I\u0027d rather be His than have riches untold;",
+        "I\u0027d rather have Jesus than houses or land;",
+        "I\u0027d rather be led by His nail-pierced hand:"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Than to be the king of a vast domain or be held in sin\u0027s dread sway!",
+        "I\u0027d rather have Jesus than anything this world affords today."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027d rather have Jesus than men\u0027s applause;",
+        "I\u0027d rather be faithful to His dear cause;",
+        "I\u0027d rather have Jesus than world-wide fame;",
+        "I\u0027d rather be true to His holy name:"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "He\u0027s fairer than lilies of rarest bloom;",
+        "He\u0027s sweeter than honey from out the coomb;",
+        "He\u0027s all that my hungering spirit needs -",
+        "I\u0027d rather have Jesus and let Him lead:"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "221",
+  "title": "De ce monde...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "De ce monde fuyant le mépris et la haine,",
+        "Je trouve en toi, Jésus, le pardon et la paix;",
+        "Du péché j\u0027ai senti tomber la lourde chaîne,",
+        "Et mon coeur délivré t\u0027appartient désormais."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jadis ce coeur troublé dans la foule incroyante",
+        "Entendait, attristé, les accents de ta voix.",
+        "Mais les plaisirs du siècle et sa clameur bruyante",
+        "L\u0027empêchaient de choisir l\u0027opprobre de la croix."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais en ce jour heureux où ta grâce m\u0027appelle,",
+        "Je te suis sans regret, mon  Sauveur et mon Roi,",
+        "Et dans l\u0027eau du baptême enseveli, fidèle,",
+        "En toi je veux renaître et vivre par la foi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O Dieu, mon Rédempteur, mon unique espérance!",
+        "Mets en moi ton Esprit, et qu\u0027à toi sans retour,",
+        "Je te serve en la paix comme aux jours de souffrance,",
+        "Vers l\u0027éternel repos marchant de jour en jour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Et lorsque enfin luira le jour de ta venue,",
+        "Ce moment glorieux qu\u0027avec tes saints j\u0027attends,",
+        "Près des anges ravis, triomphants, sur la nue,",
+        "Je prendrai mon essor avec tous tes enfants."
+      ]
+    }
+  ]
+}

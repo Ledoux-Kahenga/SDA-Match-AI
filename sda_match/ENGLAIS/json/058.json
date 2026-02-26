@@ -1,0 +1,26 @@
+{
+  "number": "058",
+  "title": "Hark, the Vesper Hymn Is Stealing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hark! the vesper hymn is stealing",
+        "O\u0027er the waters soft and clear;",
+        "Jubilate, Jubilate, Jubilate, Amen."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nearer yet, and nearer pealing,",
+        "Soft it breaks upon the ear.",
+        "Jubilate, Jubilate, Jubilate, Amen."
+      ]
+    }
+  ]
+}

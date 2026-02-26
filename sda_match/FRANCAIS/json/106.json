@@ -1,0 +1,75 @@
+{
+  "number": "106",
+  "title": "Vers toi, monte notre hommage",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Vers toi monte notre hommage,",
+        "Fils de Dieu, puissant Sauveur,",
+        "Qui demeures d\u0027âge en âge",
+        "Le refuge du pécheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, Jésus,",
+        "Ta gloire et tes bienfaits,",
+        "Loué soit ton amour,",
+        "Loués soient à jamais",
+        "Ton nom, ta gloire et tes bienfaits!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De toi vient la délivrance :",
+        "Tu payas notre rançon.",
+        "C\u0027est en toi qu\u0027est l\u0027espérance,",
+        "La paix et la guérison."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Qu\u0027heureux sous ta bannière",
+        "Est le peuple racheté",
+        "Qui marche, dans la lumière,",
+        "Vers la céleste cité."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Par ta divine Parole",
+        "Tu l\u0027enseignes, tu l\u0027instruis,",
+        "Et, par l\u0027Esprit qui console,",
+        "Sûrement tu le conduis."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt, glorieuse attente!",
+        "Tu combleras tous nos voeux :",
+        "Sur la nue étincelante,",
+        "Tu viendras à nous des cieux."
+      ]
+    }
+  ]
+}

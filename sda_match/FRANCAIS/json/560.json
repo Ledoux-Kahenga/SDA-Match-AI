@@ -1,0 +1,45 @@
+{
+  "number": "560",
+  "title": "Jésus est au milieu de nous",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est au milieu de nous,",
+        "Son regard s\u0027abaisse sur nous,",
+        "Sa douce voix, l\u0027entendez-vous?",
+        "Je veux vous bénir tous!   (bis)",
+        "Sa douce voix, l\u0027entendez-vous?",
+        "Je veux vous bénir tous!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est au milieu de nous,",
+        "Son regard s\u0027abaisse sur nous,",
+        "Sa douce voix, l\u0027entendez-vous?",
+        "Je veux vous sauver tous!   (bis)",
+        "Sa douce voix, l\u0027entendez-vous?",
+        "Je veux vous sauver tous!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est au milieu de nous,",
+        "Son regard s\u0027abaisse sur nous,",
+        "Sa douce voix, l\u0027entendez-vous?",
+        "Oh! je vous aime tous!   (bis)",
+        "Sa douce voix, l\u0027entendez-vous?",
+        "Oh je vous aime tous!"
+      ]
+    }
+  ]
+}

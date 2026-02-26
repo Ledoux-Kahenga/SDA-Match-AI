@@ -1,0 +1,39 @@
+{
+  "number": "552",
+  "title": "À l\u0027Éternel qu\u0027on chante",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À l\u0027Éternel qu\u0027on chante des cantiques,",
+        "Pour exalter ses oeuvres magnifiques;",
+        "Chantons du coeur",
+        "Le Créateur"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, jadis, bénit la simple enfance;",
+        "Rendons honneur, hommage à sa clémence;",
+        "Chantons du coeur",
+        "Ce bon Sauveur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si des enfants sont faibles les louanges;",
+        "Nous espérons, aux hymnes des saints anges,",
+        "Unir un jour",
+        "Nos chants d\u0027amour."
+      ]
+    }
+  ]
+}

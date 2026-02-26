@@ -1,0 +1,45 @@
+{
+  "number": "054",
+  "title": "O Gladsome Light",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O gladsome light, O grace",
+        "Of God the Father\u0027s face,",
+        "The eternal splendor wearing;",
+        "Celestial, holy, blest,",
+        "Our Savior, Jesus Christ,",
+        "Joyful in Thine appearing."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Now e\u0027er day fadeth quite,",
+        "We see the ev\u0027ning light,",
+        "Our wonted hymn outpouring;",
+        "Father of might unknown,",
+        "Thee His incarnate Son,",
+        "And Holy Spirit adoring."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To Thee of right belongs",
+        "All praise of holy songs,",
+        "O Son of God, life giver;",
+        "Thee therefore, O most high,",
+        "The world doth glorify",
+        "And shall exalt for ever."
+      ]
+    }
+  ]
+}

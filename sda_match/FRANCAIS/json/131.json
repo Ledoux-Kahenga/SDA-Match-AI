@@ -1,0 +1,63 @@
+{
+  "number": "131",
+  "title": "Rends-toi maître...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Rends-toi maître de nos âmes",
+        "Esprit saint, Esprit d\u0027amour!",
+        "Viens de tes divines flammes",
+        "Nous embraser en ce jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! Viens, Esprit de Dieu!",
+        "Fais-nous sentir ta présence,",
+        "Revêts-nous de ta puissance",
+        "Et baptise-nous de feu!",
+        "Esprit de Dieu,",
+        "Baptise-nous de feu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, Esprit de la promesse,",
+        "En nous scellant de ton sceau,",
+        "Nous dévoiler la richesse",
+        "De l\u0027héritage d\u0027en haut."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Forme-nous pour le service",
+        "Du divin Libérateur;",
+        "À ses pieds, en sacrifice,",
+        "Nous apportons notre coeur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Esprit de vie et de gloire,",
+        "Conduis-nous de jour en jour",
+        "Et de victoire en victoire,",
+        "Jusqu\u0027au céleste séjour."
+      ]
+    }
+  ]
+}

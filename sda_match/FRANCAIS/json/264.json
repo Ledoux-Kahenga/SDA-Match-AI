@@ -1,0 +1,57 @@
+{
+  "number": "264",
+  "title": "Chantez, anges du ciel!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Chantez, anges du ciel!",
+        "C\u0027est un jour d\u0027allégresse;",
+        "L\u0027enfant prodigue est de retour.",
+        "Le Père est accouru;",
+        "Sur son coeur il le presse,",
+        "Ce fils, objet de son amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Chantez sur la harpe sonore",
+        "Un alléluia triomphant.",
+        "D\u0027un ciel à l\u0027autre ciel,",
+        "Chantez, chantez encore;",
+        "Le Père a revu son enfant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027enfant est de retour!",
+        "Qu\u0027au plus tôt on lui donne",
+        "La robe blanche de fin lin,",
+        "Un anneau pour son doigt,",
+        "Pour son front, la couronne,",
+        "La première place au festin."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027enfant est de retour!",
+        "Que la bonne nouvelle",
+        "Se répande dans l\u0027univers!",
+        "Qu\u0027on sache que le Père",
+        "Aimait l\u0027enfant rebelle",
+        "Et l\u0027attendait les bras ouverts."
+      ]
+    }
+  ]
+}

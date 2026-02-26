@@ -1,0 +1,50 @@
+{
+  "number": "049",
+  "title": "Savior, Breathe an Evening Blessing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Savior, breathe an evening blessing,",
+        "Ere repose our spirits seal;",
+        "Sin and want we come confessing;",
+        "Thou canst save, and Thou canst heal."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though the night be dark and dreary,",
+        "Darkness cannot hide from Thee;",
+        "Thou art He who, never weary,",
+        "Watchest where Thy people be."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Though destruction walk around us.",
+        "Though the arrow past us fly,",
+        "Angel guards from Thee Surround us,",
+        "We are safe if Thou art nigh."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Should swift death this night o\u0027re-take us,",
+        "And our couch become our tomb,",
+        "May the morn of glory wake us,",
+        "Clad in light and deathless bloom."
+      ]
+    }
+  ]
+}

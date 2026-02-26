@@ -1,0 +1,39 @@
+{
+  "number": "680",
+  "title": "Holy Spirit, Hear Us",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Spirit, hear us;",
+        "Help us while we sing;",
+        "Breath into the music",
+        "Of the praise we bring."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Spirit, prompt us",
+        "When we kneel to pray;",
+        "Nearer come, and teach us",
+        "What we ought to say."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Spirit, shine Thou",
+        "On the Book we read;",
+        "Gild it\u0027s holy pages",
+        "With the light we need."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": "415",
+  "title": "Une voix dans mon coeur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Une voix dans mon coeur s\u0027éveille,",
+        "Pour me dire dès le matin :",
+        "Cherche ton Sauveur de la veille;",
+        "C\u0027est ton Sauveur du lendemain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Me voici, cherchant ta présence,",
+        "A l\u0027instant où renaît le jour,",
+        "Heureux de sentir l\u0027existence",
+        "Et de retrouver ton amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton Esprit-Saint me conduise",
+        "Dans la route où je dois marcher,",
+        "Et qu\u0027à lui mon âme soumise",
+        "Redoute, ô Dieu! de t\u0027offenser."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si, dans ta bonté, tu m\u0027envoies",
+        "Un jour de bonheur et de paix,",
+        "Purifie, ô Seigneur! mes joies;",
+        "Garde-moi des plaisirs mauvais."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Si ta main sage et paternelle",
+        "Devait aujourd\u0027hui me frapper,",
+        "Préserve-moi d\u0027être rebelle;",
+        "Que je souffre sans murmurer."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Ranime les feux de mon zèle,",
+        "Éclaire ma vie à jamais,",
+        "Sainte lumière du fidèle,",
+        "Soleil de justice et de paix!"
+      ]
+    }
+  ]
+}

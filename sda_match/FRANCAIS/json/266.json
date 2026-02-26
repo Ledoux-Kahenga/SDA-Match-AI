@@ -1,0 +1,61 @@
+{
+  "number": "266",
+  "title": "Ô Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Seigneur, ta voix mappelle!",
+        "Par mon nom tu me connais",
+        "Et mon coeur, longtemps rebelle,",
+        "Se donne à toi pour jamais."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Cest pour toi que je veux vivre,",
+        "Car toi seul est mon berger,",
+        "Cest toi seul que je veux suivre,",
+        "Et non plus un étranger."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nas-tu pas donné ta vie",
+        "Pour me sauver, bon Pasteur?",
+        "Gloire à ta grâce infinie!",
+        "Gloire à toi, mon Rédempteur!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon âme, prends courage!",
+        "Jésus marche devant toi,",
+        "Et, jusquau bout du voyage,",
+        "Son amour veille sur moi."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Ne crains pas quil abandonne",
+        "Sa brebis dans le chemin;",
+        "Il est fidèle, et personne",
+        "Ne lôtera de sa main."
+      ]
+    }
+  ]
+}

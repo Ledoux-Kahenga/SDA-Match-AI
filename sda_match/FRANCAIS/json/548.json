@@ -1,0 +1,87 @@
+{
+  "number": "548",
+  "title": "Le laboureur retourne...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le laboureur retourne à son village,",
+        "Bien fatigué des durs labeurs du jour.",
+        "Son coeur est gai, joyeux est son visage,",
+        "Le jour finit, la nuit vient à son tour.",
+        "Mais à travers le jour, le soir, la nuit,",
+        "L\u0027oeil de la foi voit le matin qui luit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! le soir vient, le soir enfin,",
+        "La nuit même devient belle,",
+        "Car le matin, le grand matin",
+        "Apporte joie éternelle!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il laboura, le coeur plein d\u0027espérance,",
+        "Semant ensuite avec un chant d,amour.",
+        "Dans le passé, Dieu donna la croissance,",
+        "La nuit revient, mais il attend le jour,",
+        "Car à travers le jour, le soir, la nuit,",
+        "L\u0027oeil de la foi voit le matin qui luit."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour le chrétien, le jour a tant de charmes,",
+        "C\u0027est bien le temps pour planter et semer,",
+        "Et si parfois nous semons avec larmes,",
+        "L\u0027espoir de Dieu nous aide à triompher,",
+        "Car à travers le jour, le soir, la nuit,",
+        "L\u0027oeil de la foi voit le matin qui luit."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Pour nous, chrétiens, si douce est la soirée,",
+        "Donnant la paix et l\u0027assurance au coeur!",
+        "Pour nous la nuit est toujours étoilée,",
+        "Le matin vient et l\u0027éternel bonheur,",
+        "Car à travers le jour, le soir, la nuit,",
+        "L\u0027oeil de la foi voit le matin qui luit."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est le matin, c\u0027est la maison du Père,",
+        "C\u0027est le matin, c\u0027est donc le doux revoir,",
+        "C\u0027est le matin, où l\u0027âme solitaire",
+        "Devient un centre et d\u0027amour et d\u0027espoir.",
+        "Enfin, le jour, le soir, la nuit ont fui,",
+        "C\u0027est le matin, le grand matin qui luit.",
+        "Final",
+        "Il luit enfin, le grand matin,",
+        "C\u0027est la maison paternelle.",
+        "Oui, le matin, le grand matin",
+        "Apporte joie éternelle."
+      ]
+    }
+  ]
+}

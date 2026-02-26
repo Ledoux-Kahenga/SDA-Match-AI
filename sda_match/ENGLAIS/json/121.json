@@ -1,0 +1,55 @@
+{
+  "number": "121",
+  "title": "Go, Tell It On the Mountain",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "While shepherds kept their watching",
+        "O\u0027er silent flocks by night,",
+        "Behold throughout the heavens",
+        "There shone a holy light."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Go, tell it on the mountain,",
+        "Over the hills and everywhere:",
+        "Go, tell it on the mountain",
+        "That Jesus Christ is born!",
+        "",
+        "The shepherds feared and trembled",
+        "When lo! Above the earth",
+        "Rang out the angel chorus",
+        "That hailed our Savior\u0027s birth."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The sheperds feared and trembled",
+        "When lo! Above the earth,",
+        "Rang out the angel chorus",
+        "That hailed our Savior\u0027s birth."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Down in a lowly manger",
+        "The humble Christ was born,",
+        "And brought us God\u0027s salvation",
+        "That blessed Christmas morn."
+      ]
+    }
+  ]
+}

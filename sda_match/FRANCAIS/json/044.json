@@ -1,0 +1,58 @@
+{
+  "number": "044",
+  "title": "Ô Dieu! dans ses jours",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Dieu! dans ses jours de détresse,",
+        "Que deviendrait ton pauvre enfant,",
+        "S\u0027il ne pouvait, dans sa tristesse,",
+        "Avoir recours au Tout-Puissant?",
+        "Pour rassurer mon faible coeur,",
+        "Parle-moi donc, ô mon Sauveur! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si l\u0027Éternel est ma retraite,",
+        "Qui pourrait me troubler encor?",
+        "Pourquoi redouter la tempête,",
+        "Quand on est sûr d\u0027entrer au port?",
+        "Ne t\u0027ai-je pas pour protecteur,",
+        "Jésus, et pour libérateur? (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jamais je n\u0027aurai de disette,",
+        "Car l\u0027Éternel est mon berger;",
+        "Comment trembler sous la houlette",
+        "Du grand Dieu qui ne peut changer?",
+        "Il m\u0027environne chaque jour",
+        "Des tendres soins de son amour. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, de mon Dieu quand je m\u0027approche,",
+        "Mon coeur ne connaît plus d\u0027effroi;",
+        "Il me conduit sur une roche",
+        "Qui serait trop haute pour moi.",
+        "À mon âme il parle de paix;",
+        "Il est mon Sauveur à jamais. (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "number": "223",
+  "title": "Seigneur Jésus...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus, divin chef de l\u0027Église",
+        "Que ton Esprit rend féconde en tout temps,",
+        "Vois à tes pieds, vois ces nouveaux enfants :",
+        "Que ta promesse en eux se réalise!",
+        "Choeur",
+        "Entends du ciel leurs soupirs et nos voeux :",
+        "Seigneur Jésus, nous te prions pour eux! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand l\u0027ennemi, connaissant leur faiblesse,",
+        "Des droits sentiers voudra les détourner,",
+        "Que rien alors ne les puisse entraîner,",
+        "Et qu\u0027à toi soul ils s\u0027attendent sans cesse."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De ton pardon donne-leur l\u0027assurance;",
+        "Enseigne-leur à marcher par la foi :",
+        "Se souvenant que leur force est en toi,",
+        "Qu\u0027ils soient remplis d\u0027une humble vigilance."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Fais que leur âme, à tes lois asservie,",
+        "Seigneur, accepte et la joie et les pleurs;",
+        "Fais que leurs noms, écrits dans tous nos coeurs,",
+        "Le soient aussi dans le livre de vie!"
+      ]
+    }
+  ]
+}

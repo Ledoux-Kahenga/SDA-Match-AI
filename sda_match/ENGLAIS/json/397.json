@@ -1,0 +1,50 @@
+{
+  "number": "397",
+  "title": "An Upper Room",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "An upper room did our Lord prepare",
+        "For those loved until the end:",
+        "And His disciples still gather there,",
+        "To celebrate their risen Friend."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "And after supper He washed their feet,",
+        "For service, too, is sacrament.",
+        "In Him our joy shall be made complete",
+        "Sent out to serve, as He was sent."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "A lasting gift Jesus gave His own:",
+        "To share His bread, His loving cup.",
+        "Whatever burdens may bow us down,",
+        "He by His cross shall lift us up."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "No end there is! we depart in peace.",
+        "He loves beyond our uttermost:",
+        "In every room in our Father\u0027s house,",
+        "He will be there, as Lord and host."
+      ]
+    }
+  ]
+}

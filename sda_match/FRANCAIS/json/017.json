@@ -1,0 +1,42 @@
+{
+  "number": "017",
+  "title": "Il a parlé, ce Dieu ...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il a parlé ce Dieu que je révère,",
+        "Et des soleils l\u0027éclatante lumière",
+        "Brilla soudain à son appel;",
+        "Dieu puissant, immortel, (bis)",
+        "Ton nom, ton règne est éternel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsqu\u0027en la nuit je contemple l\u0027armée",
+        "Que dans les cieux ta parole a formée,",
+        "Mon coeur te dit: Saint et grand Roi,",
+        "Que suis-je devant toi, (bis)",
+        "Que tu te souviennes de moi?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027as parlé comme à l\u0027enfant son père,",
+        "Tu m\u0027a cherché dans ma sombre misère,",
+        "Et ton amour m\u0027a racheté.",
+        "Mon Dieu, sois exalté! (bis)",
+        "Mon coeur bénit ta charité."
+      ]
+    }
+  ]
+}

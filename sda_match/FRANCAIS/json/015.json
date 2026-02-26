@@ -1,0 +1,66 @@
+{
+  "number": "015",
+  "title": "Il faut, grand Dieu...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut, grand Dieu, que de mon coeur",
+        "La sainte ardeur te glorifie",
+        "Qu\u0027à toi, des mains et de la voix,",
+        "Devant les rois, je psalmodie.",
+        "J\u0027irai t\u0027adorer, ô mon Dieu!",
+        "En ton saint lieu, d\u0027un nouveau zèle;",
+        "Je chanterai ta vérité,",
+        "Et ta bonté toujours fidèle."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ton nom est célèbre à jamais",
+        "Par les effets de tes paroles;",
+        "Quand je t\u0027invoque, tu m\u0027entends,",
+        "Quand il est temps, tu me consoles.",
+        "Tous les rois viendront à tes pieds,",
+        "Humiliés, prier sans cesse.",
+        "Sitôt qu\u0027ils auront une fois",
+        "Ouï la voix de ta promesse."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ils rempliront, par leurs concerts,",
+        "Tout l\u0027univers de tes louanges.",
+        "Les peuples qui les entendront",
+        "Admiront tes faits étranges.",
+        "Ô grand Dieu ! qui de tes hauts cieux",
+        "Dans ces bas lieux vois toute chose,",
+        "Quoique tu sembles être loin,",
+        "C\u0027est sur ton soin que tout repose."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si mon coeur dans l\u0027adversité",
+        "Est agité, ta main l\u0027appuie;",
+        "C\u0027est ton bras qui sauve des mains",
+        "Des inhumains ma triste vie.",
+        "Quand je suis le plus abattu,",
+        "C\u0027est ta vertu qui me relève;",
+        "Ce qu\u0027il t\u0027a plu de commencer,",
+        "Sans se lasser ta main l\u0027achève."
+      ]
+    }
+  ]
+}

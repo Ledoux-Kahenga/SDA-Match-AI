@@ -1,0 +1,50 @@
+{
+  "number": "487",
+  "title": "In the Garden",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I come to the garden alone,",
+        "While the dew is still on the roses;",
+        "And the voice I hear, falling on my ear,",
+        "The Son of God discloses."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "And He walks with me, and He talks with me,",
+        "And He tells me I am His own;",
+        "And the joy we share as we tarry there,",
+        "None other has ever known."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He speaks, and the sound of His voice",
+        "Is so sweet the birds hush their singing,",
+        "And the melody that He gave to me",
+        "Within my heart is ringing."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027d stay in the garden with Him",
+        "Though the night around me be falling,",
+        "But He bids me go; through the voice of woe,",
+        "His voice to me is calling."
+      ]
+    }
+  ]
+}

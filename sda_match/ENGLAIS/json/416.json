@@ -1,0 +1,50 @@
+{
+  "number": "416",
+  "title": "The Judgment Has Set",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The judgment has set, the books have been opened;",
+        "How shall we stand in that great day,",
+        "When every thought, and word, and action,",
+        "God, the righteous Judge, shall weigh?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "How shall we stand in that great day?",
+        "How shall we stand in that great day?",
+        "Shall we be found before Him wanting?",
+        "Or with our sins all washed away?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The work is begun with those who are sleeping,",
+        "Soon will the living here be tried,",
+        "Out of the books of God\u0027s remembrance,",
+        "His decision to abide."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O, how shall we stand that moment of searching,",
+        "When all our sins those books reveal?",
+        "When from that court, each case decided,",
+        "Shall be granted no appeal?"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "108",
+  "title": "Il va venir, le Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il va venir, le Seigneur que j\u0027adore;",
+        "Bientôt sa voix retentira du ciel",
+        "À mes regards, l\u0027horizon se colore",
+        "Des purs rayons du soleil éternel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Gloire à toi seul, Seigneur Jésus,",
+        "Gloire à jamais, gloire à ton nom!",
+        "De ton beau ciel je ne sortirai plus,",
+        "Et pour toujours, j\u0027exalterai ton nom."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027autour de moi s\u0027élève la tempête,",
+        "Je suis en paix, car tu veilles sur moi;",
+        "Je puis, ô mon Sauveur, lever la tête,",
+        "Tu vas venir me prendre auprès de toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Maison du Père où ton amour m\u0027appelle,",
+        "Sainte cité, demeure des élus,",
+        "Les lieux qu\u0027éclaire une gloire éternelle",
+        "Me sont ouverts par toi-même, ô Jésus!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bonheur ineffable! Quand dans ta gloire,",
+        "Aux yeux des rachetés, tu paraîtras,",
+        "Jésus, avec le cri de la victoire,",
+        "Près de toi, pour toujours, tu me prendras."
+      ]
+    }
+  ]
+}

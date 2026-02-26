@@ -1,0 +1,58 @@
+{
+  "number": "210",
+  "title": "Seigneur Jésus!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus! une vaste carrière",
+        "S\u0027ouvre aux travaux des messagers de paix",
+        "De l\u0027Évangile ils portent les bienfaits",
+        "Aux malheureux privés de sa lumière.",
+        "À leurs efforts donne un succès heureux;",
+        "Nous te prions pour eux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque partout ces messagers fidèles,",
+        "O Rédempteur! proclameront ta croix,",
+        "Dans les palais, en présence des rois,",
+        "Dans les déserts, dans les îles nouvelles,",
+        "À leurs efforts donne un succès heureux;",
+        "Nous te prions pour eux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand sous les feux que l\u0027Africain respire,",
+        "Ou sous la glace où l\u0027Esquimau s\u0027endort,",
+        "Pour arracher des âmes à la mort,",
+        "Ils tenteront de fonder ton empire,",
+        "À leurs efforts donne un succès heureux;",
+        "Nous te prions pour eux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Pour les combats prépare leur courage!",
+        "Qu\u0027en acceptant ta sainte volonté,",
+        "Dans le bonheur ou dans l\u0027adversité,",
+        "À leur Sauveur ils rendent témoignage :",
+        "À leurs efforts donne un succès heureux;",
+        "Nous te prions pour eux."
+      ]
+    }
+  ]
+}

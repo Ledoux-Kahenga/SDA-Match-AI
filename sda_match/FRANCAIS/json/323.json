@@ -1,0 +1,72 @@
+{
+  "number": "323",
+  "title": "Source de tous les biens",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Source de tous les biens où nous devons prétendre,",
+        "Aimable et doux Sauveur!",
+        "En mon coeur suppliant daigne aujourd\u0027hui répandre",
+        "Les dons de ta faveur. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De toutes mes langueurs, de toutes mes faiblesses",
+        "Tes yeux sont les témoins",
+        "Et du plus haut du ciel d\u0027où tu fais tes largesses,",
+        "Tu vois tous mes besoins. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tu sais quels biens surtout sont les plus nécessaires",
+        "À mon coeur abattu,",
+        "Et combien, dans l\u0027excès de toutes mes misères,",
+        "Je suis pauvre en vertu. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je me tiens à tes pieds, chétif, nu, misérable,",
+        "J\u0027implore ta pitié;",
+        "Et j\u0027attends, quoique indigne, un effort adorable",
+        "De ta grande bonté. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Daigne, daigne repaître un coeur qui ne mendie",
+        "Qu\u0027un morceau de ton pain,",
+        "De ce pain tout céleste et qui seul remédie",
+        "Aux rigueurs de la fain. (bis)"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Deviens tout son amour, toute son allégresse,",
+        "Tout son bien, tout son but :",
+        "Deviens toute sa gloire et toute sa tendresse,",
+        "Comme tout son salut. (bis)"
+      ]
+    }
+  ]
+}

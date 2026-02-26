@@ -1,0 +1,50 @@
+{
+  "number": "615",
+  "title": "Ô toi, source intarissable",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô toi, source intarissable",
+        "De grâce et de vrai bonheur,",
+        "Bon Sauveur, saint adorable,",
+        "Reçois le don de mon coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sa faiblesse et sa misère,",
+        "Sa tièdeur, tu les connais;",
+        "Mais par ton Esprit, ô Père!",
+        "Qu\u0027il soit changé désormais."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il soit plus vaillant, plus tendre,",
+        "Simple et soumis à tes lois,",
+        "Toujours désireux d\u0027entendre",
+        "Le doux appel de ta voix."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et, revêtu de justice,",
+        "Que ton humble enfant, Seigneur,",
+        "Avec tous les tiens s\u0027unisse",
+        "Dans un éternel bonheur."
+      ]
+    }
+  ]
+}

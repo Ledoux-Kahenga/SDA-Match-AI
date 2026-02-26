@@ -1,0 +1,69 @@
+{
+  "number": "346",
+  "title": "À de nouveaux combats",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À de nouveaux combats",
+        "Jésus, tu nous appelles,",
+        "Et nous voici fidèles,",
+        "Prêts à suivre tes pas.",
+        "Conduis-nous aux combats :",
+        "Nous sommes tes soldats."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Arme nos bras, arme nos coeurs,",
+        "Et nous serons plus que vainqueurs",
+        "Et nous serons plus que vainqueurs",
+        "Arme nos bras, arme nos coeurs."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Arme-nous ô Seigneur!",
+        "De foi, de hardiesse,",
+        "De force, de sagesse,",
+        "D\u0027amour et de ferveur;",
+        "Embrase-nous, Seigneur,",
+        "D\u0027une invincible ardeur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nous tiendrons ferme et haut",
+        "La croix, notre bannière,",
+        "Pour vaincre l\u0027adversaire",
+        "Par le sang de l\u0027Agneau.",
+        "Oui nous tiendrons bien haut",
+        "Ta croix, notre drapeau."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Luttons, prions, souffrons!",
+        "Nous aurons la victoire;",
+        "La couronne de gloire",
+        "Un jour ceindra nos fronts.",
+        "Luttons, prions, souffrons!",
+        "Bientôt nous règnerons."
+      ]
+    }
+  ]
+}

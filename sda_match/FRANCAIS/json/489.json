@@ -1,0 +1,53 @@
+{
+  "number": "489",
+  "title": "Entre tes mains, j\u0027abandonne",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entre tes mains, j\u0027abandonne",
+        "Tout ce que j\u0027appelle mien,",
+        "Oh, ne permets à personne",
+        "Seigneur d\u0027en reprendre rien.",
+        "Oui, prends tout, Seigneur!",
+        "Oui, prends tout, Seigneur!",
+        "Entre tes mains, j\u0027abandonne",
+        "Tout avec bonheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je n\u0027ai pas peur de te suivre",
+        "Sur le chemin de la croix.",
+        "C\u0027est pour Toi que je veux vivre",
+        "Je connais, j\u0027aime ta voix.",
+        "Oui, prends tout, Seigneur!",
+        "Oui, prends tout, Seigneur!",
+        "Sans rien garder, je te livre",
+        "Tout avec bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Prends mon corps",
+        "Et prends mon âme,",
+        "Que tout en moi soit à Toi!",
+        "Que par ta divine flamme",
+        "Tout mal soit détruit en moi!",
+        "Oui, prends tout, Seigneur!",
+        "Oui, prends tout, Seigneur!",
+        "Prends mon corps",
+        "Et prends mon âme,",
+        "Règne sur mon coeur."
+      ]
+    }
+  ]
+}

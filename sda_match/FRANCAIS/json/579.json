@@ -1,0 +1,50 @@
+{
+  "number": "579",
+  "title": "Toi qui veux être notre frère",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui veux être notre frère,",
+        "Bien que tu sois le Tout-puissant,",
+        "Ne rejette pas la prière",
+        "Que te présente un jeune enfant."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, tu connais ma faiblesse :",
+        "Autour de moi tout est danger;",
+        "Garde-moi donc par ta tendresse,",
+        "Ô bon Jésus! sois mon berger."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton bâton, que ta houlette",
+        "Deviennent mes fermes soutiens!",
+        "Je ne craindrai pas la disette,",
+        "Si tu me mets au rang des tiens."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Auprès de la source d\u0027eau vive",
+        "Conduis mes pas, ô bon Pasteur!",
+        "Délivre mon âme captive,",
+        "Fais-moi présent d\u0027un nouceau coeur."
+      ]
+    }
+  ]
+}

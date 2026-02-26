@@ -1,0 +1,66 @@
+{
+  "number": "438",
+  "title": "You Will See Your Lord A-Coming",
+  "verses": [
+    {
+      "order": 0,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Hear the band of music,",
+        "Hear the band of music,",
+        "Hear the band of music",
+        "Which is sounding thro\u0027 the air.",
+        "",
+        "You will see your Lord acoming,",
+        "You will see your Lord acoming,",
+        "You will see your Lord acoming",
+        "In a few more days."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gabriel sounds his mighty trumpet,",
+        "Gabriel sounds his mighty trumpet,",
+        "Gabriel sounds his mighty trumpet",
+        "In a few more days."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "You will see the saints arising,",
+        "You will see the saints arising,",
+        "You will see the saints arising",
+        "In a few more days."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Angels bear them to the Savior,",
+        "Angels bear them to the Savior,",
+        "Angels bear them to the Savior",
+        "In a few more days."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Then we\u0027ll shout, our suff\u0027ring over,",
+        "Then we\u0027ll shout, our suff\u0027ring over,",
+        "Then we\u0027ll shout, our suff\u0027ring over",
+        "In a few more days."
+      ]
+    }
+  ]
+}

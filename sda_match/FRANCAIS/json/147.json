@@ -1,0 +1,66 @@
+{
+  "number": "147",
+  "title": "Aimer!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Aimer, oui, c\u0027est régner! On est roi quand on aime,",
+        "Car rien ne se dérobe à ce charme suprème.",
+        "L\u0027amour est le sceptre du ciel.",
+        "Amour, tel est l\u0027emblème",
+        "Inscrit sur l\u0027étendard du Prince Emmanuel!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Aimer, dès ici-bas, du pur amour des anges,",
+        "C\u0027est rendre au Créateur son tribut de louanges;",
+        "C\u0027est mêler sa voix aux concerts",
+        "Des célestes phalanges,",
+        "C\u0027est accepter la loi qui régit l\u0027univers."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Aimer, c\u0027est pénétrer d\u0027insondables abimes,",
+        "Élever sa pensée à des hauteurs sublimes,",
+        "Bien plus haut que l\u0027aigle royal",
+        "Des lumineuses cimes,",
+        "Atteindre l\u0027infini, conquérir l\u0027idéal."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Aimer, c\u0027est cultiver en soi la fleur cachée",
+        "Au suave parfum que nul vent n\u0027a séchée,",
+        "Et c\u0027est la perle qu\u0027on chérit,",
+        "Que d\u0027autres ont cherchée.",
+        "L\u0027amour est la rose exquise de l\u0027Esprit."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dans l\u0027amour, c\u0027est le joug qui devient moins pénible,",
+        "Rien n\u0027est trop rigoureux, et rien n\u0027est impossible.",
+        "Par lui le sacrifice est doux,",
+        "La victoire accessible.",
+        "O frères, pour lutter et pour vaincre, aimons-nous!"
+      ]
+    }
+  ]
+}

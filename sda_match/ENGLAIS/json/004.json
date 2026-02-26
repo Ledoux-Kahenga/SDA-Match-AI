@@ -1,0 +1,58 @@
+{
+  "number": "004",
+  "title": "Praise, My Soul, the King of Heaven",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Praise, my soul, the King of heaven;",
+        "To His feet thy tribute bring.",
+        "Ransomed, healed, restored, forgiven,",
+        "Who like thee His praise should sing?",
+        "Praise Him, praise Him, Alleluia,",
+        "Praise the everlasting King."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Praise Him for His grace and favor",
+        "To our fathers in distress.",
+        "Praise Him, still the same forever,",
+        "Slow to chide and swift to bless:",
+        "Praise Him, praise Him, Alleluia,",
+        "Glorious in His faithfulness."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tenderly He shields and spares us;",
+        "Well our feeble frame He knows.",
+        "In His hands He gently bears us,",
+        "Rescues us from all our foes.",
+        "Praise Him, praise Him, Alleluia,",
+        "Widely as His mercy flows."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Angels, help us to adore Him:",
+        "Ye behold Him face to face;",
+        "Sun and moon, bow down before Him:",
+        "Dwellers all in time and space.",
+        "Praise Him, praise Him, Alleluia,",
+        "Praise with us the God of grace."
+      ]
+    }
+  ]
+}

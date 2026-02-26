@@ -1,0 +1,88 @@
+{
+  "number": "344",
+  "title": "À moi, les coeurs braves!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À moi, les coeurs braves!",
+        "A dit le Vainqueur",
+        "Qui rompt les entraves",
+        "Du pauvre pécheur.",
+        "« Noble est la carrière :",
+        "Qui veut y courir?",
+        "Et, sous ma bannière,",
+        "Combattre et mourir? »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À toi, divin Maître,",
+        "Mon coeur et mon bras;",
+        "Jésus, je veux être",
+        "Un de tes soldats."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027ennemi fait rage :",
+        "Je sens ses fureurs;",
+        "Comme un bruit d\u0027orage,",
+        "J\u0027entends ses clameurs,",
+        "Quand Satan déchaîne",
+        "Tous ses alliés;",
+        "Mais ce flot de haine",
+        "Expire à tes pieds."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ma couronne est prête :",
+        "Tu m\u0027as racheté!",
+        "Ma justice est faite",
+        "De ta sainteté.",
+        "Ta grâce infinie",
+        "Couvre mes péchés;",
+        "À ta croix bénie",
+        "Ils sont attachés."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Après tant de luttes,",
+        "Lassés mais vainqueurs,",
+        "Relevés des chutes,",
+        "Guéris des douleurs,",
+        "Gardés sous ton aile,",
+        "Nous irons goûter",
+        "La paix éternelle,",
+        "Et pourrons chanter :"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "« À toi les couronnes",
+        "De tous les élus!",
+        "C\u0027est toi qui leur donnes",
+        "Ton ciel, ô Jésus! »"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "number": "070",
+  "title": "Pour qui la mort",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour qui la mort, pour qui le Calvaire?",
+        "Et du péché le douloureux fardeau?",
+        "Pour qui la Croix, l\u0027abandon du Père?",
+        "Pour toi, Jésus, toi le saint Agneau."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Viens à la Croix!",
+        "Contemple et crois!",
+        "Là pour toi meurt",
+        "L\u0027homme de douleur.",
+        "Il s\u0027est chargé,",
+        "Lui, sans péché,",
+        "De tes forfaits",
+        "Pour prix de ta paix."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qui satisfait de Dieu la justice?",
+        "Qui de l\u0027enfer subit le rude assaut?",
+        "Pour accomplir le grand sacrifice,",
+        "Qui vint s\u0027offrir? ... Toi le saint Agneau."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il a connu toutes nos souffrances,",
+        "Et pour créer en nous un coeur nouveau",
+        "Il a porté toutes nos offenses :",
+        "Nous t\u0027adorons, Jésus, saint Agneau."
+      ]
+    }
+  ]
+}

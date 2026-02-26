@@ -1,0 +1,50 @@
+{
+  "number": "457",
+  "title": "Pauvre buveur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pauvre buveur, quelle est donc ta folie!",
+        "Le désespoir te suit à chaque pas;",
+        "Tu veux briser la chaine qui te lie,",
+        "Et cependant, elle ne tombe pas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ne songe pas à la rompre toi-même,",
+        "Car ce serait vainement te meurtrir;",
+        "ans son Amour et sa bonté suprême,",
+        "C\u0027est Dieu, Lui seul, Qui peut te secourir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Viens parmi nous, qui t\u0027aimons comm un frère;",
+        "Nous t\u0027aiderons à regarder à Lui,",
+        "Jusqu\u0027au moment où Sa Pure Lumière",
+        "Comme un soleil éclora dans ta nuit."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Crie à celui que jamais les esclaves",
+        "Les plus tramblants n\u0027implorèrent en vain :",
+        "Sur les débris de tes lourdes entraves",
+        "Alors luira la liberté sans fin."
+      ]
+    }
+  ]
+}

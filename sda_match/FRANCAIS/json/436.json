@@ -1,0 +1,66 @@
+{
+  "number": "436",
+  "title": "Travailleur, voici le soir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Travailleur, voici le soir;",
+        "La tâche est finie,",
+        "Et déjà brille au ciel noir",
+        "Une étoile amie.",
+        "Auprès des tiens viens goûter",
+        "Un repos bien mérité,",
+        "Et reprends courage",
+        "Pour ton rude ouvrage."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Les oiseaux se sont blottis",
+        "Parmi la feuillée.",
+        "Comme eux avec les petits",
+        "Passe la veillée!",
+        "Chante aussi pour égayer",
+        "Les échos de ton foyer,",
+        "Comme une hirondelle",
+        "À son nid fidèle."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le petits sur tes genoux",
+        "Trouveront asile;",
+        "Les plus grands autour de vous",
+        "Resteront dociles.",
+        "Père et mère, enfants heureux",
+        "Sentiront veiller sur eux",
+        "La bonté suprême",
+        "D\u0027un Dieu qui les aime."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ces moments sont les meilleurs",
+        "Que le ciel t\u0027envoie,",
+        "Et tu n\u0027auras pas ailleurs",
+        "De plus douce joie.",
+        "De ton modeste logis",
+        "Fais un heureux paradis",
+        "Où des voix bénissent,",
+        "Où des coeurs s\u0027unissent."
+      ]
+    }
+  ]
+}

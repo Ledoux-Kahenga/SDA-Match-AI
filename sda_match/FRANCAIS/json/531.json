@@ -1,0 +1,50 @@
+{
+  "number": "531",
+  "title": "Écoutez l\u0027appel du berger!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Écoutez l\u0027appel du berger!",
+        "Il sait ses brebis en danger;",
+        "Il les appelle avec amour,",
+        "Espérant toujours leur retour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Cherchons-les! Cherchons-les!",
+        "Savons-nous le prix d\u0027une âme?",
+        "Cherchons-les! Cherchons-les!",
+        "Le bon berger les réclame."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mourand de froid, de soif, de faim,",
+        "Les brebis appellent en vain.",
+        "Jésus nous veut pour les sauver,",
+        "Qui va l\u0027aider à les trouver?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ne peut-il pas compter sur nous?",
+        "Ne voulons-nous pas aller tous",
+        "Dire à tous ceux qui sont perdus",
+        "Que nous les voulons pour Jésus?"
+      ]
+    }
+  ]
+}

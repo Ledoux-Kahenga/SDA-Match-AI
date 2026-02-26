@@ -1,0 +1,50 @@
+{
+  "number": "252",
+  "title": "Viens à Jésus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens à Jésus, il t\u0027appelle",
+        "Il t\u0027appelle aujourd\u0027hui!",
+        "Trop longtemps tu fus rebelle;",
+        "Aujourd\u0027hui, viens à lui!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus t\u0027aime, Jésus t\u0027aime,",
+        "Jésus t\u0027aime aujourd\u0027hui.",
+        "Malgré ta misère extrême,",
+        "Aujourd\u0027hui, viens à lui!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il pardonne, il pardonne",
+        "Il pardonne aujourd\u0027hui!",
+        "Reçois le salut qu\"il donne;",
+        "Aujourd\u0027hui, viens à lui!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Il efface, il efface",
+        "Tes péchés aujourd\u0027hui!",
+        "Ce jour est un jour de grâce;",
+        "Aujourd\u0027hui, sois à lui!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "number": "050",
+  "title": "Chantons, chantons sans cesse ...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Chantons, chantons sans cesse",
+        "La bonté du Seigneur ;",
+        "Qu\u0027une sainte allégresse",
+        "Remplisse notre coeur.",
+        "Un salut éternel",
+        "Est descendu du ciel :",
+        "Nous avons un Sauveur. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô bonheur ineffable",
+        "Dieu n\u0027est plus irrité :",
+        "Il pardonne au coupable",
+        "Contre lui révolté.",
+        "Pour porter nos forfaits,",
+        "Pour sceller notre paix,",
+        "Jésus s\u0027est présenté. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vers le trône de grâce",
+        "Si nous levons les yeux,",
+        "Nous rencontrons la face",
+        "D\u0027un Sauveur glorieux.",
+        "Il est notre avocat ;",
+        "Pour les siens il combat,",
+        "Toujours victorieux. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Pour diriger la voie",
+        "De tous ses rachetés,",
+        "Dans leur coeur il envoie",
+        "Ses célestes clartés :",
+        "Son Esprit nous conduit,",
+        "Sa grâce nous instruit",
+        "Des saintes vérités. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt, vêtu de gloire",
+        "Du ciel il reviendra ;",
+        "Consommant sa victoire,",
+        "Il nous affranchira ;",
+        "Et son heureux enfant,",
+        "Avec lui triomphant,",
+        "Tel qu\u0027il est le verra. (bis)"
+      ]
+    }
+  ]
+}

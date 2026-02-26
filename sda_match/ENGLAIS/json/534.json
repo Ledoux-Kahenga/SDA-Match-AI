@@ -1,0 +1,72 @@
+{
+  "number": "534",
+  "title": "Will Your Anchor Hold",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Will your anchor hold in the storms of life,",
+        "When the clouds unfold their wings of strife?",
+        "When the strong tides lift, and the cables strain,",
+        "Will your anchor drift or firm remain?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "We have an anchor that keeps the soul",
+        "Steadfast and sure while the billows roll,",
+        "Fastened to the Rock which cannot move,",
+        "Grounded firm and deep in the Savior\u0027s love."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "If \u0027tis safely moored, \u0027twill the storm withstand,",
+        "For \u0027tis well secured by the Savior\u0027s hand;",
+        "And the cables passed from His heart to mine,",
+        "Can defy the blast, through strength divine."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "It will firmly hold in the straits of Fear,",
+        "When the breakers tell that the reef is near;",
+        "Though the tempest rave and the wild winds blow,",
+        "Not an angry wave shall our bark o\u0027erflow."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "It will surely hold in the floods of death,",
+        "When the waters cold chill our latest breath;",
+        "On the rising tide it can never fail,",
+        "While our hopes abide within the veil."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "When our eyes behold, in the dawning light,",
+        "Shining gates of pearl, our harbor bright,",
+        "We shall anchor fast to the heavenly shore,",
+        "With the storms all past forevermore."
+      ]
+    }
+  ]
+}

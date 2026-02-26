@@ -1,0 +1,56 @@
+{
+  "number": "357",
+  "title": "Poursuivons notre course",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Poursuivons notre course avec persévérance.",
+        "Et que rien ici-bas n\u0027entrave notre ardeur.",
+        "Déjà paraît le but, ô sublime espérance!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Regardons à Jésus,",
+        "Regardons à Jésus, couronnant le vainqueur",
+        "Regardons à Jésus, couronnant le vainqueur"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si la route parfois est ardue et sévère,",
+        "Supportons vaillamment fatigues et douleurs",
+        "Quand le chemin des cieux doit passer au Calvaire."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si l\u0027ennemi cruel nous attend au passage,",
+        "S\u0027il cache sous nos pas des pièges destructeurs,",
+        "S\u0027il trouble notre foi, ne perdons pas courage."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et quand viendra pour nous la fin de la carrière,",
+        "Si l\u0027ombre de la mort enveloppe nos coeurs,",
+        "Cherchons encore en haut l\u0027éternelle lumière."
+      ]
+    }
+  ]
+}

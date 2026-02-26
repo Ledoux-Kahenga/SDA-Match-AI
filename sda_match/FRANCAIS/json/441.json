@@ -1,0 +1,63 @@
+{
+  "number": "441",
+  "title": "À toi, Seigneur, en ce beau jour",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi, Seigneur, en ce beau jour,",
+        "Avec amour",
+        "Nos chants s\u0027élèvent;",
+        "Daigne bénir cette maison",
+        "Qu\u0027à ton saint nom",
+        "Nos mains achèvent!",
+        "Tu nous donnas de la bâtir;",
+        "Pour t\u0027y servir",
+        "Donne le zèle;",
+        "Et que ton peuple en ces parvis",
+        "Toujours remplis",
+        "Te soit fidèle!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous t\u0027adressons, ô notre Dieu,",
+        "Dans ce saint lieu,",
+        "Cette prière :",
+        "«Fais que toujours en sûreté",
+        "Ta vérité",
+        "Nos pas éclaire!»",
+        "À toi notre âme, ô Roi des rois,",
+        "D\u0027un libre choix",
+        "S\u0027offre et se donne,",
+        "Au nom du Christ compatissant",
+        "Qui par son sang",
+        "Plaide et pardonne."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton Esprit, Seigneur Jésus,",
+        "De plus en plus",
+        "Nous sanctifie!",
+        "Viens, du péché, rendre nos coeurs",
+        "Plus que vainqueurs",
+        "Et pleins de vie!",
+        "Alors de saison en saison,",
+        "Cette maison,",
+        "Par toi bénie,",
+        "Séjour de lumière et de paix,",
+        "De tes bienfaits",
+        "Sera remplie."
+      ]
+    }
+  ]
+}

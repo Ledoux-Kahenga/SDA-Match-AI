@@ -1,0 +1,50 @@
+{
+  "number": "505",
+  "title": "I Need the Prayers",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I need the prayers of those I love,",
+        "While trav\u0027ling o\u0027er life\u0027s rugged way,",
+        "That I may true and faithful be,",
+        "And live for Jesus every day."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I want my friends to pray for me,",
+        "To bear my tempted soul above,",
+        "And intercede with God for me;",
+        "I need the prayers of those I love."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I need the prayers of those I love,",
+        "To help me in each trying hour,",
+        "To bear my tempted soul to Him,",
+        "That He may keep me by His pow\u0027r."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I want my friends to pray for me,",
+        "To hold me up on wings of faith,",
+        "That I may walk the narrow way,",
+        "Kept by our Father\u0027s glorious grace."
+      ]
+    }
+  ]
+}

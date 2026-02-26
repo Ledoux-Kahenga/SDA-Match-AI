@@ -1,0 +1,50 @@
+{
+  "number": "117",
+  "title": "The Advent of Our God",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The advent of our God",
+        "With eager prayers we greet,",
+        "And singing haste upon His road",
+        "His coming reign to meet."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The everlasting Son",
+        "Was born to make us free;",
+        "And He a servant\u0027s form put on",
+        "To gain our liberty."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "As Judge, on clouds of light,",
+        "He soon will come again,",
+        "His scattered people to unite",
+        "With them in heaven to reign."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Praise to the incarnate Son",
+        "Who comes to set us free,",
+        "With Father, Spirit, ever one,",
+        "To all eternity."
+      ]
+    }
+  ]
+}

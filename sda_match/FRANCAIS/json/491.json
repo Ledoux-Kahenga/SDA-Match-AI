@@ -1,0 +1,66 @@
+{
+  "number": "491",
+  "title": "Je m\u0027approche de toi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je m\u0027approche de toi, (bis)",
+        "Source de vie, (bis)",
+        "Mon Sauveur, bénis-moi",
+        "Source de vie, (bis)",
+        "Mon Sauveur, bénis-moi"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Fais silence en mon coeur, (bis)",
+        "Viens et me parle (bis)",
+        "Ô mon divin Sauveur!",
+        "Viens et me parle (bis)",
+        "Ô mon divin Sauveur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Rends-moi conforme à toi, (bis)",
+        "Divin modèle, (bis)",
+        "Mets ton image en moi!",
+        "Divin modèle, (bis)",
+        "Mets ton image en moi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Rends-moi bouillant, Seigneur! (bis)",
+        "Pour ton service, (bis)",
+        "Que je parte en vainqueur!",
+        "Pour ton service, (bis)",
+        "Que je parte en vainqueur!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Et quand tu reviendras, (bis)",
+        "Dans tes milices, (bis)",
+        "Tu me retrouveras!",
+        "Dans tes milices, (bis)",
+        "Tu me retrouveras!"
+      ]
+    }
+  ]
+}

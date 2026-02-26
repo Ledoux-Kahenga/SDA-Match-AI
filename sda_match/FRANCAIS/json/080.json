@@ -1,0 +1,52 @@
+{
+  "number": "080",
+  "title": "Christ est ressuscité!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Christ est ressuscité!",
+        "Qu\u0027en des chants joyeux,",
+        "Son triomphe en tous lieux",
+        "Soit exalté."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À toi la gloire et l\u0027honneur,",
+        "Ô Sauveur, ô puissant Rédempteur!",
+        "Du sépulcre, tu sortis vainqueur,",
+        "Prince de vie et Prince de paix.",
+        "Gloire à toi! Gloire à toi!",
+        "Gloire à toi! Gloire à jamais!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Christ est ressuscité!",
+        "Cherche en lui toujours,",
+        "Ô peuple racheté,",
+        "Force et secours!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Christ est ressuscité!",
+        "Par lui, nous vivrons",
+        "Et dans l\u0027éternité,",
+        "Nous règnerons."
+      ]
+    }
+  ]
+}

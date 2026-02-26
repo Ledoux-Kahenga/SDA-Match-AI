@@ -1,0 +1,50 @@
+{
+  "number": "531",
+  "title": "We\u0027ll Build on the Rock",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We\u0027ll build on the Rock, the living Rock,",
+        "On Jesus, the Rock of Ages;",
+        "So shall we abide the fearful shock,",
+        "When loud the tempest rages."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "We\u0027ll build on the Rock,",
+        "We\u0027ll build on the Rock;",
+        "We\u0027ll build on the Rock, on the solid Rock,",
+        "On Christ, the mighty Rock."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Some build on the sinking sands of life,",
+        "On visions of earthly treasure;",
+        "Some build on the waves of sin and strife,",
+        "Of fame, and worldly pleasure."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O build on the Rock, for ever sure,",
+        "The firm and the true foundation;",
+        "Its hope is the hope which shall endure,",
+        "The hope of our salvation."
+      ]
+    }
+  ]
+}

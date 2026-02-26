@@ -1,0 +1,48 @@
+{
+  "number": "350",
+  "title": "Seigneur dirige tous mes pas...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur dirige tous mes pas",
+        "Vers le ciel, ma patrie!",
+        "Mon Dieu !  Ne me délaisse pas,",
+        "Dans ta grâce infinie.",
+        "Remplis-moi d\u0027une sainte ardeur",
+        "Pour toi, mon Chef et mon Sauveur,",
+        "Mon trésor et ma vie."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu sais bien que souvent ma foi",
+        "Est faible et languissante.",
+        "Saint d\u0027israël ! protège-moi",
+        "Par ta vertu puissante.",
+        "Sois mon asile et mon secours;",
+        "Daigne en moi signaler toujours",
+        "Ta faveur éclatante."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jusqu\u0027au jour où je te verrai",
+        "Dans l\u0027éternelle gloire,",
+        "Où, dans ton sein, j\u0027exalterai",
+        "Ta mort expiatoire.",
+        "Sois ma seule part et mon fort,",
+        "Mon gain dans la vie et la mort,",
+        "Ma joie et ma victoire."
+      ]
+    }
+  ]
+}

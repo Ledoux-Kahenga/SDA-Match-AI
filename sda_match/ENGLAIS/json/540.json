@@ -1,0 +1,50 @@
+{
+  "number": "540",
+  "title": "Gentle Jesus, Meek and Mild",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gentle Jesus, meek and mild,",
+        "Look upon a little child;",
+        "Pity my simplicity,",
+        "Suffer me to come to Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lamb of God, I look to Thee;",
+        "Thou shalt my example be;",
+        "Thou art gentle, meek, and mild,",
+        "Thou wast once a little child."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Fain I would be as Thou art;",
+        "Give me Thy obedient heart;",
+        "Thou art pitiful and kind,",
+        "Let me have Thy loving mind."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I shall then show forth Thy praise,",
+        "Serve Thee all my happy days;",
+        "Then the world shall always see",
+        "Christ, the Holy Child, in me."
+      ]
+    }
+  ]
+}

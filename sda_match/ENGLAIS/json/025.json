@@ -1,0 +1,39 @@
+{
+  "number": "025",
+  "title": "Praise the Lord, His Glories Show",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Praise the Lord, His glories show, Alleluia!",
+        "Saints within His courts below, Alleluia!",
+        "Angels \u0027round His throne above, Alleluia!",
+        "All that see and share His love, Alleluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Earth to heaven and heaven to earth, Alleluia!",
+        "Tell His wonders, sing His worth, Alleluia!",
+        "Age to age and shore to shore, Alleluia!",
+        "Praise Him, praise Him evermore! Alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Praise the Lord, His mercies trace, Alleluia!",
+        "Praise His providence and grace, Alleluia!",
+        "All that He for man hath done, Alleluia!",
+        "All He sends us through His Son. Alleluia!"
+      ]
+    }
+  ]
+}

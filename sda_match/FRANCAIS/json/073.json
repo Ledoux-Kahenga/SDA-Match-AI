@@ -1,0 +1,66 @@
+{
+  "number": "073",
+  "title": "Rédempteur adorable",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Rédempteur adorable,",
+        "Sur la croix attaché,",
+        "Traité comme un coupable,",
+        "Brisé pour mon péché,",
+        "Ton angoisse suprême,",
+        "Ta douleur, ton tourment",
+        "Me disent : « Vois, je t\u0027aime,",
+        "J\u0027ai pris ton châtiment. »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "« Abandonné du Père,",
+        "Dans mon âme troublé,",
+        "Buvant la coupe amère",
+        "Pour ton iniquité,",
+        "De l\u0027éternelle flamme",
+        "Mon amour te sauva,",
+        "Je mourus pour ton âme,",
+        "Pécheur, à Golgotha. »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "« Le sang de mes blessures,",
+        "Ma couronne de roi,",
+        "Toutes ces meurtrissures,",
+        "Comprends-le, c\u0027est pour toi!",
+        "J\u0027ai subi ta souffrance,",
+        "J\u0027ai porté ta langueur,",
+        "Contemple en assurance",
+        "Ton grand libérateur! »"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ton amour me réclame,",
+        "Me voici, cher Sauveur!",
+        "Prends mon corps et mon âme",
+        "Pour prix de ta douleur.",
+        "Oui, mon âme ravie",
+        "Désormais ne veut plus",
+        "Que vivre de ta vie,",
+        "À ta gloire, ô Jésus!"
+      ]
+    }
+  ]
+}

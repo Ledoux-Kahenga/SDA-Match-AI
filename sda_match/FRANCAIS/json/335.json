@@ -1,0 +1,51 @@
+{
+  "number": "335",
+  "title": "Le cri de mon âme",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le cri de mon âme",
+        "S\u0027élève vers toi.",
+        "Elle te réclame,",
+        "Jésus, pour son Roi.",
+        "Ton joug est facile,",
+        "Ton fardeau léger;",
+        "Sur mon coeur docile",
+        "Règne, ô bon berger!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, sois mon guide,",
+        "Dirige mes pas,",
+        "Et sois mon égide",
+        "Dans tous mes combats.",
+        "Dans la nuit profonde",
+        "Tiens-moi par la main;",
+        "Lumière du monde,",
+        "Luis sur mon chemin!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Source de l\u0027eau vive,",
+        "Pain venu des cieux,",
+        "Que par toi je vive",
+        "Paisible et joyeux!",
+        "Quand luira l\u0027aurore",
+        "Du jour éternel,",
+        "Que je vive encore",
+        "Pour toi, dans le ciel!"
+      ]
+    }
+  ]
+}

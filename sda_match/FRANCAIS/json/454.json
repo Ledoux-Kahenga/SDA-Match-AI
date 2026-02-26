@@ -1,0 +1,66 @@
+{
+  "number": "454",
+  "title": "Malheureuse famille",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Malheureuse famille,",
+        "Où l\u0027on verse des pleurs,",
+        "Si le beau soleil brille,",
+        "La mort est dans les coeurs.",
+        "Le grand forgeur de chaînes,",
+        "L\u0027alcool meurtrier,",
+        "Source de tant de haines,",
+        "A pris place au foyer."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il change en un repaire",
+        "La maison du buveur;",
+        "L\u0027amour tendre d\u0027un père,",
+        "Il le change en fureur.",
+        "Il sème la discorde",
+        "Où fleurissait la paix;",
+        "Avec lui vient la horde",
+        "Des jours durs et mauvais."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il ouvre des abîmes",
+        "D\u0027angoisse et de douleur;",
+        "Il souffle au coeur les crimes,",
+        "Et les enfants ont peur!",
+        "Et leur forte et jeune âme,",
+        "Qui ne peut que souffrir,",
+        "Pour le bien perd sa flamme :",
+        "Que vont-ils devenir?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Toi, Sauveur fidèle,",
+        "Toi, l\u0027Ami des perdus,",
+        "Viens, prends-les sous ton aile,",
+        "Pour qu\u0027ils ne pleurent plus!",
+        "La famille en détresse",
+        "Ne peut plus rien sans Toi.",
+        "Donne-lui l\u0027allégresse",
+        "En lui donnant la foi!"
+      ]
+    }
+  ]
+}

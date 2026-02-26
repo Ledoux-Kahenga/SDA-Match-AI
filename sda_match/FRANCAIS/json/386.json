@@ -1,0 +1,51 @@
+{
+  "number": "386",
+  "title": "Qui me relève...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qui me relève dans mes chutes?",
+        "C\u0027est Jésus-Christ;",
+        "Qui combat pour moi dans les luttes?",
+        "C\u0027est Jésus-Christ.",
+        "Jésus a parlé, je veux le croire",
+        "Que je puis lutter pour sa gloire,",
+        "Car mon bouclier, ma victoire,",
+        "C\u0027est Jésus-Christ."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je vais à mon Père, et ma voie",
+        "C\u0027est Jésus-Christ;",
+        "Je suis bienheureux, et ma joie",
+        "C\u0027est Jésus-Christ.",
+        "Et si, même dans la souffrance,",
+        "Mon coeur me parle d\u0027espérance,",
+        "C\u0027est que j\u0027ai mis ma confiance",
+        "En Jésus-Christ."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sauvé, je ne me glorifie",
+        "Qu\u0027en Jésus-Christ;",
+        "Pour la terre et le ciel, ma vie",
+        "C\u0027est Jésus-Christ.",
+        "Bientôt adieu, choses mortelles!",
+        "Loin de vous, je prendrai des ailes",
+        "Vers les demeures éternelles.",
+        "Vers Jésus-Christ."
+      ]
+    }
+  ]
+}

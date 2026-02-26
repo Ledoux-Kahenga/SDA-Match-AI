@@ -1,0 +1,50 @@
+{
+  "number": "380",
+  "title": "Ô toi, mon allégresse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô toi, mon allégresse,",
+        "Aimable et doux Sauveur,",
+        "Dans les jours de tristesse,",
+        "Tu consoles mon coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "C\u0027est toi seul que je chante,",
+        "Jésus, mon Rédempteur.",
+        "Oh! que d\u0027amour je sente",
+        "Pour toi vibrer mon coeur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui devins mon frère,",
+        "Sublime Roi des rois,",
+        "Quel autre sur la terre",
+        "Est comparable à toi?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans les plus sombres heures,",
+        "Quand mon ciel devient noir,",
+        "Ô Jésus, tu demeures",
+        "Pour moi le seul espoir!"
+      ]
+    }
+  ]
+}

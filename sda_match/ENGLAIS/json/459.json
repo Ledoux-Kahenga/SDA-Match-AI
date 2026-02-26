@@ -1,0 +1,54 @@
+{
+  "number": "459",
+  "title": "As the Bridegroom to His Chosen",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "As the bridegroom to his chosen,",
+        "As the king to his realm,",
+        "As the keep unto the castle,",
+        "As the pilot to the helm,",
+        "So, Lord, art Thou to me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "As the fountain in the garden,",
+        "As the candle in the dark,",
+        "As the treasure in the coffer,",
+        "As the manna in the ark,",
+        "So, Lord, art Thou to me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "As the ruby in the setting,",
+        "As the honey in the comb,",
+        "As the light within the lantern,",
+        "As the father in the home,",
+        "So, Lord, art Thou to me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "As the sunshine in the heavens,",
+        "As the image in the glass,",
+        "As the fruits up in the fig tree,",
+        "As the dew upon the grass,",
+        "So, Lord, art Thou to me."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "653",
+  "title": "Lead Them, My God, to Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lead them, my God, to Thee, Lead them to Thee,",
+        "These children dear of mine, Thou gavest me;",
+        "O, by Thy love divine, Lead them, my God, to Thee;",
+        "Lead them, my God, to Thee, Lead them to Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "When earth looks bright and fair, Festive and gay,",
+        "Let no delusive snare Lure them astray;",
+        "But from temptation\u0027s power, Lead them, my God, to Thee,",
+        "Lead them, my God, to Thee, Lead them to Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "E\u0027en for such little ones, Christ came a child,",
+        "And in this world of sin Lived undefiled.",
+        "O, for His sake, I pray, Lead them, my God, to Thee,",
+        "Lead them, my God, to Thee, Lead them to Thee."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Yea, though my faith be dim, I would believe",
+        "That Thou this precious gift Wilt now receive;",
+        "O take their young hearts now, Lead them my God to Thee,",
+        "Lead them, my God, to Thee, Lead them to Thee."
+      ]
+    }
+  ]
+}

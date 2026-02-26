@@ -1,0 +1,59 @@
+{
+  "number": "107",
+  "title": "Entendez-vous la dernière trompette",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entendez-vous la dernière trompette",
+        "Qui retentit là-haut dans le saint lieu?",
+        "Alléluia ! le ciel entier s\u0027apprête",
+        "À faire escorte au puissant Fils de Dieu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh ! gloire, gloire à l\u0027Éternel,",
+        "Gloire au Sauveur qui vient du ciel!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il vient, il vient, bientôt il va paraître,",
+        "Le divin Roi, vêtu de majesté.",
+        "Les rachetés pourront le reconnaître",
+        "Et rendre hommage à sa grande bonté."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et sur la nue, à la voix de l\u0027archange,",
+        "Tous les chrétiens dans le tombeau couchés,",
+        "S\u0027élèveront, immortelle phalange,",
+        "Avec les saints qui seront transmués."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Du jour sans fin, viens saluer l\u0027aurore,",
+        "Sois dans la joie, ô peuple rachetés,",
+        "Le Roi des rois de sa gloire t\u0027honore,",
+        "Il t\u0027introduit dans la sainte cité."
+      ]
+    }
+  ]
+}

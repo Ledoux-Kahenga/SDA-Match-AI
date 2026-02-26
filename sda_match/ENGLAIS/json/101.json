@@ -1,0 +1,61 @@
+{
+  "number": "101",
+  "title": "Children of the Heavenly Father",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Children of the heavenly Father",
+        "Safely in His bosom gather;",
+        "Nestling bird nor star in heaven",
+        "Such a refuge e\u0027er was given."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "God His own doth tend and nourish,",
+        "In His holy love they flourish;",
+        "From all evil things He spares them,",
+        "In His mighty arms He bears them."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Neither life nor death shall ever",
+        "From the Lord His children sever;",
+        "Unto them His grace He showeth,",
+        "And their sorrows all He knoweth."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Praise the Lord in joyful numbers,",
+        "Your Protector never slumbers;",
+        "At the will of your Defender",
+        "Every foe-man must surrender."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Though He giveth or He taketh,",
+        "God His children ne\u0027er forsaketh;",
+        "His the loving purpose solely",
+        "To preserve them pure and holy."
+      ]
+    }
+  ]
+}

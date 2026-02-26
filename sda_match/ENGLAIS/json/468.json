@@ -1,0 +1,61 @@
+{
+  "number": "468",
+  "title": "A Child of the King",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My Father is rich in houses and lands,",
+        "He holdeth the wealth of the world in His hands!",
+        "Of rubies and diamonds, of silver and gold,",
+        "His coffers are full, He has riches untold."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I\u0027m a child of the King,",
+        "A child of the King:",
+        "With Jesus my Savior,",
+        "I\u0027m a child of the King."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My Father\u0027s own Son, the Savior of men,",
+        "Once wandered on earth as the poorest of them;",
+        "But now He is pleading for sinners on high,",
+        "And will give me a home when He comes by and by."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I once was an outcast, a stranger on earth,",
+        "A sinner by choice, an alien by birth,",
+        "But I\u0027ve been adopted, my name\u0027s written down,",
+        "An heir to a mansion, a robe and a crown."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "A tent or a cottage, O why should I care?",
+        "They\u0027re building a palace for me over there;",
+        "Though exiled from home, yet still may I sing:",
+        "All glory to God, I\u0027m a child of the King."
+      ]
+    }
+  ]
+}

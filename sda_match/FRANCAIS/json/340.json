@@ -1,0 +1,50 @@
+{
+  "number": "340",
+  "title": "Viens! mon âme...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens! mon âme -- Te réclame,",
+        "Car c\u0027est toi qui m\u0027as cherché.",
+        "Pour te suivre -- Je te livre",
+        "Mon coeur avec son péché."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Viens! mon âme -- Te réclame,",
+        "Mon bonheur est tout en toi,",
+        "Je t\u0027adore -- Je t\u0027implore",
+        "Ô Jésus, demeure en moi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, ta grâce -- Seule efface",
+        "Toutes mes iniquités,",
+        "Tu pardonnes -- Tu me donnes",
+        "La paix de tes rachetés."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! demeure -- À chaque heure",
+        "Mon rempart, mon défenseur,",
+        "Ma victoire -- Et ma gloire,",
+        "Ô Jésus, mon seul Sauveur!"
+      ]
+    }
+  ]
+}

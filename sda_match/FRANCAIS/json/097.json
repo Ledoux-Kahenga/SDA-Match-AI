@@ -1,0 +1,66 @@
+{
+  "number": "097",
+  "title": "Jésus est notre ami suprême",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est notre ami suprême :",
+        "Oh! Quel amour!",
+        "Mieux qu\u0027un tendre frère il nous aime :",
+        "Oh! Quel amour!",
+        "Ici, famille, amis, tout passe;",
+        "Seul il demeure, et, dans sa grâce,",
+        "De nous jamais il ne se lasse :",
+        "Oh! Quel amour!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il est notre vie éternelle :",
+        "Oh! Quel amour!",
+        "Célébrons son oeuvre immortelle :",
+        "Oh! Quel amour!",
+        "Cherchant sa brebis égarée,",
+        "Dans le désert il l\u0027a trouvée;",
+        "Au bercail il l\u0027a ramenée :",
+        "Oh! Quel amour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il s\u0027est offert en sacrifice :",
+        "Oh! Quel amour!",
+        "Nous bénir est tout son délice :",
+        "Oh! Quel amour!",
+        "Qu\u0027à sa voix notre âme attentive,",
+        "Toujours en paix, jamais craintive,",
+        "Près de lui se repose et vive :",
+        "En son amour!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus, fais-nous comprendre",
+        "Tout ton amour !",
+        "Dans nos coeurs, oh! daigne répandre",
+        "Tout ton amour!",
+        "Que cet amour soit notre vie!",
+        "Qu\u0027à jamais notre âme ravie",
+        "Savoure une joie infinie",
+        "En ton amour!"
+      ]
+    }
+  ]
+}

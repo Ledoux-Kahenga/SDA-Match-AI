@@ -1,0 +1,61 @@
+{
+  "number": "271",
+  "title": "Miséricorde insondable",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Miséricorde insondable!",
+        "Dieu peut-il tout pardonné?",
+        "Absoudre un si grand coupable,",
+        "Et mes péchés oublier?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jésus, je viens, je viens à toi.",
+        "Tel que je suis, je viens à toi.",
+        "Jésus, je viens, je viens à toi.",
+        "Tel que je suis, prends-moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Longtemps j\u0027ai loin de sa face,",
+        "Provoqué son saint courroux,",
+        "Fermé mon coeur à sa grâce,",
+        "Blessé le sien devant tous."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus, à toi je cède,",
+        "Je veux être libéré;",
+        "De tout péché qui m\u0027obsède",
+        "Être à jamais délivré."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Alléluia!  Plus de doute,",
+        "Mon fardeau m\u0027est enlevé;",
+        "Pour le ciel je suis en route,",
+        "Heureux pour l\u0027éternité."
+      ]
+    }
+  ]
+}

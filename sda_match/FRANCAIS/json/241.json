@@ -1,0 +1,63 @@
+{
+  "number": "241",
+  "title": "Viens, âme perdue",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, âme perdue,",
+        "Viens à ton Sauveur!",
+        "Vois sa main tendue,",
+        "Saisis-la sans peur;",
+        "C\u0027est lui qui t\u0027invite :",
+        "Réponds à sa voix;",
+        "Si ton coeur hésite,",
+        "Regarde à la croix.",
+        "« Oui, la victoire, tu l\u0027auras,",
+        "Et pour sa gloire, tu vivras.",
+        "Jésus t\u0027appelle;  en avant!",
+        "Il est fidèle et puissant. »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, son sang expie",
+        "Ton iniquité.",
+        "Et donne la vie",
+        "Pour l\u0027éternité.",
+        "Il meurt à ta place,",
+        "Il souffrit pour toi;",
+        "Accepte sa grâce,",
+        "Et dis avec foi",
+        "« Oui, la victoire, je l\u0027aurai,",
+        "Et pour sa gloire, je vivrais.",
+        "Jésus m\u0027appelle;  en avant!",
+        "Il est fidèle et puissant. »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "À toi je veux être,",
+        "À toi pour toujours!",
+        "Jésus, sois mon Maître,",
+        "Ma paix, mon secours,",
+        "Ma seule espérance,",
+        "Mon unique bien,",
+        "Sois ma délivrance,",
+        "Mon ferme soutien.",
+        "« Oui, la victoire, nous l\u0027aurons,",
+        "Et pour sa gloire, nous vivrons.",
+        "Une couronne nous attend;",
+        "Jésus la donne: En avant! »"
+      ]
+    }
+  ]
+}

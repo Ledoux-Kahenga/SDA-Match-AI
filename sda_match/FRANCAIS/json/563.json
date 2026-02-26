@@ -1,0 +1,50 @@
+{
+  "number": "563",
+  "title": "Je suis petit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je suis petit : mais que m\u0027importe?",
+        "Du bon berger je suis l\u0027agneau.",
+        "Je puis donc entrer par la porte",
+        "Qui mène au ciel tout son troupeau."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ah! que je mette    (bis)",
+        "Ô bon Sauveur!",
+        "Sous ta houlette    (bis)",
+        "Mon jeune coeur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je suis petit : mais à mon âge,",
+        "Jésus, tu fus tout comme moi;",
+        "Si donc ton Esprit me rend sage,",
+        "Alors je serais comme toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je suis petit : mais si ma vie",
+        "Est aussi chétive ici-bas,",
+        "J.sus, la tienne est infinie,",
+        "Et d\u0027elle tu m\u0027enrichiras."
+      ]
+    }
+  ]
+}

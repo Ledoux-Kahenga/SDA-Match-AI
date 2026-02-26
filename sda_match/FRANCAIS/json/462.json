@@ -1,0 +1,62 @@
+{
+  "number": "462",
+  "title": "Dès le printemps de ta vie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dès le printemps de ta vie",
+        "Donne ton coeur à Jésus,",
+        "Et que ta plus chère envie",
+        "Soit de l\u0027aimer toujours plus.",
+        "Sa jeunesse offrit l\u0027exemple",
+        "Noble et pur de la bonté.",
+        "Dans son courage contemple",
+        "La douceur, la loyauté,"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Dès le printemps de ta vie",
+        "Donne ton coeur à Jésus.",
+        "À le suivre il te convie,",
+        "Revêts-toi de ses vertus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, le meilleur de toi-même",
+        "Offre-le sur son autel,",
+        "Au printemps, que ta main sème",
+        "Ce qui mûrit pour le ciel.",
+        "Donne comme ton Dieu donne",
+        "L\u0027infini de son amour.",
+        "Dans un Sauveur qui pardonne",
+        "Et pour toi mourut un jour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, prends les ordres du Maître",
+        "Dès l\u0027aube où c\u0027est un plaisir.",
+        "Cette heure va disparaître",
+        "Avec ce pieux désir.",
+        "Hâte-toi, la vie est brève,",
+        "La vigueur a son déclin.",
+        "D\u0027autres attraits, fuis le rêve",
+        "Et viens au bonheur divin."
+      ]
+    }
+  ]
+}

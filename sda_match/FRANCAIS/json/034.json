@@ -1,0 +1,74 @@
+{
+  "number": "034",
+  "title": "Mon âme exaltons la gloire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon âme, exaltons la gloire",
+        "De Dieu, notre Créateur,",
+        "Et conservons la mémoire",
+        "De son insigne faveur.",
+        "Il regarde avec tendresse",
+        "Ceux qui se donnent à lui;",
+        "Il est mon unique appui,",
+        "Je veux le chercher sans cesse,",
+        "Je veux chanter sa bonté",
+        "Jusque dans l\u0027Éternité."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! comment douter qu\u0027il m\u0027aime?",
+        "De son Fils il me fait don!",
+        "Il l\u0027expose à la mort même",
+        "Pour assurer mon pardon.",
+        "Ô mystère impénétrable,",
+        "Que l\u0027esprit le plus profond",
+        "Ne peut sonder jusqu\u0027au fond!",
+        "En Dieu tout est ineffable;",
+        "Je veux chanter sa bonté",
+        "Jusque dans l\u0027Éternité."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Son Esprit, qui me console,",
+        "M\u0027est donné pour conducteur;",
+        "Et par sa sainte Parole",
+        "Je suis gardé de l\u0027erreur.",
+        "Il fait naître dans mon âme",
+        "L\u0027amour l\u0027espoir et la foi.",
+        "Pour que je suive sa loi,",
+        "D\u0027un feu divin il m\u0027enflamme;",
+        "Je veux chanter sa bonté",
+        "Jusque dans l\u0027Éternité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Dieu, puisque ta tendresse",
+        "Est sans limite pour moi,",
+        "Dans une saite allégresse",
+        "J\u0027élève mon âme à toi.",
+        "En mon coeur répands ta grâce,",
+        "Remplis-moi de ton amour,",
+        "Jusqu\u0027à ce grand et beau jour,",
+        "Où j\u0027irai devant ta face,",
+        "Chanter encor ta bonté",
+        "Jusque dans l\u0027Éternité."
+      ]
+    }
+  ]
+}

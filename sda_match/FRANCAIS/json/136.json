@@ -1,0 +1,71 @@
+{
+  "number": "136",
+  "title": "Pour triompher dans les combats",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour triompher dans les combats,",
+        "Quel est notre force ici-bas?",
+        "Quelle est la divine lumière",
+        "Qui nous dirige et nous éclaire",
+        "Dans la nuit sombre de l\u0027erreur?",
+        "C\u0027est la Parole du Seigneur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quel est le glaive à deux tranchants",
+        "Dont les coups sont assez puissants",
+        "Pour percer toutes les armures,",
+        "Et falre de saintes blessures,",
+        "En pénétrant jusques au coeur?",
+        "C\u0027est la Parole du Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quel est ce soufffe impétueux,",
+        "Quel est ce vent qui vient des cieux,",
+        "Et dont la voix grave et sévère,",
+        "Semblable à celle du tonnerre,",
+        "Fait trembler I\u0027âme du pécheur?",
+        "C\u0027est la Parole du Seigneur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quel est ce chant suave et doux",
+        "Qui, d\u0027en haut venant jusqu\u0027à nous,",
+        "parle de grâce et de clémence,",
+        "Réveille en nos coeurs l\u0027espérance,",
+        "Et console notre douleur?",
+        "C\u0027est la Parole du Seigneur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sainte Parole, habite en moi;",
+        "Éclaire et renime ma foi!",
+        "Dans les combats sois ma défense,",
+        "Dans les dangers ma déllvrance,",
+        "Et que par toi je sois vainqueur,",
+        "Sainte Parole du Seigneur!"
+      ]
+    }
+  ]
+}

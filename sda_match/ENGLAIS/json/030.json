@@ -1,0 +1,45 @@
+{
+  "number": "030",
+  "title": "Holy God, We Praise Your Name",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Holy God, we praise Your name;",
+        "Lord of all, we bow before You!",
+        "All on earth Your scepter claim,",
+        "All in heaven above adore You;",
+        "Infinite Your vast domain.",
+        "Everlasting is Your reign."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Hark! the loud celestial hymn",
+        "Angel choirs above are raising,",
+        "Cherubim and seraphim,",
+        "In unceasing chorus praising;",
+        "Fill the heavens with sweet accord:",
+        "Holy, holy, holy, Lord."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Holy Father, Holy Son,",
+        "Holy Spirit, three we name You;",
+        "While in essence only one,",
+        "Undivided God we claim You;",
+        "And adoring bend the knee,",
+        "While we own the mystery."
+      ]
+    }
+  ]
+}

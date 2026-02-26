@@ -1,0 +1,45 @@
+{
+  "number": "246",
+  "title": "Passant, si tard que veux-tu?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Passant, si tard que veux-tu?",
+        "Qui donc ici cherches-tu?",
+        "Pourquoi, voyageur étrange,",
+        "À ma porte es-tu venu?",
+        "N\u0027es-tu pas quelque saint ange",
+        "Sur la terre descendu?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est moi, c\u0027est moi, ton Sauveur!",
+        "Je veux entrer dans ton coeur.",
+        "Pourquoi me laisser attendre?",
+        "Ouvre, c\u0027est un bienfaiteur,",
+        "Qui chez toi s\u0027offre à répandre",
+        "Tous les trésors du bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vraiment!  Vraiment!  C\u0027est sa voix;",
+        "C\u0027est lui!  C\u0027est lui!  Je le vois.",
+        "Oh!  Ta grâce est la plus forte,",
+        "Mon Sauveur, je te reçois.",
+        "Je ne puis fermer la porte,",
+        "Quand tu me montres ta croix."
+      ]
+    }
+  ]
+}

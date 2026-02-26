@@ -1,0 +1,49 @@
+{
+  "number": "652",
+  "title": "Love at Home",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There is beauty all around, When there\u0027s love at home;",
+        "There is joy in every sound, When there\u0027s love at home.",
+        "Peace and plenty here abide, Smiling fair on every side;",
+        "Time doth softly, sweetly glide, When there\u0027s love at home."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Love at home, love at home;",
+        "Time doth softly, sweetly glide,",
+        "When there\u0027s love at home."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Kindly heaven smiles above, When there\u0027s love at home;",
+        "All the earth is fill\u0027d with love, When there\u0027s love at home.",
+        "Sweeter sings the brooklet by, Brighter beams the azure sky;",
+        "O, there\u0027s One who smiles on high When there\u0027s love at home."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, make me wholly Thine, Then there\u0027s love at home;",
+        "May Thy sacrifice be mine, Then there\u0027s love at home.",
+        "Safely from all harm I\u0027ll rest, With no sinful care distress\u0027d,",
+        "Thro\u0027 Thy tender mercy blessed, When there\u0027s love at home."
+      ]
+    }
+  ]
+}

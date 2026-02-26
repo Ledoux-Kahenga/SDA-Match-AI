@@ -1,0 +1,61 @@
+{
+  "number": "266",
+  "title": "Spirit of God",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Spirit of God, descend upon my heart;",
+        "Wean it from earth; through all its pulses move;",
+        "Stoop to my weakness, mighty as Thou art,",
+        "And make me love Thee as I ought to love."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I ask no dream, no prophet ecstasies,",
+        "No sudden rending of the veil of clay,",
+        "No angel visitant, no opening skies;",
+        "But take the dimness of my soul away."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Has thou not bid me love Thee, God and King?",
+        "All, all Thine own, soul, heart and strength and mind.",
+        "I see Thy cross; there teach my heart to cling.",
+        "O let me seek thee, and O let me find."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Teach me to feel that Thou art always nigh;",
+        "Teach me the struggles of the soul to bear.",
+        "To check the rising doubt, the rebel sigh,",
+        "Teach me the patience of unanswered prayer."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Teach me to love thee as Thine angels love,",
+        "One holy passion filling all my frame;",
+        "The kindling of the heaven-descended Dove,",
+        "My heart an altar, and Thy love the flame."
+      ]
+    }
+  ]
+}

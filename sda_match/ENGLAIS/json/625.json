@@ -1,0 +1,61 @@
+{
+  "number": "625",
+  "title": "Higher Ground",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027m pressing on the upward way,",
+        "New heights I\u0027m gaining every day;",
+        "Still praying as I\u0027m onward bound,",
+        "\"Lord, plant my feet on higher ground.\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Lord, lift me up and let me stand,",
+        "By faith, on Heaven\u0027s table land,",
+        "A higher plane than I have found;",
+        "Lord, plant my feet on higher ground."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My heart has no desire to stay",
+        "Where doubts arise and fears dismay;",
+        "Though some may dwell where those abound,",
+        "My prayer, my aim, is higher ground."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I want to live above the world,",
+        "Though Satan\u0027s darts at me are hurled;",
+        "For faith has caught the joyful sound,",
+        "The song of saints on higher ground."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I want to scale the utmost height",
+        "And catch a gleam of glory bright;",
+        "But still I\u0027ll pray till Heav\u0027n I\u0027ve found,",
+        "\"Lord, plant my feet on higher ground.\""
+      ]
+    }
+  ]
+}

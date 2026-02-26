@@ -1,0 +1,39 @@
+{
+  "number": "328",
+  "title": "Must Jesus Bear the Cross Alone",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Must Jesus bear the cross alone,",
+        "And all the world go free?",
+        "No, there\u0027s a cross for everyone,",
+        "And there\u0027s a cross for me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The consecrated cross I\u0027ll bear",
+        "Till He shall set me free;",
+        "And then go home my crown to wear,",
+        "For there\u0027s a crown for me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Upon the crystal pavement, down",
+        "At Jesus\u0027 pierced feet,",
+        "With joy I\u0027ll cast my golden crown,",
+        "And His dear name repeat."
+      ]
+    }
+  ]
+}

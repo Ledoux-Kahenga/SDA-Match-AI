@@ -1,0 +1,39 @@
+{
+  "number": "645",
+  "title": "Je te suivrai...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je te suivrai, Jésus, mon Rédempteur,",
+        "Aux jours mauvais comme aux jours de bonheur.",
+        "Je veux des maintenant marcher en ta présence,",
+        "Et mettre en toi mon espérance."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je te suivrai partout comme un enfant,",
+        "Humble, soumis et toujours confiant.",
+        "Que les regards fixés sur la maison du Père,",
+        "J\u0027avance en paix dans ta lumière."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je te suivrai dans la sainte Cité,",
+        "Par ton amour à jamais racheté",
+        "Avec tous les élus, dans la gloire éternelle,",
+        "Je te loûrai, Sauveur fidèle."
+      ]
+    }
+  ]
+}

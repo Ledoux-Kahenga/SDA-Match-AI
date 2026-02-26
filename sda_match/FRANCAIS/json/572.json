@@ -1,0 +1,51 @@
+{
+  "number": "572",
+  "title": "Nul enfant n\u0027est trop petit...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nul n\u0027est trop petit",
+        "Pour la route étroite,",
+        "Quand le Seigneur l\u0027y conduit,",
+        "Marchant à sa droite.",
+        "Même le plus jeune coeur",
+        "Peut être un temple au Seigneur.",
+        "Même le plus jeune coeur",
+        "Peut être un temple au Seigneur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ce sont aussi les petits",
+        "Que Jésus convie,",
+        "Et dont les noms sont écrits",
+        "Au livre de vie.",
+        "Dans les parvis éternels,",
+        "Dieu reçoit ceux qui sont tels.",
+        "Dans les parvis éternels,",
+        "Dieu reçoit ceux qui sont tels."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Puis, dans les concerts des cieux,",
+        "Les voix enfantines",
+        "Uniront leurs chants joyeux",
+        "Aux hymnes divines.",
+        "Petits et grands, d\u0027un seul coeur,",
+        "Loûront alors le Seigneur.",
+        "Petits et grands, d\u0027un seul coeur,",
+        "Loûront alors le Seigneur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "392",
+  "title": "Dear Lord, We Come at Set of Sun",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dear Lord, we come at set of sun,",
+        "And at Your feet we kneel",
+        "To worship You, Creator, King,",
+        "This day, Your sign and seal."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Our earthly tasks we lay aside,",
+        "According to Your Word,",
+        "To enter now Your holy rest,",
+        "The Sabbath of the Lord."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sweet Sabbath rest, your sacred hours",
+        "Are as a golden chain",
+        "That reaches back to Eden\u0027s gate",
+        "And points us home again."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And when this earth shall be renewed,",
+        "And sin and death destroyed,",
+        "Shall all redeemed each Sabbath day",
+        "Still meet to praise their God."
+      ]
+    }
+  ]
+}

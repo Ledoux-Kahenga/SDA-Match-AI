@@ -1,0 +1,61 @@
+{
+  "number": "499",
+  "title": "Mon coeur tressaille à ta voix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon coeur coeur tressaille à ta voix",
+        "Bon Sauveur, conduis mes pas.",
+        "Je suis tes divines lois",
+        "En m\u0027appuyant sur ton bras."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Guide, ô Sauveur!",
+        "Tous mes pas en ces bas lieux,",
+        "Jusqu\u0027au jour où ta faveur",
+        "Enfin m\u0027ouvrira les cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seul je ne puis avancer,",
+        "Je vois l\u0027abîme et j\u0027ai peur;",
+        "Tremblant, mon pied peut glisser",
+        "Sous l\u0027oeil d\u0027un monde moqueur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mon refuge, c\u0027est toi seul.",
+        "Si, débordant, le mal vient",
+        "Couvrir tout de son linceul,",
+        "À toi mon âme appartient."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À travers la sombre nuit,",
+        "Les dangers, les grandes eaux,",
+        "Ton amour seul me conduit",
+        "Vers le glorieux repos."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": "101",
+  "title": "M\u0027aimant...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "M\u0027aimant... quand la route est obscure,",
+        "Jésus s\u0027approche et me rassure;",
+        "Il me conduit par sa main sûre,",
+        "Dans son amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "M\u0027aimant... d\u0027un amour insondable,",
+        "Jésus de la gloire ineffable,",
+        "M\u0027apporte joie intarissable,",
+        "Par son amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "M\u0027aimant... pendant les jours d\u0027orage",
+        "Quand mon ciel n\u0027est qu\u0027un noir nuage,",
+        "Jésus me sauve du naufrage,",
+        "Dans son amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "M\u0027aimant... dans ce monde où tout passe",
+        "Où tout, comme un rêve s\u0027efface,",
+        "Dans son coeur Jésus me fait place,",
+        "Dans son amour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "M\u0027aimant... dans la gloire suprême",
+        "De la crèche à la croix, il m\u0027aime;",
+        "Hier aujourd\u0027hui, toujours le même,",
+        "Dans son amour."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "M\u0027aimant... oh! jusqu\u0027à ta venue,",
+        "Quand tu descendras sur la nue,",
+        "Nous chantons l\u0027hymne, l'âme émue,",
+        "Dans ton amour."
+      ]
+    }
+  ]
+}

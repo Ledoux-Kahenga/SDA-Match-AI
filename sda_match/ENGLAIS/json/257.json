@@ -1,0 +1,50 @@
+{
+  "number": "257",
+  "title": "Come Down, O Love Divine",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come down, O Love divine, seek Thou this soul of mine",
+        "And visit it with Thine own ardor glowing;",
+        "O Comforter, draw near, within my heart appear,",
+        "And kindle it, Thy holy flame bestowing."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O let it freely burn, till earthly passions turn",
+        "To dust and ashes in its heat consuming;",
+        "And let Thy glorious light shine ever on my sight,",
+        "And clothe me round, the while my path illuming."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Let holy charity Mine outward vesture be,",
+        "And lowliness become my inner clothing;",
+        "True lowliness of heart which takes the humbler part,",
+        "And o\u0027er its own shortcomings weeps with loathing."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And so the yearning strong with which the soul will long",
+        "Shall far outpass the power of human telling;",
+        "For none can guess its grace, till Love create a place",
+        "Wherein the Holy Spirit makes a dwelling."
+      ]
+    }
+  ]
+}

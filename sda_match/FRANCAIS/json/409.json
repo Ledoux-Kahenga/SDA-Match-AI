@@ -1,0 +1,51 @@
+{
+  "number": "409",
+  "title": "Pour moi chrétien",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour moi chrétien, la terre est un exil;",
+        "Mais tout est bien, mais tout est bien.",
+        "Il faut marcher de péril en péril;",
+        "Mais tout est bien, mais tout est bien.",
+        "Pourquoi les pleurs, la terreur ou l\u0027ennui?",
+        "Christ est à moi, demain comme aujourd\u0027hui;",
+        "Au ciel bientôt je serai tout à lui :",
+        "Oui, tout est bien, oui, tout est bien."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Larmes, travail, deuil, tristesse ici-bas;",
+        "Mais tout est bien, mais tout est bien.",
+        "De canaan j\u0027approche à chaque pas;",
+        "Oui tout est bien, oui, tout est bien.",
+        "En vain le monde et son charme trompeur",
+        "Dans ses liens veut retenir mon coeur;",
+        "J\u0027avance en paix les yeux sur mon Sauveur.",
+        "Oui, tout est bien, oui, tout est bien."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Encore un jour, et j\u0027atteindrai le but :",
+        "Oui tout est bien, oui, tout est bien.",
+        "Et je verrai le pays du salut :",
+        "Oui tout est bien, oui, tout est bien.",
+        "Encore un jour, le monde va passer.",
+        "O pèlerin, marche sans te lasser;",
+        "Bientôt en Dieu tu vas te reposer.",
+        "Oui, tout est bien, oui, tout est bien."
+      ]
+    }
+  ]
+}

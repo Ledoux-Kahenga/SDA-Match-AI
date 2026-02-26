@@ -1,0 +1,50 @@
+{
+  "number": "376",
+  "title": "Le vent soufflait...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le vent soufflait et faisait rage,",
+        "Tandis qu\u0027avec peine on ramait,",
+        "Insensible au bruit de l\u0027orage,",
+        "Jésus dormait..."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "« Nous périssons! oh, je t\u0027en prie! »",
+        "S\u0027écriait-on tout en émoi;",
+        "Mais il dit à l\u0027onde en furie :",
+        "« Apaise-toi! »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le vent cessa; plus de tourmente",
+        "Se déchaînant sous le ciel noir;",
+        "La mer fut calme et transparente",
+        "Comme un miroir."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand déferle la vague amère,",
+        "Viens en apaiser le courroux;",
+        "Entends, ô Christ, notre prière",
+        "Et sauve-nous!"
+      ]
+    }
+  ]
+}

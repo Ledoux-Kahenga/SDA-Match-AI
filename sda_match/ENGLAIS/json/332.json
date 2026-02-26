@@ -1,0 +1,61 @@
+{
+  "number": "332",
+  "title": "The Cleansing Wave",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh now I see the crimson wave,",
+        "The fountain deep and wide;",
+        "Jesus, my Lord, mighty to save,",
+        "Points to His wounded side."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "The cleansing stream I see, I see,",
+        "I plunge, and O, it cleanseth me!",
+        "O praise the Lord! it cleanseth me,",
+        "It cleanseth me, yes, cleanseth me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I see the new creation rise,",
+        "I hear the speaking blood;",
+        "It speaks polluted nature dies,",
+        "Sinks \u0027neath the cleansing flood."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I rise to walk in heaven\u0027s own light,",
+        "Above the world and sin;",
+        "With heart made pure and garments white,",
+        "And Christ enthroned within."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Amazing grace! \u0027tis heaven below",
+        "To feel the blood applied,",
+        "And Jesus, only Jesus, know,",
+        "My Jesus crucified."
+      ]
+    }
+  ]
+}

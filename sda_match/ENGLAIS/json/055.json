@@ -1,0 +1,28 @@
+{
+  "number": "055",
+  "title": "Jesus, Tender Shepherd, Hear Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, tender Shepherd, hear me,",
+        "Bless Thy little lamb tonight;",
+        "Through the darkness be Thou near me;",
+        "Watch my sleep till morning light."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "All this day Thy hand has led me,",
+        "And I thank Thee for Thy care;",
+        "Thou hast clothed me, warmed and fed me;",
+        "Listen to my evening prayer."
+      ]
+    }
+  ]
+}

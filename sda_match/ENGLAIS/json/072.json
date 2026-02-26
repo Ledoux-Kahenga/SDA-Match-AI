@@ -1,0 +1,39 @@
+{
+  "number": "072",
+  "title": "Creator of the Stars of Night",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Creator of the stars of night,",
+        "Thy people\u0027s ever lasting light,",
+        "O Christ, Thou Savior of us all,",
+        "We pray Thee, hear us when we call."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "At the great name of Jesus, now",
+        "All knees must bend, all hearts must bow;",
+        "And things celestial Thee shall own,",
+        "And things terrestial, Lord alone."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To God the Father, God the Son,",
+        "And God the Spirit, Three in one,",
+        "Laud, honor, might, and glory be",
+        "From age to age eternally. Amen."
+      ]
+    }
+  ]
+}

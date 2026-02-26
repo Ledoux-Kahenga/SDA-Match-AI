@@ -1,0 +1,39 @@
+{
+  "number": "475",
+  "title": "Balm in Gilead",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There is a balm in Gilead",
+        "To make the wounded whole;",
+        "There is a balm in Gilead",
+        "To heal the sin-sick soul."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sometimes I feel discouraged,",
+        "And think my work\u0027s in vain,",
+        "But then the Holy Spirit",
+        "Revives my soul again."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "If you can not preach like Peter,",
+        "If you can not pray like Paul,",
+        "You can tell the love of Jesus,",
+        "And say He died for all."
+      ]
+    }
+  ]
+}

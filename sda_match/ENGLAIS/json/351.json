@@ -1,0 +1,66 @@
+{
+  "number": "351",
+  "title": "Thy Hand, O God Has Guided",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Thy hand, O God, has guided",
+        "Thy flock from age to age;",
+        "The wondrous tale is written",
+        "Full clear on every page;",
+        "Our fathers owned Thy goodness,",
+        "And we their deeds record;",
+        "And both of this bear witness,",
+        "One church, one faith, one Lord."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thy heralds brought glad tidings",
+        "To greatest as to least;",
+        "They bade men rise and hasten",
+        "To share the great King\u0027s feast:",
+        "And this was all their teaching,",
+        "In every deed and word,",
+        "To all alike proclaiming",
+        "One church, one faith, one Lord."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "When shadows thick were falling,",
+        "And all seemed sunk in night,",
+        "Thou, Lord, did send Thy servants,",
+        "Thy chosen sons of light.",
+        "On them and on Thy people",
+        "Thy plenteous grace was poured,",
+        "And this was still their message:",
+        "One church, one faith, one Lord."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thy mercy will not fail us,",
+        "Nor leave Thy work undone;",
+        "With Thy right hand to help us,",
+        "The vict\u0027ry shall be won;",
+        "And then by men and angels",
+        "Thy name shall be adored,",
+        "And this shall be their anthem:",
+        "One church, one faith, one Lord."
+      ]
+    }
+  ]
+}

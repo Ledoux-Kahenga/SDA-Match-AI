@@ -1,0 +1,81 @@
+{
+  "number": "004",
+  "title": "Comme un cerf altéré brâme",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Comme un cerf altéré brâme",
+        "Après le courant des eaux,",
+        "Ainsi soupire mon âme,",
+        "Seigneur, après tes ruisseaux;",
+        "Elle a soif du Dieu vivant,",
+        "Et s\u0027écrie, en le suivant :",
+        "\"Mon Dieu, mon Dieu! quand sera-ce",
+        "Que mes yeux verront ta face?\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour pain je n\u0027ai que mes larmes,",
+        "Et nuit et jour, en tout lieu,",
+        "Lorsqu\u0027en mes dures alarmes",
+        "On me dit : \"Que fait ton Dieu?\"",
+        "Je regrette la saison",
+        "Où j\u0027allais en ta maison,",
+        "Chantant avec les fidèles",
+        "Tes louanges immortelles."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais quel chagrin te dévore?",
+        "Mon âme, rassure-toi!",
+        "Espère en Dieu, car encore",
+        "Il sera loué par moi,",
+        "Quand d\u0027un regard seulement",
+        "Il guérira mon tourment.",
+        "Même au fort de ma souffrance",
+        "J\u0027attendrai sa délivrance."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Les torrents de ta colère",
+        "Sur moi cent fois ont passé :",
+        "Mais par ta grâce j\u0027espère",
+        "Qu\u0027enfin l\u0027orage est cessé.",
+        "Tu me conduiras le jour,",
+        "Et moi, la nuit, à mon tour,",
+        "Louant ta majesté sainte,",
+        "Je t\u0027invoquerai sans crainte."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Pourquoi donc, mon âme, encore",
+        "T\u0027abattre avec tant d\u0027effroi?",
+        "Espère au Dieu que j\u0027adore;",
+        "Il sera loué de moi.",
+        "Un regard dans sa faveur",
+        "Me dit qu\u0027il est mon Sauveur,",
+        "Et c\u0027est aussi lui, mon âme,",
+        "Qu\u0027en tous mes maux je réclame."
+      ]
+    }
+  ]
+}

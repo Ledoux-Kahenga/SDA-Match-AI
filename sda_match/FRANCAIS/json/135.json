@@ -1,0 +1,61 @@
+{
+  "number": "135",
+  "title": "Livre sacré, lumière étincelante...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Livre sacré, lumière étincelante",
+        "Qui de la nuit perce l\u0027obscurité,",
+        "Révèle à tous, ta beauté rayonnante,",
+        "Et dans les coeurs fais briller ta clarté."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Livre divin, ô céleste message",
+        "De vérité, de justice et d\u0027amour,",
+        "Conduis mes pas dans le pèlerinage",
+        "Où vers le ciel, j\u0027avance chaque jour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Comment sans toi reconnaître la route",
+        "Et discerner les pièges du malin?",
+        "C\u0027est toi qui seul peux dissiper le doute",
+        "Et du salut indiquer le chemin."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Rassure-moi quand mon âme est tremblante.",
+        "Console-moi dans les jours de douleurs.",
+        "Si je faiblis quand la lutte est ardente,",
+        "Montre à ma foi Celui qui rend vainqueur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Sainte Bible, ô Parole immortelle,",
+        "Sois ici-bas, mon guide et mon flambeau;",
+        "Par toi je vois la patrie éternelle,",
+        "Où les élus donnent gloire à l\u0027Agneau."
+      ]
+    }
+  ]
+}

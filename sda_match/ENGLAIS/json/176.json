@@ -1,0 +1,50 @@
+{
+  "number": "176",
+  "title": "Hail the Day That Sees Him Rise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hail the day that sees Him rise, Alleluia!",
+        "Glorious to His native skies; Alleluia!",
+        "Christ, awhile to mortals giv\u0027n, Alleluia!",
+        "Enters now the highest heav\u0027n! Alleluia!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There the glorious triumph waits; Alleluia!",
+        "Lift your heads, eternal gates! Alleluia!",
+        "Wide unfold the radiant scene; Alleluia!",
+        "Take the King of glory in! Alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "See! He lifts His hands above; Alleluia!",
+        "See! He shows the prints of love: Alleluia!",
+        "Hark! His gracious lips bestow, Alleluia!",
+        "Blessings on His Church below. Alleluia!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord beyond our mortal sight, Alleluia!",
+        "Raise our hearts to reach Thy height, Alleluia!",
+        "There Thy face unclouded see, Alleluia!",
+        "Find our heav\u0027n of heav\u0027ns in Thee. Alleluia!"
+      ]
+    }
+  ]
+}

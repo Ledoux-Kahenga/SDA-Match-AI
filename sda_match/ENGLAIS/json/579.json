@@ -1,0 +1,52 @@
+{
+  "number": "579",
+  "title": "\u0027Tis Love That Makes Us Happy",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis love that makes us happy,",
+        "\u0027Tis love that smooths the way;",
+        "It helps us mind, it makes us kind",
+        "To others every day."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "God is love; we\u0027re His little children.",
+        "God is love; we would be like Him.",
+        "\u0027Tis love that makes us happy,",
+        "\u0027Tis love that smooths the way;",
+        "It helps us \"mind,\" it makes us kind",
+        "To others every day."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "This world is full of sorrow,",
+        "Of sickness, death, and sin;",
+        "With loving heart we\u0027ll do our part,",
+        "And try some soul to win."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And when this life is over,",
+        "And we are called above",
+        "Our song shall be, eternally,",
+        "Of Jesus and His love."
+      ]
+    }
+  ]
+}

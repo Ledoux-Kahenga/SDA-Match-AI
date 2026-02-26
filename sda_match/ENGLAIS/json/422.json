@@ -1,0 +1,69 @@
+{
+  "number": "422",
+  "title": "Marching to Zion",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, we that love the Lord,",
+        "And let our joys be known;",
+        "Join in a song with sweet accord,",
+        "Join in a song with sweet accord,",
+        "And thus surround the throne,",
+        "And thus surround the throne."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "We\u0027re marching to Zion,",
+        "Beautiful, beautiful Zion;",
+        "We\u0027re marching upward to Zion,",
+        "The beautiful city of God."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Let those refuse to sing",
+        "Who never knew our God;",
+        "But children of the heav\u0027nly King,",
+        "But children of the heav\u0027nly King",
+        "May speak their joys abroad,",
+        "May speak their joys abroad."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The hill of Zion yields",
+        "A thousand sacred sweets",
+        "Before we reach the heav\u0027nly fields,",
+        "Before we reach the heav\u0027nly fields",
+        "Or walk the golden streets,",
+        "Or walk the golden streets."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Then let our songs abound",
+        "And ev\u0027ry tear be dry;",
+        "We\u0027re marching thru Immanuel\u0027s ground,",
+        "We\u0027re marching thru Immanuel\u0027s ground",
+        "To fairer worlds on high,",
+        "To fairer worlds on high."
+      ]
+    }
+  ]
+}

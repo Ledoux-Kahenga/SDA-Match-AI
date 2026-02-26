@@ -1,0 +1,59 @@
+{
+  "number": "213",
+  "title": "Jesus Is Coming Again",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lift up the trumpet, and loud let it ring:",
+        "Jesus is coming again!",
+        "Cheer up, ye pilgrims, be joyful and sing:",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Coming again, coming again,",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Echo it, hilltops; proclaim it, ye plains:",
+        "Jesus is coming again!",
+        "Coming in glory, the Lamb that was slain;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Heavings of earth, tell the vast, wondering throng:",
+        "Jesus is coming again!",
+        "Tempests and whirlwinds, the anthem prolong;",
+        "Jesus is coming again!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Nations are angry--by this we do know",
+        "Jesus is coming again!",
+        "Knowledge increases; men run to and fro;",
+        "Jesus is coming again!"
+      ]
+    }
+  ]
+}

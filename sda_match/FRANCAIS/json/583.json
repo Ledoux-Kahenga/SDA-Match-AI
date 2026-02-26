@@ -1,0 +1,61 @@
+{
+  "number": "583",
+  "title": "Sortons de l\u0027école",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sortons de l\u0027école",
+        "Et n\u0027oublions pas",
+        "La sainte Parole",
+        "Pour guider nos pas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans cette journée",
+        "Servons le Seigneur;",
+        "Elle est destinée",
+        "À notre Sauveur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Marchons dans sa crainte,",
+        "Dieu nous suit partout;",
+        "Oh! que sa voix sainte",
+        "Nous dirige en tout!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand Dieu nous convie",
+        "À compter nos jours,",
+        "Pensons à la vie",
+        "Qui dure toujours."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Chantons sa clémence,",
+        "Chantons sa grandeur;",
+        "Son amour immense",
+        "Nous donne un Sauveur."
+      ]
+    }
+  ]
+}

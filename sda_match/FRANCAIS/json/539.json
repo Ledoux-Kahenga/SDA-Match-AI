@@ -1,0 +1,66 @@
+{
+  "number": "539",
+  "title": "Travaillons tous pour notre Maître",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Travaillons tous pour notre Maître,",
+        "Moissonnons pour l\u0027éternité,",
+        "Car bientôt Jésus va paraître,",
+        "Glanons avec fidélité.",
+        "Dans la plaine et dans la vallée",
+        "On voit onduler sous l\u0027azur",
+        "Une riche moisson dorée,",
+        "Cueillons sans trêve l\u0027épi mûr."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Partons tous pour la moisson,",
+        "Jésus nous appelle,",
+        "Mettons-nous à l\u0027unisson,",
+        "À l\u0027oeuvre avec zèle.",
+        "Rapide le jour s\u0027enfuit,",
+        "Travaillons avant la nuit,",
+        "Avant la nuit,",
+        "Car le jour s\u0027enfuit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous sommes en bien petit nombre,",
+        "Qui marchons sur l\u0027ordre du Roi;",
+        "Parfois le chemin est bien sombre",
+        "Mais nous avançons avec foi.",
+        "La bonne graine est abondante,",
+        "Il faut aller la recueillir;",
+        "Avec une foi patiente",
+        "La chercher pour la découvrir."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le temps est court, l\u0027heure s\u0027envole,",
+        "Ne perdons rien, mais travaillons;",
+        "Jésus nous dit dans sa Parole,",
+        "Que c\u0027est pour lui que nous veillons;",
+        "Il nous prépare une couronne",
+        "Qui jamais ne se flétrira,",
+        "C\u0027est pour l\u0027éternité qu\u0027il donne",
+        "Le ciel à qui le servira."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "number": "606",
+  "title": "Gloire à mon Dieu!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à mon Dieu, c\u0027est lui qui me console;",
+        "Je sais qu\u0027il m\u0027aime et qu\u0027il veut mon bonheur.",
+        "Que de beautés je trouve en sa Parole!",
+        "Mais la plus grande est l\u0027amour du Sauveur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Son grand amour, c\u0027est le bonheur,",
+        "Oh! je voudrais qu\u0027il remplit tout mon coeur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ai-je quitté sa main dans ma folie?",
+        "Suis-je tombé dans la funeste erreur?",
+        "Mon coeur en lui sitôt se réfugie,",
+        "Mon seul asile est l\u0027amour du Sauveur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! que vers Dieu monte mon chant suprême,",
+        "Pour le louer, le bénir chaque jour.",
+        "Que l\u0027univers entier, le méchant même,",
+        "Chante aujourd\u0027hui son merveilleux amour!"
+      ]
+    }
+  ]
+}

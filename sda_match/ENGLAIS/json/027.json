@@ -1,0 +1,70 @@
+{
+  "number": "027",
+  "title": "Rejoice, Ye Pure in Heart!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Rejoice ye pure in heart!",
+        "Rejoice, give thanks, and sing;",
+        "Your festal banner wave on high,",
+        "The cross of Christ your King."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Rejoice, rejoice, rejoice,",
+        "Give thanks and sing."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "With voice as full and strong",
+        "As ocean\u0027s surging praise,",
+        "Send forth the sturdy hymns of old,",
+        "The psalms of ancient days."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "With all the angel choirs,",
+        "With all the saints of earth,",
+        "Pour out the strains of joy and bliss,",
+        "True rapture, noblest mirth."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Yes, on through life\u0027s long path,",
+        "Still chanting as ye go;",
+        "From youth to age, by night and day,",
+        "In gladness and in woe."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Praise Him who reigns on high,",
+        "The Lord whom we adore,",
+        "The Father, Son and Holy Ghost,",
+        "One God forever more."
+      ]
+    }
+  ]
+}

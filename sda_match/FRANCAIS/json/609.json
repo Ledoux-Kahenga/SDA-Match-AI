@@ -1,0 +1,51 @@
+{
+  "number": "609",
+  "title": "Seigneur, mon Dieu, je t\u0027adore...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, mon Dieu, je t\u0027adore et je t\u0027aime,",
+        "Toi qui jamais ne cessas de m\u0027aimer.",
+        "Je ne suis rien, et tu voulus quand même",
+        "Donner ton Fils afin de me sauver.",
+        "Ô Dieu! ma force et mon rempart,",
+        "Et dans le ciel ma sûre part,",
+        "Pour toi brûle en mon âme",
+        "Une céleste flamme."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Avec amour, devant toi je m\u0027incline,",
+        "Pour t\u0027adorer, Seigneur, et te bénir.",
+        "Sur ma pensée et sur mon coeur domine,",
+        "Et que vers toi se porte mon désir.",
+        "J\u0027ai soif de toi, Sauveur aimant,",
+        "Mon âme désire ardemment",
+        "Puiser nouvelle vie",
+        "À la source infinie."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027avance en paix vers la maison du Père,",
+        "Près de lui seul est la félicité;",
+        "Dans ses parvis l\u0027âme se désaltère,",
+        "Bénit son nom pendant l\u0027éternité.",
+        "Durant mon voyage ici-bas,",
+        "Ô Seigneur! dirige mes pas,",
+        "Jusqu\u0027au jour de victoire",
+        "Où tu viendras en gloire."
+      ]
+    }
+  ]
+}

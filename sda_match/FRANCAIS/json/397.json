@@ -1,0 +1,82 @@
+{
+  "number": "397",
+  "title": "Étranger sur la terre",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Étranger sur la terre,",
+        "Je marche avec bonheur",
+        "Vers la maison du Père,",
+        "Vers la demeure où m\u0027attend le Seigneur.",
+        "Vers la maison du Père,",
+        "Vers la demeure où m\u0027attend le Seigneur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! quand sera-ce",
+        "Que face à face,",
+        "Pour toujours près de toi,",
+        "Je te verrai, mon Roi?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est là, joie ineffable!",
+        "Que marqué de son sceau,",
+        "J\u0027aurai place à sa table",
+        "Pour le banquet des noces de l\u0027Agneau.",
+        "J\u0027aurai place à sa table",
+        "Pour le banquet des noces de l\u0027Agneau."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est là qu\u0027au chant des anges,",
+        "Pendant l\u0027éternité,",
+        "J\u0027unirai mes louanges",
+        "Pour donner gloire à sa fidélité.",
+        "J\u0027unirai mes louanges",
+        "Pour donner gloire à sa fidélité."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est là, devant le trône,",
+        "Qu\u0027avec tous les élus",
+        "Je prendrai ma couronne,",
+        "Pour la jeter à tes pieds, ô Jésus!",
+        "Je prendrai ma couronne,",
+        "Pour la jeter à tes pieds, ô Jésus!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi, plein dallégresse,",
+        "Conduit par ton amour,",
+        "Je veux marcher sans cesse,",
+        "Ô mon Sauveur! vers ton divin séjour.",
+        "Je veux marcher sans cesse,",
+        "Ô mon Sauveur! vers ton divin séjour."
+      ]
+    }
+  ]
+}

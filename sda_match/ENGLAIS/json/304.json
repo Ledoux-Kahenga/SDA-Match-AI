@@ -1,0 +1,45 @@
+{
+  "number": "304",
+  "title": "Faith of Our Fathers",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Faith of our fathers, living still,",
+        "In spite of dungeon, fire and sword;",
+        "O how our hearts beat high with joy",
+        "Whenever we hear that glorious Word!",
+        "Faith of our fathers, holy faith!",
+        "We will be true to thee till death."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Our fathers, chained in prisons dark,",
+        "Were still in heart and conscience free:",
+        "How sweet would be their children\u0027s fate.",
+        "If they, like them, could die for thee!",
+        "Faith of our fathers, holy faith!",
+        "We will be true to thee till death."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Faith of our fathers, we will love",
+        "Both friend and foe in all our strife;",
+        "And preach Thee, too, as love knows how",
+        "By kindly words and virtuous life.",
+        "Faith of our fathers, holy faith!",
+        "We will be true to thee till death."
+      ]
+    }
+  ]
+}

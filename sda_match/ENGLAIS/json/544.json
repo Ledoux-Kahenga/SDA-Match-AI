@@ -1,0 +1,39 @@
+{
+  "number": "544",
+  "title": "Jesus, Son of Blessed Mary",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, Son of blessed Mary,",
+        "Once on earth a little child,",
+        "Pattern fair of holy living,",
+        "Gracious, loving, undefiled;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though Thy eager heart was yearning",
+        "Heavy laden souls to free,",
+        "Yet Thou calledst little children",
+        "In their happiness to Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Grant that we, like little children,",
+        "Free from pride and guile may be;",
+        "Cheerful, trusting, safe, protected",
+        "By the blessed Trinity."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "number": "140",
+  "title": "Thou Didst Leave Thy Throne",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Thou didst leave Thy throne",
+        "And Thy kingly crown",
+        "When Thou camest to earth for me;",
+        "But in Bethlehem\u0027s home",
+        "Was there found no room",
+        "For Thy holy nativity."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O come to my heart, Lord Jesus,",
+        "There is room in my heart for Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Heaven\u0027s arches rang",
+        "When the angels sang",
+        "Proclaiming Thy royal degree;",
+        "But of lowly birth",
+        "Didst Thou come to earth,",
+        "And in greatest humility."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The foxes found rest,",
+        "And the birds their nest",
+        "In the shade of the forest tree;",
+        "But Thy couch was the sod,",
+        "O Thou Son of God,",
+        "In the deserts of Galilee."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thou camest, O Lord,",
+        "With the living word",
+        "That should set Thy people free;",
+        "But with mocking scorn,",
+        "And with crown of thorn,",
+        "They bore Thee to Calvary."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "When the heavens shall ring,",
+        "And the angels sing,",
+        "At Thy coming to victory,",
+        "Let Thy voice call me home,",
+        "Saying, \"Yet there is room,",
+        "There is room at My side for thee.\""
+      ]
+    },
+    {
+      "order": 6,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "My heart shall rejoice, Lord Jesus,",
+        "When Thou comest and callest for me."
+      ]
+    },
+    {
+      "order": 7,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "My heart shall rejoice, Lord Jesus,",
+        "When Thou comest and callest for me."
+      ]
+    }
+  ]
+}

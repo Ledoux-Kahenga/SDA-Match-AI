@@ -1,0 +1,51 @@
+{
+  "number": "111",
+  "title": "It Took a Miracle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My Father is omnipotent",
+        "And that you can\u0027t deny;",
+        "A God of might and miracles;",
+        "\u0027Tis written in the sky."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "It took a miracle to put the stars in place;",
+        "It took a miracle to hang the world in space.",
+        "But when He saved my soul,",
+        "Cleansed and made me whole,",
+        "It took a miracle of love and grace!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though here His glory has been shown,",
+        "We still can\u0027t fully see",
+        "The wonders of His might, His throne;",
+        "\u0027Twill take eternity."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The Bible tells us of His power",
+        "And wisdom all way through;",
+        "And every little bird and flower",
+        "Are testimonies, too."
+      ]
+    }
+  ]
+}

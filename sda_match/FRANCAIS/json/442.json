@@ -1,0 +1,57 @@
+{
+  "number": "442",
+  "title": "Ô jour heureux!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour heureux,",
+        "Jour radieux!",
+        "Chantons, bénissons l\u0027Eternel,",
+        "Joignons nos voix aux voix du ciel,",
+        "Et qu\u0027en cette maison bénie",
+        "Repose ta gloire infinie.",
+        "Viens l\u0027habiter, Dieu de bonté,",
+        "Y révéler ta majesté.",
+        "Ô jour heureux,",
+        "Jour radieux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en ce lieux saint,",
+        "Ton nom soit craint",
+        "Et glorifié désormais!",
+        "Fais reposer ici ta paix.",
+        "Jette un regard sur ton Église,",
+        "Donne-lui ta grâce promise;",
+        "De tes faveurs, de tes bienfaits,",
+        "Oui, viens la combler à jamais!",
+        "Qu\u0027en ce lieu saint,",
+        "Ton nom soit craint!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Par ton Esprit,",
+        "Ô Jésus-Christ,",
+        "Viens soutenir tes serviteurs.",
+        "Affermis à jamais leurs coeurs.",
+        "Dans la joie et dans la tristesse,",
+        "Sois leur rocher, leur forteresse,",
+        "Répands sur eux la vérité,",
+        "L\u0027amour, la foi, la charité,",
+        "Par ton Esprit,",
+        "Ô Jésus-Christ!"
+      ]
+    }
+  ]
+}

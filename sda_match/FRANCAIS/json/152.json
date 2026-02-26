@@ -1,0 +1,45 @@
+{
+  "number": "152",
+  "title": "Tu nous aimes, Seigneur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tu nous aimes, Seigneur! comme Dieu, comme Père;",
+        "Ton amour tout-puissant couvre notre misère",
+        "Et soutient notre faible coeur.",
+        "Tu l\u0027as offert, Seigneur! le sang qui purifie;",
+        "Oui, par amour pour nous. tu quittas cette vie,",
+        "Que par amour tu pris, Seigneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Et près de la quitter, à cette heure suprême,",
+        "Tu nous dis; « Aimez-vous comme moi je vous aime!",
+        "Et qui vous aima plus que moi ?",
+        "Aimez-vous! C\u0027est la loi qu\u0027en partant je vous laisse. »",
+        "Aimons-nous! qu\u0027à ceci le monde reconnaisse",
+        "Que vraiment nous sommes à toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Seigneur! qu\u0027il est doux, qu\u0027il est bon pour des frères",
+        "De t\u0027offrir en commun leurs voeux et leurs prières,",
+        "Et de travailler réunis;",
+        "De s\u0027aider au combat, de partager leurs joies",
+        "Et de marcher ensemble en ces pénibles voies",
+        "Où tu diriges et bénis."
+      ]
+    }
+  ]
+}

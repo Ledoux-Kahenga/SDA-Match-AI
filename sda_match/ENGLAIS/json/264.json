@@ -1,0 +1,61 @@
+{
+  "number": "264",
+  "title": "O for That Flame of Living Fire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O for that flame of living fire",
+        "Which shone so bright in saints of old;",
+        "Which bade their souls to heaven aspire,",
+        "Calm in distress, in danger bold!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Where is that spirit, Lord, which dwelt",
+        "In Abram\u0027s breast, and sealed Him Thine?",
+        "Which made Paul\u0027s heart with sorrow melt,",
+        "And glow with energy divine?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "That spirit which from age to age",
+        "Proclaimed Thy love, and taught Thy ways?",
+        "Brightened Isaiah\u0027s vivid page,",
+        "And breathed in David\u0027s hallowed lays?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Is not Thy grace as mighty now",
+        "As when Elijah felt its power?",
+        "When glory beamed from Moses\u0027 brow,",
+        "Or Job endured the trying hour?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Remember, Lord, the ancient days;",
+        "Renew Thy work, Thy grace restore;",
+        "And while to Thee our hearts we raise,",
+        "On us Thy Holy Spirit pour."
+      ]
+    }
+  ]
+}

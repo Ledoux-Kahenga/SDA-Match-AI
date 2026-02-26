@@ -1,0 +1,48 @@
+{
+  "number": "448",
+  "title": "O, When Shall I See Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O, when shall I see Jesus and reign with Him above,",
+        "And shall hear the trumpet sound in that morning?",
+        "And from the flowing fountain drink everlasting love,",
+        "And shall hear the trumpet sound in that morning."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O, shout, glory! For I shall mount above the skies,",
+        "When I hear the trumpet sound in that morning."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Gird on the gospel armor of faith and hope and love,",
+        "And you\u0027ll hear the trumpet  sound in that morning.",
+        "And when the combat\u0027s ended He\u0027ll carry you above,",
+        "And you\u0027ll hear the trumpet sound in that morning."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Our ears shall hear with transport the host of heaven sing,",
+        "And shall hear the trumpet sound in that morning.",
+        "Our tongues shall chant the glories of our immortal King.",
+        "And shall hear the trumpet sound in that morning,"
+      ]
+    }
+  ]
+}

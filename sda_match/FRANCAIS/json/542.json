@@ -1,0 +1,61 @@
+{
+  "number": "542",
+  "title": "À toi nos transports d\u0027allégresse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi nos transports d\u0027allégresse",
+        "À toi, Seigneur, nos plus beaux chants,",
+        "À toi nos rêves de jeunesse,",
+        "À toi les fleurs de nos printemps!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Gloire, honneur, sagesse et puissance",
+        "Au Dieu qui nous a tant aimés,",
+        "Richesse, force, obéissance",
+        "À l\u0027agneau qui nous a sauvés!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À toi nos élans juveniles,",
+        "Nos frais bonheurs, nos saints désirs,",
+        "Les gerbes de nos champs fertiles,",
+        "Nos durs labeurs, nos purs loisirs!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "À toi pour publier ta grâce",
+        "Et pour couronner Jésus Roi,",
+        "Revêtus de la sainte audace",
+        "Des vaillants héros de la foi!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sois le centre de notre vie.",
+        "Vis au tréfonds de notre coeur,",
+        "Et toujours notre âme affranchie",
+        "Chantera son libérateur!"
+      ]
+    }
+  ]
+}

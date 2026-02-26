@@ -1,0 +1,66 @@
+{
+  "number": "549",
+  "title": "Qu\u0027elle est pure et belle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027elle est pure et belle",
+        "Au matin des ans,",
+        "L\u0027amitié fidèle,",
+        "La fleur du printemps!",
+        "Ô sainte alliance",
+        "Où l\u0027on a pour loi",
+        "La même espérance",
+        "Et la même foi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Joyeuse auréole,",
+        "Aux jours de bonheur,",
+        "L\u0027amitié console,",
+        "Quand vient la douleur.",
+        "À l\u0027heure où tout semble",
+        "Défaillir en nous,",
+        "Qu\u0027il fait bon ensemble",
+        "Ployer les genoux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Celui qui s\u0027avance",
+        "Tout seul ici-bas",
+        "Reste sans défense,",
+        "Tombe à chaque pas.",
+        "Même l\u0027orage même",
+        "Rend les vrais amis",
+        "Ô grâce suprême!",
+        "Plus forts, plus unis."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Au cours de la vie,",
+        "Amis, gardons-la,",
+        "L\u0027amitié bénie",
+        "Qui nous gardera.",
+        "Amitié céleste,",
+        "Éclose au printemps,",
+        "Que ta fleur nous reste",
+        "Jusqu\u0027au soir des ans!"
+      ]
+    }
+  ]
+}

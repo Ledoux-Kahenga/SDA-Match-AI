@@ -1,0 +1,66 @@
+{
+  "number": "340",
+  "title": "Jesus Saves",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We have heard a joyful sound,",
+        "Jesus saves, Jesus saves;",
+        "Spread the gladness all around,",
+        "Jesus saves, Jesus saves;",
+        "Bear the news to every land,",
+        "Climb the steeps and cross the waves,",
+        "Onward, \u0027tis our Lord\u0027s command,",
+        "Jesus saves, Jesus saves."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Waft it on the rolling tide,",
+        "Jesus saves, Jesus saves;",
+        "Tell to sinners, far and wide,",
+        "Jesus saves, Jesus saves;",
+        "Sing, ye islands of the sea.",
+        "Echo back, ye ocean caves,",
+        "Earth shall keep her jubilee,",
+        "Jesus saves, Jesus saves."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sing above the battle\u0027s strife,",
+        "Jesus saves, Jesus saves;",
+        "By His death and endless life,",
+        "Jesus saves, Jesus saves;",
+        "Sing it softly through the gloom,",
+        "When the heart for mercy craves,",
+        "Sing in triumph o\u0027er the tomb,",
+        "Jesus saves, Jesus saves."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Give the winds a mighty voice,",
+        "Jesus saves, Jesus saves;",
+        "Let the nations now rejoice,",
+        "Jesus saves, Jesus saves;",
+        "Shout salvation full and free,",
+        "Highest hills and deepest caves,",
+        "This our song of victory,",
+        "Jesus saves, Jesus saves."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "081",
+  "title": "À toi la gloire!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi la gloire!",
+        "Ô ressuscité!",
+        "À toi la victoire!",
+        "Pour l\u0027éternité!",
+        "Brillant de lumière,",
+        "L\u0027ange est descendu,",
+        "Il roule la pierre",
+        "Du tombeau vaincu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À toi la gloire!",
+        "Ô ressuscité!",
+        "À toi la victoire!",
+        "Pour l\u0027éternité!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vois-le paraître :",
+        "C\u0027est lui, c\u0027est Jésus,",
+        "Ton Sauveur, ton Maître,",
+        "Oh! ne doute plus!",
+        "Sois dans l\u0027allégresse,",
+        "Peuple du Seigneur,",
+        "Et redis sans cesse",
+        "Que Christ est vainqueur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Craindrais-je encore?",
+        "Il vit à jamais,",
+        "Celui que j\u0027adore,",
+        "Le Prince de Paix",
+        "Il est ma victoire,",
+        "Mon puissant soutien,",
+        "Ma vie et ma gloire;",
+        "Non, je ne crains rien."
+      ]
+    }
+  ]
+}

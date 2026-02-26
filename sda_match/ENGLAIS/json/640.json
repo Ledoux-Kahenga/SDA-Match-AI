@@ -1,0 +1,39 @@
+{
+  "number": "640",
+  "title": "For Beauty of Meadows",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For beauty of meadows, for grandeur of trees,",
+        "For flowers of woodlands, for creatures of seas,",
+        "For all You created and gave us to share,",
+        "We praise You, Creator, extolling your care."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "As stewards of beauty received at Your hand,",
+        "As creatures who hear Your most urgent command,",
+        "We turn from our wasteful destruction of life,",
+        "Confessing our failures, confessing our strife."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Teach us once again to be gardeners in peace;",
+        "All nature around us is ours but on lease;",
+        "Your name we would hallow in all that we do,",
+        "Fulfilling our calling, creating with You."
+      ]
+    }
+  ]
+}

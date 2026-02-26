@@ -1,0 +1,62 @@
+{
+  "number": "450",
+  "title": "Douleur profonde",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Douleur profonde!",
+        "Les biens du monde,",
+        "Ainsi que l\u0027onde,",
+        "Passent sans revenir;",
+        "Et condamnée,",
+        "La fleur fanée,",
+        "En s\u0027effeuillant nous arrache un soupir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand, éphémère,",
+        "Notre poussière",
+        "Retourne en terre",
+        "Et rentre dans son sein,",
+        "Oh! que d\u0027alarmes!",
+        "Oh! que de larmes!",
+        "Et pour nos coeurs où trouver un soutien?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi céleste,",
+        "Ta main nous reste;",
+        "Ta voix proteste",
+        "Et dit : Espère encor!",
+        "Car dans la tombe,",
+        "Où tout succombe,",
+        "Mon bras puissant a su dompter la mort."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Voix salutaire",
+        "D\u0027un Dieu, d\u0027un frère,",
+        "Mets la lumière",
+        "Dans le muet tombeau!",
+        "Viens en mon âme,",
+        "Qui te réclame,",
+        "Viens faire luire un céleste flambeau!"
+      ]
+    }
+  ]
+}

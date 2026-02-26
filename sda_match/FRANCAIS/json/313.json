@@ -1,0 +1,61 @@
+{
+  "number": "313",
+  "title": "Mon Dieu, nos coeurs...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Dieu, nos coeurs prompts au murmure",
+        "Souvent redisent, abattus :",
+        "« Trouverons-nous la nourriture,",
+        "Et nos corps seront-ils vêtus ? »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il ne sème ni ne moissonne,",
+        "L\u0027oiseau qui vole vers les cieux :",
+        "Des biens que ta bonté lui donne",
+        "Il vit en paix, libre et joyeux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Aux champs, la plus humble semence,",
+        "Par tes soins, fleurit sans travaux,",
+        "Et Salomon, dans sa puissance,",
+        "N\u0027eut pas de vêtements plus beaux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si tu revêts l\u0027herbe fleurie,",
+        "Si tu nourris l\u0027oiseau des cieux,",
+        "N\u0027auras-tu pas soin de ma vie?",
+        "Tu m\u0027as fait plus excellent qu\u0027eux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu tout-puissant, qui m\u0027es propice,",
+        "Je veux t\u0027invoquer chaque jour,",
+        "Chercher ton règne et ta justice :",
+        "J\u0027obtiendrai tout de ton amour."
+      ]
+    }
+  ]
+}

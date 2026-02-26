@@ -1,0 +1,52 @@
+{
+  "number": "178",
+  "title": "The Unveiled Christ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Once our blessed Christ of beauty",
+        "Was veiled off from human views;",
+        "But through suffering, death, and sorrow",
+        "He has rent the veil in two."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O behold the Man of Sorrows!",
+        "O behold Him in plain view!",
+        "Lo! He is the mighty Conqueror",
+        "Since He rent the veil in two;",
+        "Lo! He is the mighty Conqueror",
+        "Since He rent the veil in two."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Yes, He is with God, the Father,",
+        "Interceding there for you;",
+        "For He is the Well beloved",
+        "Since He rent the veil in two."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Holy angels bow before Him,",
+        "Men of earth give praises due;",
+        "For He is the mighty Conqueror",
+        "Since He rent the veil in two."
+      ]
+    }
+  ]
+}

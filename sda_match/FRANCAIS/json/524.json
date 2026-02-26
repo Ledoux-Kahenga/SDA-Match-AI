@@ -1,0 +1,72 @@
+{
+  "number": "524",
+  "title": "Pour toi qu\u0027un tourment oppresse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour toi qu\u0027un tourment oppresse,",
+        "Ô coeur abattu!",
+        "Jésus est plein de tendresse,",
+        "Le sais-tu?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vers Jésus quelle lumière",
+        "Pourra me guider?",
+        "Tes yeux doivent au calvaire",
+        "Regarder."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ce roi, de quel diadème",
+        "Est-il couronné?",
+        "Vois, d\u0027épines son front blême",
+        "Est orné."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quel sera d\u0027un vrai fidèle",
+        "Le sort d\u0027ici-bas?",
+        "Les douleurs du saint Modèle,",
+        "Ses combats."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Si je crois et si j\u0027espère,",
+        "Qu\u0027obtiendrais-je enfin?",
+        "Paix et joie auprès du Père,",
+        "Dans son sein!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027entends ta voix, divin Maître;",
+        "Elle me dit: Viens!",
+        "Me voici! oui, je veux être",
+        "L\u0027un des tiens."
+      ]
+    }
+  ]
+}

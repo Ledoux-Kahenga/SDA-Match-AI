@@ -1,0 +1,72 @@
+{
+  "number": "609",
+  "title": "Am I a Soldier of the Cross?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Am I a soldier of the cross,",
+        "A follower of the Lamb,",
+        "And shall I fear to own His cause,",
+        "Or blush to speak His name?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Must I be carried to the skies",
+        "On flowery beds of ease,",
+        "While others fought to win the prize,",
+        "And sailed through bloody seas?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Are there no foes for me to face?",
+        "Must I not stem the flood?",
+        "Is this vile world a friend to grace,",
+        "To help me on to God?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sure I must fight, if I would reign;",
+        "Increase my courage, Lord",
+        "I\u0027ll bear the toil, endure the pain,",
+        "Supported by Thy word"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Thy saints in all this glorious war",
+        "Shall conquer though they die;",
+        "They see the triumph from afar,",
+        "By faith they bring it nigh"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "When that illustrious day shall rise,",
+        "And all Thy armies shine",
+        "In robes of victory through the skies,",
+        "The glory shall be Thine"
+      ]
+    }
+  ]
+}

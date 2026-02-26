@@ -1,0 +1,66 @@
+{
+  "number": "283",
+  "title": "Sans attendre",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sans attendre, je veux tendre",
+        "Au bonheur promis;",
+        "Qui s\u0027élance, qui s\u0027avance",
+        "Obtiendra le prix.",
+        "Quand je prie, Dieu m\u0027entend;",
+        "On m\u0027attaque, Il me défend,",
+        "Donc en route, point de doute",
+        "Le but est si grand!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Près du trône, la couronne",
+        "Attend le vainqueur.",
+        "Nulle trêve! Qu\u0027on se lève!",
+        "A dit le Seigneur.",
+        "D\u0027obéir soyons heureux;",
+        "Point de tièdes, de peureux!",
+        "Qui se lasse perd sa place",
+        "Au banquet des cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "D\u0027un pas ferme, jusqu\u0027au terme",
+        "Il faut s\u0027avancer.",
+        "Dieu m\u0027observe, qu\u0027il préserve",
+        "Mon pied de glisser",
+        "Que ce monde et ses attraits",
+        "Ne me séduisent jamais!",
+        "Si sa haine se déchaîne",
+        "Que je sois en paix."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu de grâce, que ta face",
+        "Luise en mon chemin!",
+        "Père tendre, viens me prendre",
+        "Par ta forte main.",
+        "Toute puissance est à toi,",
+        "Subviens à ma faible foi;",
+        "Ma victoire, c\u0027est ta gloire,",
+        "Ô mon Dieu, mon Roi."
+      ]
+    }
+  ]
+}

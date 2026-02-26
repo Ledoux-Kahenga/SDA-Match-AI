@@ -1,0 +1,72 @@
+{
+  "number": "623",
+  "title": "I Will Follow Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I will follow Thee, my Savior,",
+        "Wheresoe\u0027er my lot may be.",
+        "Where thou goest I will follow;",
+        "Yes, my Lord, I\u0027ll follow Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I will follow Thee, my Saviour,",
+        "Thou didst shed Thy blood for me;",
+        "And though all men should forsake Thee;",
+        "By Thy grace I\u0027ll follow Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though the road be rough and thorny,",
+        "Trackless as the foaming sea,",
+        "Thou hast trod this way before me,",
+        "And I\u0027ll gladly follow Thee."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Though I meet with tribulations,",
+        "Sorely tempted though I be;",
+        "I remember Thou wast tempted,",
+        "And rejoice to follow Thee."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Though Thou leadest me through affliction,",
+        "Poor, forsaken though I be;",
+        "Thou wast destitute, afflicted,",
+        "And I only follow Thee."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Though to Jordan\u0027s rolling billows,",
+        "Cold and deep, Thou leadest me,",
+        "Thou hast crossed the waves before me,",
+        "And I still will follow Thee."
+      ]
+    }
+  ]
+}

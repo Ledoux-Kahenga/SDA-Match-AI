@@ -1,0 +1,50 @@
+{
+  "number": "154",
+  "title": "L\u0027amour de Jésus-Christ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027amour de Jésus-Christ nous presse :",
+        "Il s\u0027est livré pour son troupeau;",
+        "À suivre les pas de l\u0027Agneau,",
+        "L\u0027un l\u0027autre animons-nous sans cesse."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Au nom du Rédempteur, chers frères,",
+        "Donnons-nous tous ici la main,",
+        "Pour ne marcher jusqu\u0027à la fin",
+        "Que sous ses regards tutélaires."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vois tes enfants, Dieu notre Père!",
+        "Qui se consacrent à ton Fils.",
+        "Viens à notre aide et nous remplis",
+        "D\u0027amour, de zèle et de lumière."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en nous quittant, Sauveur fidèle!",
+        "Nous demeurions unis en toi;",
+        "Habite en nos coeurs par la foi,",
+        "Et que l\u0027Esprit nous renouvelle !"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "556",
+  "title": "Chaque jour de ma vie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Chaque jour de ma vie",
+        "Je veux dire au Seigneur :",
+        "Apprends-moi, je te prie,",
+        "À te donner mon coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dès que le jour commence",
+        "Je veux dire au Seigneur :",
+        "Tiens-moi dans ta présence,",
+        "Mon Dieu, mon Rédempteur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Souvent dans la journée",
+        "Je veux dire au Seigneur :",
+        "Toi qui me l\u0027as donnée",
+        "Sois-en le bienfaiteur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et quand vient la nuit sombre,",
+        "Je veux dire au Seigneur :",
+        "Tu me vois sous son ombre;",
+        "Garde-moi ta faveur!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, toujours sur la terre",
+        "Je veux dire au Seigneur :",
+        "«Qu\u0027en toi, céleste Père,",
+        "Je trouve mon bonheur »."
+      ]
+    }
+  ]
+}

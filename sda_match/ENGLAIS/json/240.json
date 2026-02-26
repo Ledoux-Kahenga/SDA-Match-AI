@@ -1,0 +1,50 @@
+{
+  "number": "240",
+  "title": "Fairest Lord Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Fairest Lord Jesus, ruler of all nature,",
+        "O thou of God and man the Son!",
+        "Thee will I cherish, Thee will I honor,",
+        "Thou art my glory, joy, and crown."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Fair are the meadows, fairer still the woodlands,",
+        "Robed in the blooming garb of spring:",
+        "Jesus is fairer, Jesus is purer",
+        "Who makes the woeful heart to sing."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Fair is the sunshine, fairer still the moonlight,",
+        "And all the twinkling starry host:",
+        "Jesus shines brighter, Jesus shines purer",
+        "Than all the angels heaven can boast."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Beautiful Savior! Lord of all the nations,",
+        "Son of God and Son of Man!",
+        "Glory and honor, praise, adoration,",
+        "Now and forevermore be thine!"
+      ]
+    }
+  ]
+}

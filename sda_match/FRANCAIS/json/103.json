@@ -1,0 +1,60 @@
+{
+  "number": "103",
+  "title": "Redites-moi l\u0027histoire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Redites-moi l\u0027histoire",
+        "De l\u0027amour de Jésus;",
+        "Parlez-moi de la gloire",
+        "Qu\u0027il promet aux élus.",
+        "J\u0027ai besoin qu\u0027on m\u0027instruise,",
+        "Car je suis ignorant,",
+        "Qu\u0027à Christ on me conduise",
+        "Comme un petit enfant."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Choeur",
+      "isChorus": true,
+      "stanzas": [
+        "Redites-moi l\u0027histoire (ter)",
+        "De l\u0027amour de Jésus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Redites-moi l\u0027histoire",
+        "De la crèche à la croix;",
+        "Éveillez ma mémoire,",
+        "Oublieuse parfois.",
+        "Cette histoire si belle,",
+        "Dites-la simplement;",
+        "Elle est toujours nouvelle,",
+        "Répétez-la souvent."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Redites-moi l\u0027histoire",
+        "De mon divin Sauveur ;",
+        "C\u0027est lui, dont la victoire",
+        "Affranchit le pécheur.",
+        "Ce glorieux message,",
+        "Oh! redites-le moi,",
+        "Lorsque je perds courage,",
+        "Lorsque faiblit ma foi."
+      ]
+    }
+  ]
+}

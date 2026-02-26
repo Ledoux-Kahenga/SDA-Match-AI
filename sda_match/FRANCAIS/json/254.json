@@ -1,0 +1,66 @@
+{
+  "number": "254",
+  "title": "Une bonne nouvelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Une bonne nouvelle",
+        "Descend des cieux;",
+        "Pécheur, Jésus t\u0027appelle,",
+        "Lève les yeux.",
+        "Chargé de ta misère,",
+        "De tes péchés confus,",
+        "Viens à Jésus, mon frère,",
+        "Viens à Jésus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le Fils de Dieu lui-même",
+        "Te racheta;",
+        "Vois son amour suprême",
+        "En Golgotha!",
+        "Au sang qui purifie",
+        "Les coeurs souillés, perdus,",
+        "Que ton coeur se confie;",
+        "Viens à Jésus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Celui que Jésus lave",
+        "De son péché,",
+        "Au dur joug de l\u0027esclave",
+        "Est arraché.",
+        "Dans son âme affranchie",
+        "Le mal ne règne plus,",
+        "L\u0027Esprit le sanctifie.",
+        "Viens à Jésus!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, que rien ne t\u0027arrête,",
+        "Viens à l\u0027instant;",
+        "Ta délivrance est prête :",
+        "Jésus t\u0027attends.",
+        "Si tu crois, ô victoire!",
+        "Tes péchés ne sont plus,",
+        "Et tu peux chanter : Gloire!",
+        "Gloire à Jésus!"
+      ]
+    }
+  ]
+}

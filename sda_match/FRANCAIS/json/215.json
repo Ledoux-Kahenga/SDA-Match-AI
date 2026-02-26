@@ -1,0 +1,66 @@
+{
+  "number": "215",
+  "title": "Entends-tu le chant joyeux?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entends-tu le chant joyeux?",
+        "Jésus sauve aujourd\u0027hui!",
+        "Il retentit en tous lieux,",
+        "Jésus sauve aujourd\u0027hui!",
+        "C\u0027est un cri de délivrance,",
+        "Un cantique d\u0027espérance,",
+        "Qui remplit l\u0027espace immense :",
+        "Jésus sauve aujourd\u0027hui!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Partout élève la voix",
+        "Jésus sauve aujourd\u0027hui!",
+        "Vaillant héraut de la croix",
+        "Jésus sauve aujourd\u0027hui!",
+        "À parler, Jésus t\u0027appelle,",
+        "Répands au loin la nouvelle,",
+        "En connais-tu de plus belle?",
+        "Jésus sauve aujourd\u0027hui!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Répète au pécheur contrit :",
+        "Jésus sauve aujourd\u0027hui!",
+        "Ceux que le mal asservit,",
+        "Jésus sauve aujourd\u0027hui !",
+        "Va jusqu\u0027à l\u0027île lointaine,",
+        "Briser du captif la chaîne,",
+        "Redire aux coeurs dans la peine :",
+        "Jésus sauve aujourd\u0027hui!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jusqu\u0027aux confins des déserts,",
+        "Jésus sauve aujourd\u0027hui!",
+        "Jusque par-delà les mers,",
+        "Jésus sauve aujourd\u0027hui!",
+        "Que d\u0027un pôle à l\u0027autre pôle",
+        "Coure la sainte Parole",
+        "Qui relève, instruit, console :",
+        "Jésus sauve aujourd\u0027hui!"
+      ]
+    }
+  ]
+}

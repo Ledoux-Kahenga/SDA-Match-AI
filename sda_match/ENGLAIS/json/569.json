@@ -1,0 +1,60 @@
+{
+  "number": "569",
+  "title": "Pass Me Not, O Gentle Savior",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pass me not, O gentle Savior,",
+        "Hear my humble cry;",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Savior, Savior, hear my humble cry;",
+        "While on others Thou art calling,",
+        "Do not pass me by."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Let me at Thy throne of mercy",
+        "Find a sweet relief,",
+        "Kneeling there in deep contrition;",
+        "Help my unbelief."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Trusting only in thy merit,",
+        "Would I seek Thy face;",
+        "Heal my wounded, broken spirit,",
+        "Save me by Thy grace."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Thou the spring of all my comfort,",
+        "More than life to me,",
+        "Whom have I on earth beside Thee?",
+        "Whom in heaven but Thee?"
+      ]
+    }
+  ]
+}

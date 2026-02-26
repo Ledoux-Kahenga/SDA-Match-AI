@@ -1,0 +1,54 @@
+{
+  "number": "449",
+  "title": "Never Part Again",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There is a land of pure delight,",
+        "Where bliss eternal reigns,",
+        "Infinite day excludes the night",
+        "And pleasures banish pain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "We\u0027re trav\u0027ling to Immanuel\u0027s land,",
+        "We soon shall hear the trumpet sound,",
+        "And soon we shall with Jesus reign,",
+        "And never, never part again.",
+        "What! Never part again? No, never part again,",
+        "What! Never part again? No, never part again,",
+        "And soon we shall with Jesus reign,",
+        "And never, never part again."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There everlasting spring abides,",
+        "And never with\u0027ring flowers,",
+        "And but a little space divides",
+        "This heav\u0027nly land from ours."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Could we but stand where Moses stood,",
+        "And view the landscape o\u0027er,",
+        "Not all this world\u0027s pretended good",
+        "Could ever charm us more."
+      ]
+    }
+  ]
+}

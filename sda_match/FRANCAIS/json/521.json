@@ -1,0 +1,58 @@
+{
+  "number": "521",
+  "title": "Mortels, voulez-vous savoir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mortels, voulez-vous savoir",
+        "Quel est mon unique espoir,",
+        "Ma sagesse et ma science,",
+        "Mon trésor, ma récompense? (bis)",
+        "C\u0027est Jésus crucifié.",
+        "C\u0027est Jésus, (ter)  crucifié."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quelle est l\u0027ancre de ma foi?",
+        "De mon coeur, quelle est la loi?",
+        "Quel est mon seul sacrifice,",
+        "Ma sainteté, ma justice? (bis)",
+        "C\u0027est Jésus crucifié.",
+        "C\u0027est Jésus, (ter)  crucifié."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De mon esprit languissant,",
+        "Qui fait cesser le tourment?",
+        "Dans la peine et la souffrance,",
+        "Qui soutient ma confiance? (bis)",
+        "C\u0027est Jésus ressucité.",
+        "C\u0027est Jésus, (ter)  ressucité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quel est celui dont la mort",
+        "Me prépare un nouveau sort?",
+        "Quel est cet Ami fidèle",
+        "Qui sans cesse à lui m\u0027appelle? (bis)",
+        "C\u0027est Jésus glorifié.",
+        "C\u0027est Jésus, (ter)  glorifié."
+      ]
+    }
+  ]
+}

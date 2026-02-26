@@ -1,0 +1,58 @@
+{
+  "number": "601",
+  "title": "Watchmen, on the Walls of Zion",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Watchmen, on the walls of Zion,",
+        "What O tell us, of the night?",
+        "Is the daystar now arising?",
+        "Will the morn soon greet our sight?",
+        "O\u0027er your vision Shine there now some rays of light?",
+        "O\u0027er your vision Shine there now some rays of light?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tell, O tell us, are the landmarks",
+        "On our voyage all passed by?",
+        "Are we nearing now the haven?",
+        "Can we e\u0027en the land descry?",
+        "Do we truly See the heavenly kingdom nigh?",
+        "Do we truly See the heavenly kingdom nigh?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Light is beaming, day is coming!",
+        "Let us sound aloud the cry;",
+        "We behold the daystar rising",
+        "Pure and bright in yonder sky!",
+        "Saints, be joyful; Your redemption draweth nigh;",
+        "Saints, be joyful; Your redemption draweth nigh."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "We have found the chart and compass,",
+        "And are sure the land is near;",
+        "Onward, onward we are hasting,",
+        "Soon the haven will appear;",
+        "Let your voices Sound aloud your holy cheer;",
+        "Let your voices Sound aloud your holy cheer."
+      ]
+    }
+  ]
+}

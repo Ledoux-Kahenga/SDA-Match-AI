@@ -1,0 +1,45 @@
+{
+  "number": "317",
+  "title": "Oh! quel repos, quand le mal...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! quel repos, quand le mal m\u0027environne,",
+        "D\u0027être conduit.",
+        "Autour de moi ton tendre amour rayonne",
+        "Quand il fait nuit.",
+        "Et pas à pas, je vais en mon chemin,",
+        "Toujours tenu par ta fidèle main."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! trop longtemps, n\u0027acceptant point de maître,",
+        "Manquant de foi,",
+        "Pauvre insensé, je ne voulais pas être",
+        "Conduit par toi.",
+        "Et l\u0027ennemi s\u0027attachait à mes pas,",
+        "Et m\u0027entraînait où je ne voulais pas."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais maintenant que tu m\u0027as fait connaître",
+        "Ton grand amour,",
+        "Je ne pourrais sans toi, bien-aimé Maître,",
+        "Vivre un seul jour.",
+        "Je t\u0027appartiens, mon coeur aime ta loi,",
+        "C\u0027est mon bonheur d\u0027être conduit par toi."
+      ]
+    }
+  ]
+}

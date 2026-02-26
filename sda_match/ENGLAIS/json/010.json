@@ -1,0 +1,51 @@
+{
+  "number": "010",
+  "title": "Come, Christians, Join to Sing ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Christians, join to sing,",
+        "Alleluia! Amen!",
+        "Loud praise to Christ our King;",
+        "Alleluia! Amen!",
+        "Let all, with heart and voice,",
+        "Before His throne rejoice;",
+        "Praise is His gracious choice:",
+        "Alleluia! Amen!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Come, lift your hearts on High;",
+        "Alleluia! Amen!",
+        "Let praises fill the sky;",
+        "Alleluia! Amen!",
+        "He is our Guide and Friend;",
+        "To us He\u0027ll condescend;",
+        "His love shall never end:",
+        "Alleluia! Amen!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Praise yet our Christ again;",
+        "Alleluia! Amen!",
+        "Life shall not end the strain;",
+        "Alleluia! Amen!",
+        "On heaven\u0027s blissful shore",
+        "His goodness we\u0027ll adore,",
+        "Singing forevermore,",
+        "Alleluia! Amen!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "number": "056",
+  "title": "Oh! que ne pouvons-nous...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! que ne pouvons-nous apprendre",
+        "Un des sublimes chants des cieux!",
+        "Oh! que ne pouvons-nous entendre",
+        "Un écho lointain des Saints Lieux!",
+        "Ces hymnes purs qu\u0027en ta présence",
+        "Chantent les anges dans ton ciel,",
+        "Un accord vibrant, tendre, intense,",
+        "Du divin cantique éternel."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mais s\u0027élevant d\u0027une humble étable,",
+        "Quel est ce chant mélodieux,",
+        "Cette musique incomparable,",
+        "Ce souffle qui descend des cieux?",
+        "D\u0027en haut la plus pure harmonie",
+        "Vient jusqu\u0027à nous dans un enfant;",
+        "C\u0027est la Parole, c\u0027est la vie,",
+        "C\u0027est l\u0027Amour, triomphant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, ton nom, à mon oreille,",
+        "Résonne comme un saint accord;",
+        "Sa musique en mon âme éveille",
+        "Comme un écho de l\u0027autre bord.",
+        "Jésus!... nom plein de l\u0027harmonie",
+        "Dont vibre le ciel, « ta maison »,",
+        "C\u0027est la parfaite symphonie,",
+        "L\u0027universel diapason."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que la note en Eden perdue,",
+        "La note qui s\u0027appelle Amour,",
+        "En toi, Jésus, redescendue,",
+        "Vibre en mon âme chaque jour!",
+        "À tous les coups que l\u0027on me donne,",
+        "Au choc du plus terrible trait,",
+        "Que cette note au loin résonne",
+        "Amour... Amour... Amour parfait."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Encore... encore... élève encore",
+        "Ton chant de saint amour, mon coeur;",
+        "Toute la nuit, jusqu\u0027à l\u0027aurore,",
+        "Chante ton Dieu, ton Dieu Sauveur.",
+        "Après l\u0027obscurité profonde",
+        "Brillera le jour éternel,",
+        "Sur toi déversant comme une onde",
+        "Le chant céleste universel."
+      ]
+    }
+  ]
+}

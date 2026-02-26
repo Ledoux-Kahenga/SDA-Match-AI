@@ -1,0 +1,61 @@
+{
+  "number": "354",
+  "title": "Le signal de la victoire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le signal de la victoire",
+        "Déjà brille aux cieux,",
+        "La couronne de gloire",
+        "Paraît à nos yeux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Je viens, combattez encore!",
+        "Dit Jésus à tous.",
+        "Oui, mon Sauveur, je t\u0027implore,",
+        "Je lutte à genoux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que l\u0027ennemi plein de rage,",
+        "Redouble ses coups,",
+        "Nous ne perdrons point courage,",
+        "Christ est avec nous ."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Suivons, amis, la bannière",
+        "Du Sauveur en croix.",
+        "Et que notre armée entière",
+        "Se range à sa voix."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Rude et longue est la mêlée;",
+        "Voici le secours!",
+        "Dans nos mains, prenons l\u0027épée",
+        "Qui vainquit toujours."
+      ]
+    }
+  ]
+}

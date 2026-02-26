@@ -1,0 +1,61 @@
+{
+  "number": "586",
+  "title": "Oh! que ta main paternelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! que ta main paternelle",
+        "Me bénisse à mon coucher.",
+        "Et que ce soit sous ton aile",
+        "Que je dorme, ô mon Berger!  (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Veuille effacer par ta grâce",
+        "Les péchés que j\u0027ai commis",
+        "Et que ton Esprit me fasse",
+        "Obéissant et soumis!  (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Fais reposer sous ta garde",
+        "Mes amis et mes parents,",
+        "Et que ton oeil les regarde,",
+        "De ton ciel petits et grands!  (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta faveur se déploie",
+        "Pour consoler l\u0027affligé;",
+        "Donne au pauvre un peu de joie",
+        "Au malade la santé!  (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur! j\u0027ai fait ma prière;",
+        "Sous ton aile je m\u0027endors,",
+        "Heureux de savoir qu\u0027un Père",
+        "Plein d\u0027amour veille au dehors.  (bis)"
+      ]
+    }
+  ]
+}

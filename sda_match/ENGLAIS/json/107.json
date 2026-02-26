@@ -1,0 +1,61 @@
+{
+  "number": "107",
+  "title": "God Moves in a Mysterious Way",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "God moves in a mysterious way",
+        "His wonders to perform;",
+        "He plants His footsteps in the sea,",
+        "And rides upon the storm."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ye fearful saints, fresh courage take;",
+        "The clouds ye so much dread",
+        "Are big with mercy, and shall break",
+        "In blessings on your head."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Judge not the Lord by feeble sense,",
+        "But trust Him for His grace;",
+        "Behind a frowning providence",
+        "He hides a smiling face."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "His purposes will ripen fast,",
+        "Unfolding every hour;",
+        "The bud may have a bitter taste,",
+        "But sweet will be the flower."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Blind unbelief is sure to err,",
+        "And scan His work in vain;",
+        "God is His own interpreter,",
+        "And He will make it plain."
+      ]
+    }
+  ]
+}

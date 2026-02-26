@@ -1,0 +1,50 @@
+{
+  "number": "153",
+  "title": "Que nos chants et nos prières",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Que nos chants et nos prières",
+        "Montent vers le Dieu Sauveur;",
+        "Tous, en lui, nous sommes frères;",
+        "Louons-le d\u0027un même coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous avons le même Père,",
+        "Un seul Maître : Jésus-Christ.",
+        "Dans la foi qui nous éclaire,",
+        "Nous vivons du même Esprit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "La même espérance sainte",
+        "Nous soutient dans nos combats;",
+        "Nous sentons la même étreinte",
+        "De l\u0027amour qui ne meurt pas."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Cet amour, oh! qu\u0027il grandisse,",
+        "Qu\u0027il inspire nos efforts,",
+        "Et qu\u0027en Christ Il nous unisse,",
+        "Nous rendant joyeux et forts!"
+      ]
+    }
+  ]
+}

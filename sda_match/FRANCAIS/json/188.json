@@ -1,0 +1,61 @@
+{
+  "number": "188",
+  "title": "Seigneur! du sein de la poussière...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur! du sein de la poussière,",
+        "Mon âme crie à toi.",
+        "Descends, ô Dieu! dans ma prière;",
+        "Que je te sente en moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne veux plus l\u0027ombre qui passe,",
+        "L\u0027image qui pâlit;",
+        "Mais la substance de ta grâce,",
+        "Toi-même, ton Esprit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est assez et trop se répandre",
+        "En long et vague espoir;",
+        "Je veux te parler et t\u0027entendre,",
+        "Te toucher et te voir."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux brûler, mais de ta flamme,",
+        "Luire, mais de ton jour,",
+        "De ton âme animer mon âme,",
+        "Aimer de ton amour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Voilà le seul bien que j\u0027envie,",
+        "Que j\u0027implore, ô mon roi!",
+        "Ne plus vivre que de ta vie,",
+        "Que par toi, que pour toi."
+      ]
+    }
+  ]
+}

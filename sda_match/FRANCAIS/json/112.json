@@ -1,0 +1,62 @@
+{
+  "number": "112",
+  "title": "Du ciel bientôt, Jésus va revenir",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Du ciel bientôt, Jésus va revenir!",
+        "Si c\u0027était aujourd\u0027hui!",
+        "Tous, radieux, nous le verrons venir!",
+        "Si c\u0027était aujourd\u0027hui!",
+        "Alors tous les saints à sa vue,",
+        "Ses enfants sûrs de sa venue,",
+        "Iront avec Lui sur la nue,",
+        "Si c\u0027était aujourd\u0027hui!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Gloire! Gloire! Jésus revient bientôt!...",
+        "Gloire! Gloire! Nous le couronnerons!...",
+        "Gloire! Gloire! Et nous l\u0027adorerons!",
+        "Gloire! Gloire! Jésus revient bientôt!..."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans ce beau ciel, le mal ne sera plus!",
+        "Si c\u0027était aujourd\u0027hui!",
+        "Plus de douleur... le regard de Jésus!",
+        "Si c\u0027était aujourd\u0027hui!",
+        "Notre âme après ce jour soupire...",
+        "Mais déjà la nuit se retire,",
+        "Le grand matin va bientôt luire!",
+        "Si c\u0027était aujourd\u0027hui!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Que Jésus trouve en nous des coeurs droits,",
+        "S\u0027il revient aujourd\u0027hui!",
+        "Veillant, priant, dociles à sa voix,",
+        "S\u0027il revient aujourd\u0027hui !",
+        "Avons-nous tous cette assurance",
+        "D\u0027être enlevés en sa présence,",
+        "Dans le séjour de sa puissance,",
+        "S\u0027il revient aujourd\u0027hui?"
+      ]
+    }
+  ]
+}

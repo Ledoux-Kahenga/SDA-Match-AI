@@ -1,0 +1,50 @@
+{
+  "number": "575",
+  "title": "Pour le Seigneur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour le Seigneur, que peux-tu faire,",
+        "Petite main, petite main?",
+        "Je puis soulager la misère",
+        "Avec du pain, avec du pain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour Jésus, que saurais-tu dire,",
+        "Bouche d\u0027enfant, bouche d\u0027enfant?",
+        "Je puis chanter, parfois sourire,",
+        "Prier souvent, prier souvent!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et que ferez-vous pour sa gloire,",
+        "Petits yeux bleus, petits yeux bleus?",
+        "Nous lirons sa touchante histoire,",
+        "Très sérieux, très sérieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô coeur d\u0027enfant, que veux-tu faire,",
+        "Pour le Seigneur, pour le Seigneur?",
+        "Je veux aimer mon divin Frère",
+        "Avec ardeur, avec ardeur!"
+      ]
+    }
+  ]
+}

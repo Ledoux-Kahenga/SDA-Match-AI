@@ -1,0 +1,36 @@
+{
+  "number": "127",
+  "title": "Infant Holy, Infant Lowly",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Infant holy, Infant lowly,",
+        "For His bed a cattle stall;",
+        "Oxen lowing, little knowing",
+        "Christ the babe is Lord of all;",
+        "Swift are winging angels singing,",
+        "Noels ringing, tidings bringing,",
+        "Christ the babe is Lord of all,",
+        "Christ the babe is Lord of all."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Flocks were sleeping, shepherds keeping",
+        "Vigil till the morning new;",
+        "Saw the glory, heard the story,",
+        "Tidings of the gospel true;",
+        "Thus rejoicing, free from sorrow,",
+        "Praising voicing greet the morrow,",
+        "Christ the babe was born for you,",
+        "Christ the babe was born for you."
+      ]
+    }
+  ]
+}

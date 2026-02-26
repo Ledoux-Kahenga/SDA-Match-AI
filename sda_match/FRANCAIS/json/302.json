@@ -1,0 +1,32 @@
+{
+  "number": "302",
+  "title": "Le Dieu saint",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le Dieu saint tiendra parole,",
+        "Il fera ce qu\u0027il a dit.",
+        "C\u0027est en Jésus qu\u0027il console,",
+        "Qu\u0027il rachète et qu\u0027il bénit.",
+        "Viens, pécheur, réjouis-toi,",
+        "Et sois sauvé par la foi. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le péché qui perd ton âme",
+        "En Jésus t\u0027est pardonné;",
+        "Le salut qu\u0027elle réclame,",
+        "En Jésus-Christ t\u0027est donné.",
+        "Viens, pécheur, réjouis-toi,",
+        "Et sois sauvé par la foi. (bis)"
+      ]
+    }
+  ]
+}

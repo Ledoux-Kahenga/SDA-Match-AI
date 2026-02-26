@@ -1,0 +1,72 @@
+{
+  "number": "433",
+  "title": "Ô toi qui t\u0027es donné",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô toi qui t\u0027es donné le nom sacré de Père,",
+        "Toi qui de la famille as formé les doux noeuds,",
+        "Toi dont le divin Fils s\u0027appelle Époux et Frère,",
+        "Pour ceux que nous aimons veuille exaucer nos voeux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Bénis le cher foyer, abri de nos tendresses;",
+        "Sois-en l\u0027hôte et l\u0027ami, sois-en le protecteur;",
+        "Préserve-le du mal, source de nos tristesses,",
+        "Et que nous soyons riches du vrai bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Fais que tous nos enfants, élévés dans ta crainte,",
+        "Guidés par notre exemple, et par toi soutenus,",
+        "Respectent le devoir, observent ta loi sainte,",
+        "Et marchent avec nous sur les pas de Jésus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Nous les plaçons, Seigneur, à l\u0027ombre de tes ailes :",
+        "Qu\u0027ils soient humbles et purs, et qu\u0027ils gardent la foi;",
+        "À te prier pour eux que nous soyons fidèles;",
+        "Que pour les aimer bien, nous les aimions en toi!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sur l\u0027enfant loin de nous daigne veiller sans cesse!",
+        "Que de dangers pour lui redoute notre coeur!...",
+        "Ô Dieu, sois son rempart, protège sa faiblesse;",
+        "Du monde et du péché rends-le toujours vainqueur!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Si l\u0027absence ou la mort ici-bas nous sépare,",
+        "Qu\u0027avec nos bien-aimés, nous soyons réunis",
+        "Au céleste banquet que Jésus nous prépare,",
+        "Quand l\u0027heure sonnera des bonheurs infinis!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "159",
+  "title": "The Old Rugged Cross",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "On a hill far away stood an old rugged cross,",
+        "The emblem of suffering and shame;",
+        "And I love that old cross where the dearest and best",
+        "For a world of lost sinners was slain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "So I\u0027ll cherish the old rugged cross,",
+        "Till my trophies at last I lay down;",
+        "I will cling to the old rugged cross,",
+        "And exchange it some day for a crown."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O that old rugged cross, so despised by the world,",
+        "Has a wondrous attraction for me;",
+        "For the dear Lamb of God left His glory above",
+        "To bear it to dark Calvary."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To that old rugged cross I will ever be true,",
+        "It\u0027s shame and reproach gladly bear;",
+        "Till He calls me some day to my home far away,",
+        "Where His glory forever I\u0027ll share."
+      ]
+    }
+  ]
+}

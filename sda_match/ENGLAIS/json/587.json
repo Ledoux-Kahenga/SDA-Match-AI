@@ -1,0 +1,50 @@
+{
+  "number": "587",
+  "title": "In Christ There Is No East nor West",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "In Christ there is no east nor west,",
+        "In Him no south or north;",
+        "But one great fellowship of love",
+        "Throughout the whole wide earth."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In Him shall true heart everywhere",
+        "Their high communion find;",
+        "His service is the golden cord",
+        "Close binding all mankind."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Join hands, then, brothers of the faith,",
+        "Whate\u0027er your race may be.",
+        "Who serves my Father as a son",
+        "Is surely kin to me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "In Christ now meet both east and west,",
+        "In Him meet south and north;",
+        "All Christly souls are one in Him",
+        "Throughout the whole wide earth."
+      ]
+    }
+  ]
+}

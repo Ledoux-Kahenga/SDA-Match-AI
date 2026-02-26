@@ -1,0 +1,42 @@
+{
+  "number": "516",
+  "title": "Quand sur ma tête...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand sur ma tête un voile épais",
+        "Me cache ta face, ô Seigneur!",
+        "Quand l\u0027ennemi trouble ma paix,",
+        "Je tremble et dis dans ma douleur :",
+        "Ma confiance est au Dieu fort. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Puis, quand l\u0027obscurité grandit,",
+        "Que pas un rayon de soleil",
+        "Ne m\u0027éclaire ou ne me sourit,",
+        "Je tremble et dis à mon réveil :",
+        "Ma confiance est au Dieu fort. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et de son trône Dieu répond :",
+        "«Dépose sur moi tes soucis,",
+        "Car je te connais par ton nom.»",
+        "Alors tout mon ciel s\u0027éclaircit,",
+        "Et ma louange est au Dieu fort. (bis)"
+      ]
+    }
+  ]
+}

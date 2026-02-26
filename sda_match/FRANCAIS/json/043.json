@@ -1,0 +1,72 @@
+{
+  "number": "043",
+  "title": "Je veux chanter...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux chanter l\u0027amour puissant",
+        "Qui sauve et qui délivre,",
+        "Qui remplit mon coeur maintenant",
+        "De joie et me fait vivre."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Je veux chanter,",
+        "Chanter de tout mon coeur",
+        "L\u0027amour de Dieu,",
+        "L\u0027amour de mon Sauveur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux chanter l\u0027amour vainqueur,",
+        "Qui, malgré ma faiblesse,",
+        "Peut me donner, à moi, pécheur,",
+        "La victoire sans cesse."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux chanter le tendre amour,",
+        "Qui dans les jours de peine",
+        "Rends le poids du chagrin moins lourd,",
+        "Console et rassérène."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux chanter l'amour de Dieu,",
+        "Qui toujours sur moi veille,",
+        "Qui garde en tout temps, en tout lieu,",
+        "Et jamais ne sommeille."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux chanter le grand amour,",
+        "Immuable et fidèle,",
+        "Qui me conduit de jour en jour,",
+        "Vers la vie éternelle."
+      ]
+    }
+  ]
+}

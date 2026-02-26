@@ -1,0 +1,45 @@
+{
+  "number": "067",
+  "title": "Je t\u0027ai suivi sur le calvaire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je t\u0027ai suivi sur le calvaire,",
+        "Agneau de Dieu, meurtri pour moi;",
+        "Dans tes douleurs, tu fus mon frère,",
+        "Par tes douleurs, je suis à toi.",
+        "Ton amour, mieux que ton courroux,",
+        "Me fait tomber à tes genoux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux rester sur le calvaire,",
+        "Ô Rédempteur, mon divin Roi!",
+        "J\u0027y suis courbé sous ma misère,",
+        "Mais ton pardon descend sur moi.",
+        "C\u0027est toi qui m\u0027as rouvert les cieux,",
+        "Et par ta croix, je suis heureux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je t\u0027adore sur le calvaire,",
+        "Jésus, qui t\u0027es donné pour moi,",
+        "Et, prosterné dans la poussière,",
+        "Moi-même je me donne à toi.",
+        "Par tout ton peuple racheté",
+        "Que ton saint nom soit exalté!"
+      ]
+    }
+  ]
+}

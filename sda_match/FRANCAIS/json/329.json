@@ -1,0 +1,61 @@
+{
+  "number": "329",
+  "title": "Ah! que je ne sois pas...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! que je ne sois pas le sarment inutile,",
+        "Qui, retranché du cep, lentement va sécher,",
+        "Mais que je sois, ô Dieu, comme un rameau fertile",
+        "Que du tronc vigoureux, rien ne peut arracher!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Demeure en moi, Jésus, et qu\u0027en toi je demeure,",
+        "Trouvant dans ton amour le plus fort des liens,",
+        "Portant beaucoup de fruits, chaque jour, à chaque heure,",
+        "Et renonçant à tout, pour jouir des vrais biens."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Celui qui croit en toi, ta bouche le déclare,",
+        "Accomplira, Seigneur, les oeuvres que tu fis,",
+        "Je crois... et d\u0027où vient donc que mon âme s\u0027égare",
+        "Si loin du droit sentier que toujours tu suivis?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Hélas! c\u0027est que souvent je tourne vers le monde",
+        "Des yeux qui ne devraient s\u0027arrêter que sur toi!",
+        "Ne me retranche pas... non, Seigneur, mais émonde,",
+        "Pour que j\u0027apprenne mieux à pratiquer ta loi."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Toutefois, que jamais mon coeur ne se confie",
+        "En mes pas chancelants, pour arriver au but.",
+        "Tu donnas pour les tiens, divin Jésus, ta vie,",
+        "Et c\u0027est mon seul espoir de paix et de salut."
+      ]
+    }
+  ]
+}

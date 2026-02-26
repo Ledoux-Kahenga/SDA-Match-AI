@@ -1,0 +1,20 @@
+{
+  "number": "664",
+  "title": "Sevenfold Amen",
+  "verses": [
+    {
+      "order": 0,
+      "number": "",
+      "isChorus": false,
+      "stanzas": [
+        "A-men,",
+        "A-men,",
+        "A---men,",
+        "A-----men,",
+        "A-----men,",
+        "A-----men,",
+        "A-men."
+      ]
+    }
+  ]
+}

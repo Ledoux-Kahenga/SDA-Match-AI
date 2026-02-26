@@ -1,0 +1,39 @@
+{
+  "number": "065",
+  "title": "Ô fils de Dieu",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô fils de Dieu! tu te laissas meurtrir,",
+        "Pour nos péchés, toi le Maitre du monde!",
+        "Ô tendre amour! ô charité profonde!",
+        "Pour nous sauver, Jésus, tu vins mourir. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À l\u0027heure sombre, notre iniquité",
+        "Te fit souffrir les plus cruelles peines,",
+        "Ta mort brisa nos liens et nos chaines,",
+        "Et nous acquit grâce et félicité. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Amen! Seigneur! Amen, puissance, honneur!",
+        "À toi, Jésus, gloire, sagesse, empire!",
+        "Puissent nos coeurs, sans se lasser, te dire :",
+        "Béni sois-tu, tout-puissant Rédempteur! (bis)"
+      ]
+    }
+  ]
+}

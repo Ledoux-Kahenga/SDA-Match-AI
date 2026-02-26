@@ -1,0 +1,50 @@
+{
+  "number": "273",
+  "title": "Lord, I Have Made Thy Word My Choice",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I have made Thy word my choice,",
+        "My lasting heritage;",
+        "There shall my noblest powers rejoice,",
+        "My warmest thoughts engage."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I\u0027ll read the histories of Thy love,",
+        "And keep Thy laws in sight;",
+        "While through Thy promises I rove,",
+        "With ever fresh delight."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In this broad land of wealth unknown,",
+        "Where springs of life arise,",
+        "Seeds of immortal bliss are sown,",
+        "And hidden glory lies."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "The best relief that mourners have,",
+        "It makes our sorrows blest;",
+        "Our fairest hope beyond the grave,",
+        "And our eternal rest."
+      ]
+    }
+  ]
+}

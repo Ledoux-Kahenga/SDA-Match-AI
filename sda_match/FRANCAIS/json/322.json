@@ -1,0 +1,61 @@
+{
+  "number": "322",
+  "title": "Seul refuge de mon âme",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seul refuge de mon âme",
+        "Je veux m\u0027appuyer sur toi;",
+        "La paix que mon coeur réclame",
+        "Est à tes pieds, divin Roi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jésus, Sauveur, que je t\u0027aime,",
+        "O toi qui mourus pour moi,",
+        "Et qui veux, dans le ciel même,",
+        "Qu\u0027un jour je règne avec toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sur ta croix, victime sainte,",
+        "Mon péché fut expié.",
+        "Plus d\u0027angoisse, plus de crainte :",
+        "Ton sang m\u0027a purifié."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il n\u0027est aucune autre chose",
+        "Qui puisse apaiser mon coeur;",
+        "En toi seul je me repose,",
+        "En toi, mon puissant Sauveur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À toi, Jésus, j\u0027abandonne",
+        "Mon coeur, mon âme et mes jours!",
+        "Qu\u0027en moi ton amour rayonne,",
+        "Je veux te servir toujours."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "231",
+  "title": "Tu m\u0027appelles, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027appelles, Seigneur, à venir à ta table",
+        "Où tu veux me nourrir du céleste aliment;",
+        "Ta mort, divin Jésus, ta mort pour moi coupable,",
+        "Donne à mon coeur chargé le vrai soulagement."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne t\u0027apporte rien que ma grande misère",
+        "Mon orgueil, mon néant, mes péchés odieux;",
+        "Mais tu mourus pour moi sur la croix du Calvaire,",
+        "Et tu m\u0027as racheté par ton sang précieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je dépose à tes pieds le fardeau qui m\u0027oppresse",
+        "Je n\u0027attends que de toi le pardon et la paix;",
+        "Délivre-moi, Jésus, de ma grande détresse,",
+        "Éloigne de mon coeur mes péchés à jamais."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "En ton sang qui coula pour la rançon du monde,",
+        "Je mets tout mon espoir de salut, de bonheur;",
+        "Qu\u0027il lave de mon coeur la tache si profonde,",
+        "Qu\u0027il le rende aussi pur que le tien, ô Seigneur!"
+      ]
+    }
+  ]
+}

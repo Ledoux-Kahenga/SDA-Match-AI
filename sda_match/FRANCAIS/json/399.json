@@ -1,0 +1,61 @@
+{
+  "number": "399",
+  "title": "Je connais un pays...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je connais un pays par-delà le ciel bleu,",
+        "Où tous les bienheureux seront auprès de Dieu,",
+        "Dans le repos parfait, le séjour ravissant;",
+        "Là, plus de deuil cruel, de douleur, de tourment."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Dans la maison là-haut,",
+        "Où je serai bientôt,",
+        "Rien ne troublera plus",
+        "Le bonheur des élus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je connais un palais dans la sainte cité,",
+        "Plein de charme ineffable et de félicité,",
+        "Où Jésus est entré depuis longtemps déjà,",
+        "Et dans ses doux parvis, mon Dieu m\u0027introduira."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je connais un rivage où l\u0027ouragan n\u0027est plus",
+        "Où tout est pleine paix, car le port, c\u0027est Jésus;",
+        "Aucun flot menaçant n\u0027atteint le racheté,",
+        "Dans le céleste abri, loin du monde agité."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je connais un cantique entonné dans les cieux,",
+        "C\u0027est le chant de l\u0027Agneau qui retentit joyeux;",
+        "Ô sublime harmonie, ô glorieux transport,",
+        "Bientôt je l\u0027entendrai, qu\u0027il est heureux, mon sort!"
+      ]
+    }
+  ]
+}

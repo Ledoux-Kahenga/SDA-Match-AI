@@ -1,0 +1,77 @@
+{
+  "number": "213",
+  "title": "Cloches, sonnez l\u0027Évangile",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Cloches, sonnez l\u0027Évangile,",
+        "Retentissez en tous lieux;",
+        "Qu\u0027à la campagne, à la ville,",
+        "On entende un chant joyeux :",
+        "Dieu, jadis, aima le monde,",
+        "Livra son Fils à la mort;",
+        "Que la terre au ciel réponde",
+        "En acclamant le Dieu fort !"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Paix!  Salut!  En Jésus,",
+        "Cloches, résonnez encor;",
+        "Paix!  Salut!  En Jésus,",
+        "Recevons tous ce trésor."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Annoncez, cloches célestes :",
+        "La naissance d\u0027un Sauveur",
+        "Dont les bontés manifestes",
+        "S\u0027étendent à tout pécheur;",
+        "Répandez dans tout le monde",
+        "La nouvelle du pardon.",
+        "Que le ciel, la terre et l\u0027onde",
+        "Répètent à l\u0027unisson :"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sonnez, de l\u0027heure suprême,",
+        "Et la honte et le mépris",
+        "Quand le Fils de Dieu lui-même",
+        "Du salut paya le prix.",
+        "Éclatez en cris de joie,",
+        "Louez le Triomphateur!",
+        "La tombe a lâché sa proie,",
+        "Sur la mort, Christ est vainqueur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Votre voix, cloches fidèles,",
+        "Va, parcourant l\u0027univers",
+        "Supplier tous les rebelles,",
+        "Qui gémissent dans les fers,",
+        "De chercher la délivrance,",
+        "Le pardon, la liberté",
+        "En Christ, leur seule espérance,",
+        "Pour le temps, l\u0027éternité."
+      ]
+    }
+  ]
+}

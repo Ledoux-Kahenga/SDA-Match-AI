@@ -1,0 +1,66 @@
+{
+  "number": "494",
+  "title": "Jésus, doux Maître",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, doux Maître,",
+        "Règne sur moi,",
+        "Soumets mon être,",
+        "Sois-en le Roi;",
+        "Je suis l\u0027argile,",
+        "Toi le potier,",
+        "Rends-moi docile,",
+        "Ton prisonnier."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, lumière,",
+        "Pénètre en moi,",
+        "Éprouve, éclaire",
+        "Ma faible foi;",
+        "Plus blanc que neige",
+        "Rends-moi Seigneur,",
+        "Et de tout piège",
+        "Garde mon coeur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus, source",
+        "De guérison,",
+        "Sois, dans ma course,",
+        "Santé, pardon;",
+        "Par ta puissance,",
+        "Viens, soutiens-moi;",
+        "Par ta présence,",
+        "Révèle-toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je m\u0027abandonne,",
+        "Jésus à toi,",
+        "Détruis, pardonne",
+        "Tout mal en moi;",
+        "Remplis mon âme",
+        "De ton Esprit,",
+        "Et qu\u0027il m\u0027enflamme",
+        "Et jour et nuit!"
+      ]
+    }
+  ]
+}

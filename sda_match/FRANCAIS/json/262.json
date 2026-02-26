@@ -1,0 +1,57 @@
+{
+  "number": "262",
+  "title": "À ton appel, sur les flots",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À ton appel, sur les flots.",
+        "Seigneur, je mavance;",
+        "Calme sur les grandes eaux,",
+        "Jaurais confiance...",
+        "Mais le vent devient plus fort,",
+        "Devant moi je vois la mort...",
+        "Ah! sauve-moi.",
+        "Seigneur, je crie à toi!",
+        "Ah! sauve-moi.",
+        "Seigneur, je crie à toi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Non, mon enfant, ne crains pas;",
+        "Je vois ta détresse,",
+        "Je veille sur tous tes pas,",
+        "Je sais ta faiblesse;",
+        "Et les vents peuvent souffler",
+        "Et les flots se soulever,",
+        "Moi, ton Sauveur,",
+        "Je suis plus que vainqueur.",
+        "Moi, ton Sauveur,",
+        "Je suis plus que vainqueur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cest moi qui commande au vent,",
+        "À londe écumante,",
+        "Ne crains point, crois seulement,",
+        "Âme chancelante.",
+        "Qui sattend à mon secours",
+        "Pourra demeurer toujours",
+        "Plus que vainqueur.",
+        "Oh! crois à ton Sauveur!",
+        "Plus que vainqueur.",
+        "Oh! crois à ton Sauveur!"
+      ]
+    }
+  ]
+}

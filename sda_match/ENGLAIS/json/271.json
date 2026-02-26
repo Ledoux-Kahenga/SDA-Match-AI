@@ -1,0 +1,50 @@
+{
+  "number": "271",
+  "title": "Break Thou the Bread of Life",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Break Thou the bread of life, dear Lord, to me,",
+        "As Thou didst break the loaves beside the sea;",
+        "Beyond the sacred page I seek Thee, Lord;",
+        "My spirit pants for Thee, O Living Word!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Bless Thou the truth, dear Lord, to me, to me,",
+        "As Thou didst bless the bread by Galilee;",
+        "Then shall all bondage cease, all fetters fall;",
+        "And I shall find my peace, my all in all."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thou art the bread of life, O Lord, to me;",
+        "Thy holy Word the truth That saveth me;",
+        "Give me to eat and live With Thee above;",
+        "Teach me to love Thy truth, For Thou art love."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Spirit and life are they, Words Thou dost speak;",
+        "I hasten to obey, But I am weak;",
+        "Thou art my only help, Thou art my life;",
+        "Heeding Thy holy Word I win the strife."
+      ]
+    }
+  ]
+}

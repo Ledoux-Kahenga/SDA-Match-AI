@@ -1,0 +1,58 @@
+{
+  "number": "085",
+  "title": "Eternal Father Strong to Save",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Eternal Father, strong to save,",
+        "Whose arm doth bind the restless wave,",
+        "Who bidd\u0027st the mighty ocean deep",
+        "Its own appointed limits keep;",
+        "O hear us when we cry to Thee",
+        "For those in peril on the sea."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O Saviour, whose almighty word",
+        "The winds and waves submissive heard,",
+        "Who walkedst on the foaming deep,",
+        "And calm amid its rage didst sleep;",
+        "O hear us when we cry to Thee",
+        "For those in peril on the sea."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Sacred Spirit, who didst brood",
+        "Upon the chaos dark and rude,",
+        "Who badd\u0027st its angry tumult cease,",
+        "And gavest light and life and peace;",
+        "O hear us when we cry to Thee",
+        "For those in peril on the sea."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O Trinity of love and power,",
+        "Our brethren shield in danger\u0027s hour;",
+        "From rock and tempest, fire and foe,",
+        "Protect them wheresoe\u0027er they go;",
+        "And ever let there rise to Thee",
+        "Glad hymns of praise from land and sea."
+      ]
+    }
+  ]
+}

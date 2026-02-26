@@ -1,0 +1,50 @@
+{
+  "number": "578",
+  "title": "Seigneur que faut-il que je fasse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur que faut-il que je fasse",
+        "Pour obtenir ton grand pardon?",
+        "Enfant, je t\u0027ai sauvé par grâce,",
+        "Prends mon salut, car c\u0027est un don!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, que faut-il que je fasse",
+        "Lorsque survient le tentateur?",
+        "Cherche un refuge dans ma grâce,",
+        "Je te rendrai plus que vainqueur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, que faut-il que je fasse?",
+        "Mon coeur a soif de pureté!...",
+        "Ah! crois au pouvoir de ma grâce,",
+        "Pour posséder ma sainteté!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, que faut-il que je fasse",
+        "Pour vivre et grandir dans la foi?",
+        "Apprends, enfant, que tout est grâce,",
+        "Que c\u0027est moi qui dois vivre en toi!"
+      ]
+    }
+  ]
+}

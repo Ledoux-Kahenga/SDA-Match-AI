@@ -1,0 +1,50 @@
+{
+  "number": "169",
+  "title": "Joyeusement, nous saluons...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Joyeusement, nous saluons",
+        "Le saint jour du Seigneur,",
+        "Avec bonheur nous adorons",
+        "Dieu notre Rédempteur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans ta maison tous rassemblés,",
+        "Nous t\u0027offrons notre coeur;",
+        "Reçois nos hommages sacrés,",
+        "Ô notre Dieu Sauveur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Avec ton Église ici-bas,",
+        "Tous guidés par l\u0027Esprit,",
+        "Nous prendrons part aux saints combats",
+        "Du Seigneur Jésus-Christ."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Salut, ô jour saint et béni!",
+        "Donné par le Seigneur",
+        "Où tout son peuple réuni",
+        "Le loue avec ferveur."
+      ]
+    }
+  ]
+}

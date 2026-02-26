@@ -1,0 +1,61 @@
+{
+  "number": "372",
+  "title": "Invoque-moi!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Invoque-moi du sein de la détresse :",
+        "« Mon bras puissant te sauvera. »",
+        "C\u0027est Dieu qui parle,",
+        "Oh! crois en sa promesse.",
+        "Bientôt ta voix l\u0027exaltera.",
+        "C\u0027est Dieu qui parle,",
+        "Oh! crois en sa promesse.",
+        "Bientôt ta voix l\u0027exaltera."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si tout est sombre,",
+        "Oh! ne perds pas courage,",
+        "Ne doute pas du Dieu vivant.",
+        "Même au milieu des fureurs de l\u0027orage,",
+        "Demeure en paix, crois seulement.",
+        "Même au milieu des fureurs de l\u0027orage,",
+        "Demeure en paix, crois seulement."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais n\u0027attends pas que le mal te domine,",
+        "Que l\u0027ennemi soit dans ton coeur.",
+        "Elle est à toi, la puissance divine :",
+        "Saisis-la donc et sois vainqueur.",
+        "Elle est à toi, la puissance divine :",
+        "Saisis-la donc et sois vainqueur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jamais, jamais, Dieu qui fit la promesse",
+        "Ne manquera de l\u0027accomplir.",
+        "Que son enfant, sauvé de la détresse,",
+        "Ne manque pas de le bénir!",
+        "Que son enfant, sauvé de la détresse,",
+        "Ne manque pas de le bénir!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "334",
+  "title": "C\u0027est mon joyeux service...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est mon joyeux service",
+        "D\u0027offrir à Jésus-Christ,",
+        "En vivant sacrifice,",
+        "Mon corps et mon esprit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Accepte mon offrande,",
+        "Bien-aimé Fils de Dieu!",
+        "Et que sur moi descende",
+        "La flamme du saint lieu!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027abandonne ma vie,",
+        "Sans regret ni frayeur,",
+        "À ta grâce infinie,",
+        "Ô mon libérateur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027un feu nouveau s\u0027allume",
+        "Par ton amour en moi,",
+        "Et dans mon coeur consume",
+        "Ce qui n\u0027est pas à toi!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, Jésus! Sois mon Maître :",
+        "Par ton sang racheté,",
+        "À toi seul je veux être",
+        "Et pour l\u0027éternité."
+      ]
+    }
+  ]
+}

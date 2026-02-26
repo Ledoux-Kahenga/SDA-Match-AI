@@ -1,0 +1,50 @@
+{
+  "number": "123",
+  "title": "Descends, Esprit du Dieu vivant...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Descends, Esprit du Dieu vivant",
+        "Sur notre pauvre race.",
+        "Qui s\u0027est perdue en poursuivant",
+        "L\u0027illusion qui passe!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Donne-nous des langues de feu,",
+        "La voix surnaturelle",
+        "Qui ramène les coeurs à Dieu",
+        "Par la bonne nouvelle!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De nos ténèbres, fais le jour,",
+        "Du chaos, l\u0027harmonie;",
+        "Chasse la haine par l\u0027amour,",
+        "Et la mort par la vie!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Au-dessus des peuples divers,",
+        "Que la croix resplendisse;",
+        "Au nom du Christ, dans l\u0027univers,",
+        "Que tout genou fléchisse!"
+      ]
+    }
+  ]
+}

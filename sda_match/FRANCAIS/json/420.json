@@ -1,0 +1,66 @@
+{
+  "number": "420",
+  "title": "Déjà l\u0027étoile s\u0027allume aux cieux",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Déjà l\u0027étoile",
+        "S\u0027allume aux cieux",
+        "Et la nuit voile",
+        "Tout à mes yeux.",
+        "Mais, tendre Père,",
+        "Quand tout s\u0027endort,",
+        "Dans ta lumière",
+        "Je suis encor."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Cette journée",
+        "Qui déjà meurt,",
+        "Je l\u0027ai donnée",
+        "A toi, Seigneur.",
+        "J\u0027ai pris sans crainte,",
+        "Serrant ta main,",
+        "De ta loi sainte",
+        "L\u0027étroit chemin."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sonde mes voies",
+        "Et mon amour,",
+        "Mes pleurs, mes joies",
+        "Pendant ce jour,",
+        "Et purifie,",
+        "Sauveur puissant,",
+        "Toute ma vie",
+        "Avec ton sang."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jusqu\u0027à l\u0027aurore",
+        "Du jour qui vient,",
+        "Oh! sois encore",
+        "Mon sûr gardien.",
+        "Et jusqu\u0027à l\u0027heure",
+        "De mon départ,",
+        "Jésus, demeure",
+        "Mon seul rempart!"
+      ]
+    }
+  ]
+}

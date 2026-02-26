@@ -1,0 +1,72 @@
+{
+  "number": "250",
+  "title": "O for a Thousand Tongues to Sing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O for a thousand tongues to sing",
+        "My great Redeemer\u0027s praise,",
+        "The glories of my God and King,",
+        "The triumphs of His grace!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My gracious Master and my God,",
+        "Assist me to proclaim,",
+        "To spread through all the earth abroad",
+        "The honors of Thy name."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus! the name that charms our fears,",
+        "That bids our sorrows cease;",
+        "\u0027Tis music in the sinner\u0027s ears,",
+        "\u0027Tis life, and health, and peace."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "He breaks the power of canceled sin,",
+        "He sets the prisoner free;",
+        "His blood can make the foulest clean;",
+        "His blood availed for me."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "He speaks, and listening to His voice,",
+        "New life the dead receive;",
+        "The mournful, broken hearts rejoice,",
+        "The humble poor believe."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Hear him, ye deaf; His praise, ye dumb,",
+        "Your loosened tongues employ;",
+        "Ye blind, behold your savior come,",
+        "And leap, ye lame, for joy."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "683",
+  "title": "Jesus, Stand Among Us",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, stand among us",
+        "In Thy risen power;",
+        "Let this time of worship",
+        "Be a hallowed hour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Breathe the Holy Spirit",
+        "Into every heart;",
+        "Bid the fears and sorrows",
+        "From each soul depart."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thus with quickened footsteps",
+        "We pursue our way,",
+        "Watching for the dawning",
+        "Of eternal day."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": "445",
+  "title": "C\u0027est l\u0027heure, amis...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est l\u0027heure, amis et frères,",
+        "C\u0027est l\u0027heure des adieux...",
+        "Croyez que nos prières",
+        "Vous suivent en tous lieux.",
+        "Nos coeurs laissent éclore",
+        "Ce voeu d\u0027un doux espoir :",
+        "Nous nous verrons encore :",
+        "Au revoir! au revoir! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La terre est tout entière",
+        "Aux mains du Dieu d\u0027amour;",
+        "Sur vous, comme un bon père,",
+        "Il veillera toujours.",
+        "La foi qu\u0027il nous inspire",
+        "Nourrit en nous l\u0027espoir",
+        "Qui nous permet de dire :",
+        "Au revoir! au revoir! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si même le voyage",
+        "Soudain est arrêté,",
+        "Nous avons en partage",
+        "Le ciel, l\u0027éternité.",
+        "Qu\u0027on vive ou que l\u0027on meure,",
+        "Toujours un saint espoir",
+        "Dans les âmes demeure!",
+        "Au revoir! au revoir! (bis)"
+      ]
+    }
+  ]
+}

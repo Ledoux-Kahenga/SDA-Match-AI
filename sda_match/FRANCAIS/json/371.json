@@ -1,0 +1,51 @@
+{
+  "number": "371",
+  "title": "Il est une source",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il est une source abondante,",
+        "Toujours ouverte au pèlerin;",
+        "Son eau limpide et jaillissante",
+        "Est le remède souverain.",
+        "Ses bords sont d\u0027un accès facile,",
+        "Un enfant même y pout puiser;",
+        "Son onde rend toujours fertile",
+        "Le sol qu\u0027elle viont arroser."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De cette source bienfaisante,",
+        "De son flot pur, vivifiant,",
+        "S\u0027élève une voix consolante,",
+        "Parlant d\u0027amour à tout passant.",
+        "Ô flot sanglant, source bénie!",
+        "Seule richesse du pécheur,",
+        "Tu lui donnes paix, joie et vie,",
+        "Le ciel et l\u0027éternel bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Elle est au pied du bois infâme,",
+        "Que l\u0027amour divin a dressé.",
+        "Ô croix bénie, ancre de l\u0027âme,",
+        "Refuge du coeur oppressé!",
+        "Sous ton ombre mystérieuse,",
+        "Je sens mon coeur se ranimer;",
+        "Mon âme sort victorieuse",
+        "De la lutte, et vit pour aimer."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "217",
+  "title": "The Church Has Waited Long",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The church has waited long",
+        "Her absent Lord to see;",
+        "And still in loneliness she waits,",
+        "A friendless stranger she."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "How long, O Lord our God,",
+        "Holy and true and good,",
+        "Wilt Thou not judge Thy suffering church,",
+        "Her sighs and tears and blood?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We long to hear Thy voice,",
+        "To see Thee face to face,",
+        "To share Thy crown and glory then,",
+        "As now we share Thy grace."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Lord, and wipe away",
+        "The curse, the sin, the stain,",
+        "And make this blighted world of ours",
+        "Thine own fair world again."
+      ]
+    }
+  ]
+}

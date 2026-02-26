@@ -1,0 +1,50 @@
+{
+  "number": "245",
+  "title": "Veux-tu partager la gloire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Veux-tu partager la gloire,",
+        "Un jour, du divin agneau?",
+        "En Jésus il te faut croire,",
+        "Il faut naître de nouveau."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si tu veux avec puissance",
+        "Glorifier Jésus-Christ,",
+        "Il te faut l\u0027obéissance",
+        "À la voix du Saint-Esprit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour présenter à ce monde",
+        "La croix qui doit le sauver,",
+        "Pour l\u0027activité féconde,",
+        "Il faut se sacrifier."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est ici la loi suprême,",
+        "Il faut naître de nouveau,",
+        "En renonçant à soi-même,",
+        "Constamment suivre l\u0027Agneau."
+      ]
+    }
+  ]
+}

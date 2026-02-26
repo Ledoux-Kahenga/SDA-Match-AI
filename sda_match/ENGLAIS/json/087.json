@@ -1,0 +1,45 @@
+{
+  "number": "087",
+  "title": "God Who Spoke in the Beginning",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "God who spoke in the beginning,",
+        "Forming rock and shaping spar,",
+        "Set all life and growth in motion,",
+        "Earthly world and distant star;",
+        "He who calls the earth to order",
+        "Is the ground of what we are."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "God who spoke thro\u0027 men and nations,",
+        "Thro\u0027 events long past and gone,",
+        "Showing still today His purpose,",
+        "Speaks supremely through His Son;",
+        "He who calls the earth to order",
+        "Gives His word and it is done."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "God whose speech becomes incarnate-",
+        "Christ is servant, Christ is Lord-",
+        "Calls us to a life of service,",
+        "Heart and will to action stirred;",
+        "He who uses man\u0027s obedience",
+        "Has the first and final word."
+      ]
+    }
+  ]
+}

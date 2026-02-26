@@ -1,0 +1,50 @@
+{
+  "number": "380",
+  "title": "Welcome, Day of Sweet Repose",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Welcome, day of sweet repose!",
+        "Blessed be thy sacred hours!",
+        "We would trust the One who knows",
+        "All our weak and failing powers."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Welcome, day in Eden born!",
+        "Holy rest for sinless man!",
+        "Like the dawning of fair morn",
+        "Come thy hours to us again."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Welcome, day blessed by our Lord!",
+        "Toil shall cease and anxious care.",
+        "Day commanded by His word,",
+        "Day for song and praise and prayer."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Welcome, day our Savior kept!",
+        "Keeping, wrought our righteousness,",
+        "Day God bids us ne\u0027er forget,",
+        "Day of days His name to bless."
+      ]
+    }
+  ]
+}

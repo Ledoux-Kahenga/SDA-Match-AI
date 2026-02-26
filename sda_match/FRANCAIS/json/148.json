@@ -1,0 +1,66 @@
+{
+  "number": "148",
+  "title": "Ah! Qu\u0027il est beau...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! Qu\u0027il est beau de voir des frères",
+        "D\u0027un même amour unis entre eux!",
+        "Esprit de Dieu, tu les éclaires,",
+        "Tu les embrases de tes feux.",
+        "Leurs chants pieux et leurs prières",
+        "Comme un encens montent aux cieux.",
+        "Leurs chants pieux et leurs prières",
+        "Comme un encens montent aux cieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Rédempteur, en ta présence,",
+        "Dans ta sainte communion,",
+        "Ils savourent la jouissance",
+        "D\u0027une céleste affection.",
+        "Aussi leurs coeurs en assurance",
+        "T\u0027offrent leur adoration.",
+        "Aussi leurs coeurs en assurance",
+        "T\u0027offrent leur adoration."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans tous les lieux, la même vie",
+        "Anime tous les rachetés,",
+        "Partout leur âme est réjouie",
+        "De tes douces gratuités.",
+        "Oui, ton Église est enrichie",
+        "De tes magnifiques bontés.",
+        "Oui, ton Église est enrichie",
+        "De tes magnifiques bontés."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Répands sur nous, Dieu charitable!",
+        "Ton Esprit de grâce et de paix.",
+        "Accueillis à la même table",
+        "Et goûtant les mêmes bienfaits,",
+        "Qu\u0027un amour saint et véritable",
+        "Nous unisse en toi pour jamais!",
+        "Qu\u0027un amour saint et véritable",
+        "Nous unisse en toi pour jamais!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "number": "052",
+  "title": "Lorsque le ciel retentit...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque le ciel retentit de louanges,",
+        "Et qu\u0027ici-bas régnait la sombre nuit,",
+        "Jésus naquit, plus humble que les anges ;",
+        "Pour me sauver, si bas il descendit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Bonheur suprême,",
+        "Mon Sauveur m\u0027aime,",
+        "Lui qui mourut et fut ressuscité,",
+        "Et sur la nue,",
+        "À sa venue,",
+        "Je le verrai, Lui qui m\u0027a racheté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsqu\u0027à la croix, le Prince de la vie",
+        "Lava, blanchit mes péchés, mes forfaits,",
+        "Le grand pouvoir de sa grâce infinie,",
+        "Ferma l\u0027abime où Satan m\u0027entraînait."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsqu\u0027au matin de la grande victoire,",
+        "Il triompha de la mort, du tombeau,",
+        "Il effaça pour toujours la mémoire",
+        "Du noir passé, cet écrasant fardeau."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsqu\u0027il viendra dans sa magnificence",
+        "Ravir les siens pour jamais dans les cieux,",
+        "J\u0027entonnerai l\u0027hymne de délivrance,",
+        "En exaltant son grand nom glorieux."
+      ]
+    }
+  ]
+}

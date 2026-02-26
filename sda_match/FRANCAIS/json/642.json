@@ -1,0 +1,54 @@
+{
+  "number": "642",
+  "title": "Gloire au grand Dieu!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire au grand Dieu!",
+        "Gloire au grand Dieu!",
+        "Gloire au grand Dieu, notre Père!",
+        "Et paix sur la terre!",
+        "Paix, paix, paix sur la terre!",
+        "Dans chaque homme aimez un frère. (bis)",
+        "Gloire au grand Dieu!",
+        "Gloire au grand Dieu!",
+        "Gloire au grand Dieu, notre Père!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à ton nom!",
+        "Prince de paix!",
+        "Gloire à ton nom, divin Frère!",
+        "Tu vis ma misère,",
+        "Et tu vins sur la terre",
+        "Accomplir l\u0027oeuvre salutaire. (bis)",
+        "Gloire à ton nom,",
+        "Prince de paix",
+        "Gloire à Jésus notre Frère!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à l\u0027Esprit!",
+        "Au Saint-Esprit!",
+        "Esprit d\u0027amour, de lumière!",
+        "Il nous regénère,",
+        "Change nos coeurs de pierre,",
+        "Et nous rend à Dieu notre Père. (bis)",
+        "Gloire à l\u0027Esprit,",
+        "Au Saint-Esprit,",
+        "Esprit d\u0027amour, de lumière!"
+      ]
+    }
+  ]
+}

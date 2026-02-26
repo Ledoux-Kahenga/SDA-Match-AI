@@ -1,0 +1,61 @@
+{
+  "number": "118",
+  "title": "Prends courage, chrétien",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Prends courage, chrétien, le jour de gloire approche;",
+        "Tes combats vont finir. Lève les yeux ; il vient.",
+        "Ton Sauveur bien-aimé, ton Rédempteur approche,",
+        "Le jour de gloire est là... Prends courage, chrétien."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Prends courage, chrétien, la trompette sacrée",
+        "De l\u0027ange aux ailes d\u0027or va bientôt retentir,",
+        "De tes yeux, tu verras Jésus sur la nuée,",
+        "La terre va trembler, les tombeeux vont s\u0027ouvrir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Prends courage, chrétien, bientôt, tu peux le croire,",
+        "Ce pauvre corps mortel, qui t\u0027a fait tant souffrir,",
+        "Sera changé soudain en vêtement de gloire,",
+        "Et comme le solell, Il s\u0027en va resplendir..."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le grand jour du revoir, ce jour béni va luire.",
+        "Mais ce jour durera des moments éternels,",
+        "Nos pleurs seront changés en éternel sourire,",
+        "Nos étreintes d\u0027une heure en baisers immortels."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Le jour de gloire est là, frère, reprends courage.",
+        "Bientôt va s\u0027accomplir le miracle d\u0027amour :",
+        "« Toujours avec Jésus », le sublime partage",
+        "Plus de deuil, plus de nuit, au radieux séjour."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "467",
+  "title": "Regarde au chemin du Calvaire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Regarde au chemin du Calvaire;",
+        "Vois, c\u0027est ton Sauveur dans l\u0027émoi;",
+        "Buvant pour tous la cooupe amère,",
+        "Il va souffrir, et c\u0027est pour toi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Regarde ces hommes infâmes",
+        "Sur le bois attachant ton Roi.",
+        "Il font pleurer les saintes femmes...",
+        "Lui, tout bas, prie, et c\u0027est pour toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour toi, Jésus vient sur la terre,",
+        "Et, livrant son âme à l\u0027effroi,",
+        "Il vint mourir sur le Calvaire.",
+        "Pour toi, pécheur, rien que pour toi."
+      ]
+    }
+  ]
+}

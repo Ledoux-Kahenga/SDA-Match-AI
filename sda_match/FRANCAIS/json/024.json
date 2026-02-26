@@ -1,0 +1,58 @@
+{
+  "number": "024",
+  "title": "Alléluia! Louange à Dieu!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Alléluia! Louange à Dieu!",
+        "Chrétiens, célébrons en tout lieu",
+        "Son nom et sa puissance!",
+        "Bénissons ce Dieu créateur,",
+        "Chantons son règne et sa grandeur,",
+        "Exaltons sa clémence!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Alléluia! Fils éternel!",
+        "Sauveur de l\u0027homme criminel,",
+        "Reçois notre humble hommage!",
+        "Pénétré de ta charité,",
+        "Ton peuple, par toi racheté,",
+        "Te bénit d\u0027âge en âge."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Alléluia! Céleste Esprit!",
+        "De notre coeur humble et contrit",
+        "Accepte la prière!",
+        "Qu\u0027à toi seul enfin consacré,",
+        "Il soit à jamais pénétré",
+        "De ta vive lumière."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Alléluia! Dieu trois fois saint!",
+        "Que ton auguste nom soit craint",
+        "Par tout ce qui respire",
+        "Règne sur ton peuple à jamais,",
+        "Et que tout l\u0027univers en paix",
+        "Adore ton empire!"
+      ]
+    }
+  ]
+}

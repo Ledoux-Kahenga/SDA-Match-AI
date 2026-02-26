@@ -1,0 +1,81 @@
+{
+  "number": "170",
+  "title": "Come, You Faithful",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, you faithful, raise the strain",
+        "Of triumphant gladness;",
+        "God has brought His Israel",
+        "Into joy from sadness;",
+        "Loosed from Pharoah\u0027s bitter yoke",
+        "Jacob\u0027s sons and daughters;",
+        "Led them with unmoistened foot",
+        "Through the Red Sea waters."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis the spring of souls today;",
+        "Christ has burst His prison,",
+        "And from three days\u0027 sleep in death",
+        "As a sun has risen;",
+        "All the winter of our sins,",
+        "Long and dark, is flying",
+        "From His light, to whom is giv\u0027n",
+        "Laud and praise undying."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Now the queen of seasons, bright",
+        "With the day of splendor,",
+        "With the royal feast of feasts,",
+        "Comes its joy to render;",
+        "Comes to gladden faithful hearts",
+        "Which with true affection",
+        "Welcome in unwearied strain",
+        "Jesus\u0027 resurrection."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "For today among the twelve",
+        "Christ appeared, be stowing",
+        "His deep peace, which evermore",
+        "Passes human knowing.",
+        "Neither could the gates of death,",
+        "Nor the tomb\u0027s dark portal,",
+        "Nor the watchers, nor the seal,",
+        "Hold Him as a mortal."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "\"Alleluia!\" now we cry",
+        "To our King immortal,",
+        "Who, triumphant, burst the bars",
+        "Of the tomb\u0027s dark portal;",
+        "\"Alleluia\" with the Son,",
+        "God the Father praising;",
+        "\"Alleluia!\" yet again",
+        "To the Spirit raising."
+      ]
+    }
+  ]
+}

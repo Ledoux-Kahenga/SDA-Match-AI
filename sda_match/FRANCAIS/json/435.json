@@ -1,0 +1,66 @@
+{
+  "number": "435",
+  "title": "Qu\u0027il fait bon",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il fait bon en famille",
+        "Se retrouver le soir!",
+        "Devant le feu qui brille",
+        "Il est doux de s\u0027asseoir.",
+        "Aux clartés de la flamme",
+        "On se comprend bien mieux.",
+        "La paix descend dans l\u0027âme,",
+        "On s\u0027aime, on est heureux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il est saint, en famille,",
+        "Le culte journalier!",
+        "Vieillard et jeune fille",
+        "Ensemble vont prier.",
+        "La plus humble chaumière,",
+        "En cette fin du jour,",
+        "Devient le sanctuaire",
+        "Qu\u0027habite un Dieu d\u0027amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quel bonheur, en famille,",
+        "Dès le matin d\u0027agir!",
+        "Le coeur est gai, l\u0027oeil brille :",
+        "Travailler, c\u0027est jouir.",
+        "La moisson est immense.",
+        "Dieu veut des ouvriers",
+        "Actifs, pleins de vaillance,",
+        "Pour remplir ses greniers."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "La mort, dans la famille,",
+        "Vient frapper trop souvent.",
+        "Lugubre, sa faucille",
+        "Abat même l\u0027enfant.",
+        "Mais en Jésus, leur Frère,",
+        "Tous revivront un jour",
+        "Dans la maison du Père,",
+        "Dans l\u0027éternel amour."
+      ]
+    }
+  ]
+}

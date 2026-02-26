@@ -1,0 +1,61 @@
+{
+  "number": "451",
+  "title": "Together Let Us Sweetly Live",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Together let us sweetly live,",
+        "I am bound for the land of Canaan.",
+        "Together love to Jesus give;",
+        "I am bound for the land of Canaan."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O Canaan, bright Canaan,",
+        "I am bound for the land of Canaan.",
+        "O Canaan, it is my happy home,",
+        "I am bound for the land of Canaan."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Together let us watch and pray;",
+        "I am bound for the land of Canaan.",
+        "And wait redemption\u0027s joyous day;",
+        "I am bound for the land of Canaan."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Our songs of praise shall fill the skies;",
+        "I am bound for the land of Canaan.",
+        "While higher still our joys shall rise;",
+        "I am bound for the land of Canaan."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Then come with me, beloved friend;",
+        "I am bound for the land of Canaan.",
+        "The joys to come shall never end;",
+        "I am bound for the land of Canaan."
+      ]
+    }
+  ]
+}

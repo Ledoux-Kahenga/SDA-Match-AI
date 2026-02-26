@@ -1,0 +1,45 @@
+{
+  "number": "041",
+  "title": "Gloire à toi, Dieu puissant!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à toi, Dieu puissant!",
+        "D\u0027un coeur reconnaissant,",
+        "Ton peuple saint te bénit en tous lieux.",
+        "Il vit par ton amour,",
+        "Et t\u0027offre dans ce jour",
+        "Son chant, sa prière et ses voeux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à toi, Jésus-Christ!",
+        "C\u0027est la croix qui m\u0027apprit",
+        "De ton amour le secret précieux.",
+        "Viens régner dans mon coeur!",
+        "Que ton amour, Seigneur,",
+        "Me régénère pour les cieux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire au divin Esprit",
+        "Qui du ciel descendit",
+        "Et, dans les coeurs, fit luire un nouveau jour!",
+        "Esprit du Dieu de paix,",
+        "Remplis-nous pour jamais",
+        "De foi, d\u0027espérance et d\u0027amour."
+      ]
+    }
+  ]
+}

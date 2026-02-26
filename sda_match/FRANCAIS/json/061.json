@@ -1,0 +1,58 @@
+{
+  "number": "061",
+  "title": "Entonnons un saint cantique",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entonnons un saint cantique",
+        "À la gloire du Fils unique,",
+        "Fils éternel du Dieu des cieux.",
+        "Dans sa mort, dans sa souffrance,",
+        "Nous trouvons tous, en abondance,",
+        "Ce qu\u0027il nous faut pour être heureux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Louange, empire, honneur",
+        "Soient à notre Seigneur!",
+        "Alléluia!",
+        "Gloire cent fois",
+        "Au Roi des rois,",
+        "À notre Sauveur sur la croix!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Divine source de vie,",
+        "Que tout en nous te glorifie",
+        "Et chante ta dilection!",
+        "Ta paix, ta grâce éternelle",
+        "De jour en jour se renouvelle",
+        "Sur l\u0027heureux peuple de Sion."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus! reçois nos hommages :",
+        "Tu seras seul dans tous les âges",
+        "Le cantique des rachetés.",
+        "Que, sauvés par tes blessures",
+        "Et guéris par tes meurtrissures,",
+        "Tous les coeurs te soient consacrés."
+      ]
+    }
+  ]
+}

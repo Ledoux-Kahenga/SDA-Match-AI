@@ -1,0 +1,50 @@
+{
+  "number": "462",
+  "title": "Blessed Assurance, Jesus is Mine!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Blessed assurance, Jesus is mine!",
+        "O what a foretaste of glory divine!",
+        "Heir of salvation, purchase of God,",
+        "Born of His Spirit, washed in His blood."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "This is my story, this is my song,",
+        "Praising my Savior all the day long;",
+        "This is my story, this is my song,",
+        "Praising my Savior all the day long."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Perfect submission, perfect delight,",
+        "Visions of rapture now burst on my sight;",
+        "Angels descending bring from above",
+        "Echoes of mercy, whispers of love."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Perfect submission, all is at rest;",
+        "I in my Savior am happy and blest,",
+        "Watching and waiting, looking above,",
+        "Filled with His goodness, lost in His love."
+      ]
+    }
+  ]
+}

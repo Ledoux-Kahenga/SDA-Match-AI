@@ -1,0 +1,61 @@
+{
+  "number": "196",
+  "title": "Ô Seigneur! Bénis la parole...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Seigneur! Bénis la parole",
+        "Que nous venons d\u0027ouïr;",
+        "Ne permets pas qu\u0027elle s\u0027envole",
+        "De notre souvenir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jaloux de ta sainte influence,",
+        "Trop souvent le malin",
+        "Accourt, et ravit la semence",
+        "Que répandit ta main."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Trop souvent elle est sans racine",
+        "En un terrain pierreux;",
+        "Le soleil vient, elle décline",
+        "Sous l\u0027ardeur de ses feux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Trop souvent les soucis du monde",
+        "Ou ses biens sans valeur,",
+        "Détruisant sa vertu féconde,",
+        "L\u0027étouffent dans le coeur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! Plutôt que ton Évangile",
+        "S\u0027emparant de mon coeur,",
+        "Chaque grain en rapporte mille",
+        "À ta gloire, ô Seigneur!"
+      ]
+    }
+  ]
+}

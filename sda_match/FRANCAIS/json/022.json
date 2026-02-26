@@ -1,0 +1,39 @@
+{
+  "number": "022",
+  "title": "Qui dit au soleil...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qui dit au soleil sur la terre",
+        "D\u0027éclairer tout homme en tout lieu,",
+        "Et qui donne aux nuits leur mystère?",
+        "C\u0027est l\u0027Éternel, c\u0027est notre Dieu. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Le bluet et le ciel superbe,",
+        "Qui les a teints d\u0027un si beau bleu?",
+        "Qui verdit l\u0027émeraude et l\u0027herbe?",
+        "C\u0027est l\u0027Éternel, c\u0027est notre Dieu. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand nous pleurons, qui nous console?",
+        "Qui veille sur nous en tout lieu?",
+        "Qui nous soutient par sa Parole?",
+        "C\u0027est l\u0027Éternel, c\u0027est notre Dieu. (bis)"
+      ]
+    }
+  ]
+}

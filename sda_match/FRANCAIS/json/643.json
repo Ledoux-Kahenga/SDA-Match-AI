@@ -1,0 +1,50 @@
+{
+  "number": "643",
+  "title": "Ce jour est au Seigneur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ce jour est au Seigneur! (bis)",
+        "Tout fait silence, et du matin",
+        "La cloche seule tinte au loin...",
+        "La cloche seule, seule tinte au loin.",
+        "Doux son qui rend rêveur;",
+        "Qui rend rêveur!",
+        "Ému, je joins les mains :",
+        "Ô sainte ivresse, ô doux émoi!",
+        "Je crois entendre autour de moi",
+        "Chanter les séraphins.",
+        "Ô sainte ivresse! ô doux émoi!",
+        "Soudain dans leurs splendeurs,",
+        "J\u0027ai vu du ciel les saints parvis",
+        "S\u0027ouvrir devant mes yeux ravis!",
+        "Ce jour est au Seigneur! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ce jour est au Seigneur! (bis)",
+        "Des noirs chalets vers le ciel bleu",
+        "Qu\u0027un hymne monte jusqu\u0027à Dieu!",
+        "Qu\u0027un hymne monte, monte jusqu\u0027à Dieu!",
+        "Pour chanter sa grandeur,",
+        "Oui sa grandeur,",
+        "Bergers, voici le jour!",
+        "Sur nos vallées, sur nos sommets",
+        "L\u0027Éternel répand ses bienfaits,",
+        "Les dons de son amour.",
+        "Sur nos vallées! Sur nos sommets,",
+        "Aujourd\u0027hui d\u0027un seul coeur,",
+        "Nous lui dirons tous à genoux :",
+        "Oh! viens toujours veiller sur nous!",
+        "Ce jour est au Seigneur! (bis)"
+      ]
+    }
+  ]
+}

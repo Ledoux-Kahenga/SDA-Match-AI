@@ -1,0 +1,58 @@
+{
+  "number": "193",
+  "title": "Souvent Seigneur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Souvent, Seigneur! en sa détresse,",
+        "Un pauvre pécheur ne t\u0027adresse",
+        "Pour prières que des soupirs.",
+        "Vers lui plein d\u0027amour tu t\u0027inclines;",
+        "Quoiqu\u0027il se taise, tu devines",
+        "Le secret de tous ses désirs."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jadis à la troupe fidèle",
+        "Jésus a donné le modèle",
+        "Des voeux qu\u0027elle devait former,",
+        "Je m\u0027en souviens ; mais je désire",
+        "Qu\u0027en moi ton Saint-Esprit soupire",
+        "Ce qui ne se peut exprimer."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais quoi! ce désir que j\u0027éprouve,",
+        "Ce souhait qu\u0027en mon coeur je trouve,",
+        "Ne me viendrait-il pas de Dieu?",
+        "Je disais : « Dicte ma prière »",
+        "Et tu m\u0027avais, ô tendre Père!",
+        "Déjà dicté ce premier voeu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Désormais donc, ô Dieu suprême!",
+        "Pourquoi chercherais-je en moi-même",
+        "La prière qu\u0027il taut t\u0027offrir?",
+        "J\u0027attends toute sainte pensée",
+        "Du ciel d\u0027où descend la rosée",
+        "Que le soleil doit recueillir."
+      ]
+    }
+  ]
+}

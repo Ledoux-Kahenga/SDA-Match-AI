@@ -1,0 +1,45 @@
+{
+  "number": "088",
+  "title": "Ô Seigneur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Seigneur! ô Seigneur!",
+        "Source unique du bonheur,",
+        "Pour une éternelle vie.",
+        "C\u0027est par toi qu\u0027est rétablie",
+        "L\u0027espérance du pécheur,",
+        "Ô Seigneur! ô Seigneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Saint-Esprit! Saint-Esprit!",
+        "Par qui le pécheur revit.",
+        "En nous fais brûler ta flamme;",
+        "Viens purifier notre âme;",
+        "Bannis-en tout interdit,",
+        "Saint-Esprit! Saint-Esprit!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Seigneur! ô Seigneur!",
+        "Du salut unique auteur.",
+        "Nous voulons chanter ta gloire,",
+        "Tes combats et ta victoire,",
+        "Qui réclament notre coeur,",
+        "Ô Seigneur! ô Seigneur!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "437",
+  "title": "I\u0027m Going Home",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My heav\u0027nly home is bright and fair,",
+        "Nor pain nor death can enter there;",
+        "It\u0027s glitt\u0027ring tow\u0027rs the sun outshine,",
+        "That heav\u0027nly mansion shall me mine."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I\u0027m going home, I\u0027m going home,",
+        "I\u0027m going home to die no more;",
+        "To die no more; to die no more-",
+        "I\u0027m going home to die no more."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My Father\u0027s house is built on high,",
+        "Far, far above the starry sky;",
+        "When from this earthly prison free,",
+        "That heav\u0027nly mansion mine shall be."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Let others seek a home below,",
+        "Which flames devour or waves o\u0027er flow;",
+        "Be mine a happier lot to own",
+        "A heav\u0027nly mansion near the throne."
+      ]
+    }
+  ]
+}

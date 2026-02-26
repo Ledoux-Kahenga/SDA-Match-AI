@@ -1,0 +1,70 @@
+{
+  "number": "383",
+  "title": "Quel grand secours!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quel grand secours",
+        "D\u0027être toujours",
+        "Protégé par Dieu même!",
+        "Ne craignons rien!",
+        "Il fait tout bien;",
+        "Il nous garde, Il nous aime!",
+        "Ne craignons rien!",
+        "Il fait tout bien;",
+        "Il nous garde, Il nous aime!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "II dit « Je veux",
+        "Vous rendre heureux;",
+        "Laissez-moi tout conduire.",
+        "Si je vous prends",
+        "Pour mes enfants,",
+        "Rien ne pourra vous nuire.",
+        "Si je vous prends",
+        "Pour mes enfants,",
+        "Rien ne pourra vous nuire. »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour aujourd\u0027hui",
+        "Comptons sur lui;",
+        "Il nous garde, il nous aime.",
+        "Quant à demain,",
+        "Sa bonne main",
+        "Y pourvoira de même.",
+        "Quant à demain,",
+        "Sa bonne main",
+        "Y pourvoira de même."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quel grand secours",
+        "D\u0027être toujours",
+        "Sous l\u0027oeil du Dieu suprême!",
+        "Ne craignons rien!",
+        "Notre soutien,",
+        "C\u0027est l\u0027Éternel lui-même.",
+        "Ne craignons rien!",
+        "Notre soutien,",
+        "C\u0027est l\u0027Éternel lui-même."
+      ]
+    }
+  ]
+}

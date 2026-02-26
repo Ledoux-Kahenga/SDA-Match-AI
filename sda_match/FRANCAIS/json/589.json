@@ -1,0 +1,51 @@
+{
+  "number": "589",
+  "title": "L\u0027ombre descend de la colline",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027ombre descend de la colline,",
+        "Tout fait silence autour de nous,",
+        "Le ciel d\u0027étoiles s\u0027illumine,",
+        "Que leur regard est pur et doux!",
+        "Petits enfants, entendez-vous",
+        "La voix divine,",
+        "Comme un souffle mystérieux",
+        "Qui vient des cieux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ce souffle passe dans les branches",
+        "Où dorment les petits oiseaux;",
+        "Il fait frissonner les pervenches;",
+        "Il fait soupirer les roseaux,",
+        "Et l\u0027on voit glisser sur les eaux",
+        "Des voiles blanches,",
+        "À ce souffle mystérieux",
+        "Qui vient des cieux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Cette brise douce et légère,",
+        "C\u0027est ton haleine, ô Dieu clément!",
+        "Elle verse à toute la terre",
+        "Le repos et l\u0027aoaisement.",
+        "Ah! que dans le recueillement",
+        "Notre prière,",
+        "Comme un souffle mystérieux",
+        "S\u0027élève aux cieux."
+      ]
+    }
+  ]
+}

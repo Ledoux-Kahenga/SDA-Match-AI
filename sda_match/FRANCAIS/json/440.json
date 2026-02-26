@@ -1,0 +1,61 @@
+{
+  "number": "440",
+  "title": "Un nouveau combattant",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Un nouveau combattant vient d\u0027entrer dans la lice;",
+        "Un nouvel ouvrier se joint à nos travaux;",
+        "Un esclave nouveau commence son service;",
+        "Un nouveau marinier vient essayer les flots. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Soldat de l\u0027Éternel, qu\u0027une puissante armure",
+        "Des assauts du péché garantisse ton coeur;",
+        "Et que l\u0027Esprit céleste attache à ta ceinture",
+        "Le glaive de la foi, glaive toujours vainqueur. ( bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ouvrier du Seigneur, un vaste champ t\u0027appelle,",
+        "Fort du secours de Dieu, sage de ses leçons;",
+        "À sa divine loi soumets un sol rebelle",
+        "Que sa main parera d\u0027immortelles moissons. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Esclave, tends les mains aux glorieuses chaînes",
+        "Que les élus du ciel portent jusqu\u0027au tombeau;",
+        "Sers Dieu dans ses enfants; prends ta part de leurs peines;",
+        "Soutiens-les dans leur course et porte leur fradeau. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Matelot courageux, sur la mer de ce monde,",
+        "Lance-toi sans murmure et vogue sans effroi;",
+        "Le Prince de la vie est avec toi sur l\u0027onde,",
+        "Et le port du salut est ouvert devant toi. (bis)"
+      ]
+    }
+  ]
+}

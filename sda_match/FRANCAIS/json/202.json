@@ -1,0 +1,54 @@
+{
+  "number": "202",
+  "title": "Passez jusques à nous!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Passez jusques à nous! Venez briser nos chaînes!",
+        "C\u0027est le cri des païens delà les mers lointaines,",
+        "C\u0027est le cri que saint Paul entendait retentir;",
+        "Satan nous asservit, venez nous secourir!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ils viendront des deux hémisphères,",
+        "Ils viendront du Midi, du Nord,",
+        "Ceux pour lesquels le Christ est mort,",
+        "Et, délivrés de leurs misères,",
+        "Ils auront des fêtes au ciel,",
+        "Les rachetés de l\u0027Éternel.",
+        "Ils auront des fêtes au ciel,",
+        "Les rachetés de l\u0027Éternel."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Chrétiens de tous pays, n\u0027oubliez pas vos frères;",
+        "Allez! ils sont perdus; il leur faut vos prières.",
+        "Ils ne connaissent pas leur grand Libérateur;",
+        "Allez leur annoncer l\u0027amour de leur Sauveur!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Les pas des messagers qui vont porter la vie",
+        "Plaisent à l\u0027Éternel et leur voie est bénie;",
+        "Portez à ceux qui sont dans la mort, dans la nuit,",
+        "Jésus, lumière et vie à qui regarde à lui!"
+      ]
+    }
+  ]
+}

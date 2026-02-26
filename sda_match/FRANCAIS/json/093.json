@@ -1,0 +1,50 @@
+{
+  "number": "093",
+  "title": "Je la connais, cette joie...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je la connais, cette joie excellente",
+        "Que ton Esprit, Jésus, met dans un coeur;",
+        "Je suis heureux, oui, mon âme est contente,",
+        "Puisque je sais qu\u0027en toi j\u0027ai mon Sauveur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027as aimé, moi, vile créature,",
+        "Jusqu\u0027à t\u0027offrir en victime pour moi;",
+        "Ton propre sang a lavé ma souillure,",
+        "Et, par ta mort, je suis vivant pour toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que puis-je donc désirer sur la terre,",
+        "Puisque je suis l\u0027obiet de ton amour;",
+        "Puisque ta grâce, ô Sauveur débonnaire,",
+        "Dès le matin me prévient chaque jour?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si je rencontre, en mon pèlerinage,",
+        "Sur mon sentier l\u0027épreuve et le chagrin,",
+        "Puis-je oublier, durant ce court passage,",
+        "Que ton enfant n\u0027est pas un orphelin?"
+      ]
+    }
+  ]
+}

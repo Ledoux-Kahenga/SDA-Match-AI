@@ -1,0 +1,70 @@
+{
+  "number": "404",
+  "title": "Matelots en voyage",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Matelots, en voyage",
+        "Vers le bord éternel,",
+        "S\u0027il survient un orage,",
+        "Pensons au doux rivage; ( bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Notre port, (bis) est au ciel;",
+        "Notre port, (bis) est au ciel;",
+        "Notre port est au ciel! (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que rien ne nous dérive",
+        "Vers les biens temporels,",
+        "Leur paix est fugitive;",
+        "Ne cherchons qu\u0027une rive; ( bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sur Jésus, douce étoile",
+        "D\u0027un éclat immortel,",
+        "Que jamais rien ne voile,",
+        "Dirigeons notre voile; (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À celui qu\u0027il seconde",
+        "D\u0027un regard fraternel,",
+        "Que fait le vent ou l\u0027onde?",
+        "En vain l\u0027océan gronde; (bis)"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Quand le port, (bis) est au ciel;",
+        "Quand le port, (bis) est au ciel;",
+        "Quand le port est au ciel! (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "420",
+  "title": "Jerusalem, My Happy Home",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jerusalem, my happy home,",
+        "O how I long for thee!",
+        "When will my sorrows have an end,",
+        "The joys when shall I see?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The walls are all of precious stone,",
+        "Most glorious to behold;",
+        "Thy gates are richly set with pearl,",
+        "Thy streets are paved with gold."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thy garden and thy pleasant walks",
+        "My study long have been;",
+        "Such dazzling views by human sight",
+        "Have never yet been seen."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, help us by Thy mighty grace,",
+        "To keep in view the prize,",
+        "Till Thou dost come to take us home",
+        "To that blessed paradise."
+      ]
+    }
+  ]
+}

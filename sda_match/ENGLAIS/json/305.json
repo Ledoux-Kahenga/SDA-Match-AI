@@ -1,0 +1,61 @@
+{
+  "number": "305",
+  "title": "Give Me Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "In the morning, when I rise",
+        "In the morning, when I rise",
+        "In the morning, when I rise"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Give me Jesus.",
+        "Give me Jesus,",
+        "Give me Jesus.",
+        "You can have all this world,",
+        "Just give me Jesus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dark mid-night was my cry,",
+        "Dark mid-night was my cry,",
+        "Dark midnight was my cry,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Just about the break of day,",
+        "Just about the break of day,",
+        "Just about the break of day,",
+        "Give me Jesus."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oh, when I come to die,",
+        "Oh, when I come to die,",
+        "Oh, when I come to die,",
+        "Give me Jesus."
+      ]
+    }
+  ]
+}

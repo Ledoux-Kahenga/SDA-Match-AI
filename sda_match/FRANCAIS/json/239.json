@@ -1,0 +1,66 @@
+{
+  "number": "239",
+  "title": "Lorsque devant l\u0027agneau...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque devant l\u0027agneau, s\u0027ouvrira le grand livre",
+        "Où sont inscrits les noms des coupables absous,",
+        "Dans le ciel pour jamais, nous aurons droit de vivre;",
+        "Sous le regard de Dieu, le repos sera doux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Serez-vous avec nous",
+        "Au divin rendez-vous?",
+        "Serez-vous avec nous",
+        "Au divin rendez-vous?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous serons tous assis à la table du Maître,",
+        "Jouissant du bonheur des amis de l\u0027Époux.",
+        "Comme il nous a connus, nous pourrons le connaître;",
+        "Sous le regard de Dieu, l\u0027amour sera bien doux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Du revoir éternel nous connaîtrons les charmes;",
+        "Pour ne plus les quitter, nous retrouverons tous",
+        "Les amis dont la mort nous coûta tant de larmes.",
+        "Sous le regard de Dieu, le revoir sera doux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ouvrez, ouvrez vos coeurs aux appels de la grâce;",
+        "Aux délices du ciel, Dieu vous invite tous.",
+        "Quel que soit le péché, le sang de Christ l\u0027efface :",
+        "Sous le regard de Dieu, le pardon est bien doux.",
+        "Final",
+        "Venez tous avec nous",
+        "Au divin rendez-vous.",
+        "Venez tous avec nous",
+        "Au divin rendez-vous."
+      ]
+    }
+  ]
+}

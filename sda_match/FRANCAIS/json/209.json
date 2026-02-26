@@ -1,0 +1,66 @@
+{
+  "number": "209",
+  "title": "Soleil de justice",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Soleil de justice,",
+        "Jésus, bon Sauveur,",
+        "Sois à tous propice;",
+        "Sauve le pécheur!",
+        "Que ta connaissance",
+        "Couvre l\u0027univers",
+        "Comme l\u0027onde immense",
+        "L\u0027abîme des mers!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Hélas! on ignore",
+        "Ton puissant amour;",
+        "Mais déjà l\u0027aurore",
+        "Annonce le jour.",
+        "Que son éclat vienne",
+        "Ouvrir tous les yeux!",
+        "Que la nuit païenne",
+        "S\u0027efface en tous lieux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sa grâce ineffable",
+        "Amène le coeur",
+        "Le plus indomptable",
+        "Captif au Seigneur.",
+        "Les peuples sauvages,",
+        "Entendant sa voix,",
+        "Rendront leurs hommages",
+        "Au Christ mis en croix."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire soit au Père,",
+        "Notre Créateur;",
+        "Au Fils, notre frère,",
+        "Notre Rédempteur;",
+        "À l\u0027Esprit de grâce,",
+        "Qui sur son troupeau",
+        "Répand l\u0027efficace",
+        "Du sang de l\u0027Agneau!"
+      ]
+    }
+  ]
+}

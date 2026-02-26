@@ -1,0 +1,66 @@
+{
+  "number": "272",
+  "title": "Give Me the Bible",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Give me the Bible,",
+        "Star of gladness gleaming,",
+        "To cheer the wanderer",
+        "Lone and tempest tossed,",
+        "No storm can hide that",
+        "Peaceful radiance beaming",
+        "Since Jesus came",
+        "To seek and save the lost."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Give me the Bible--",
+        "Holy message shining,",
+        "Thy light shall guide me",
+        "In the narrow way.",
+        "Precept and promise,",
+        "Law and love combining,",
+        "\u0027Til night shall vanish",
+        "In eternal day."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Give me the Bible",
+        "When my heart is broken,",
+        "When sin and grief have",
+        "Filled my soul with fear,",
+        "Give me the precious",
+        "Words by Jesus spoken,",
+        "Hold up faith\u0027s lamp",
+        "To show my Savior near."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Give me the Bible,",
+        "All my steps enlighten,",
+        "Teach me the danger",
+        "Of these realms below,",
+        "That lamp of safety,",
+        "O\u0027er the gloom shall brighten,",
+        "That light alone",
+        "The path of peace can show."
+      ]
+    }
+  ]
+}

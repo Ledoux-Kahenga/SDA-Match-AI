@@ -1,0 +1,50 @@
+{
+  "number": "195",
+  "title": "Demeure par ta grâce",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Demeure par ta grâce",
+        "Avec nous, Dieu Sauveur!",
+        "Quoi que l\u0027ennemi fasse,",
+        "Veille sur notre coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta sainte Parole,",
+        "Chaque jour, ici-bas,",
+        "Soit la seule boussole",
+        "Qui dirige nos pas."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Éternelle lumière,",
+        "Que ta vive splendeur",
+        "Nous guide, nous éclaire",
+        "Et nous garde d\u0027erreur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Étends sur nous ton aile",
+        "Et demeure à jamais",
+        "Avec nous, Dieu fidèle!",
+        "Répands sur nous ta paix."
+      ]
+    }
+  ]
+}

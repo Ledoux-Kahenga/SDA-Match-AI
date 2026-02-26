@@ -1,0 +1,61 @@
+{
+  "number": "108",
+  "title": "Amazing Grace",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Amazing grace! How sweet the sound",
+        "That saved a wretch like me!",
+        "I once was lost, but now am found;",
+        "Was blind, but now I see."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Twas grace that taught my heart to fear,",
+        "And grace my fears relieved;",
+        "How precious did that grace appear",
+        "The hour I first believed."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord has promised good to me,",
+        "His word my hope secures;",
+        "He will my shield and portion be,",
+        "As long as life endures."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Through many dangers, toils, and snares,",
+        "I have already come;",
+        "\u0027Tis grace hath brought me safe thus far,",
+        "And grace will lead me home."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "When we\u0027ve been there ten thousand years,",
+        "Bright shining as the sun,",
+        "We\u0027ve no less days to sing God\u0027s praise",
+        "Than when we first begun."
+      ]
+    }
+  ]
+}

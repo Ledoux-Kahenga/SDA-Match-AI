@@ -1,0 +1,50 @@
+{
+  "number": "202",
+  "title": "Hail Him the King of Glory",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tell it to every kindred and nation,",
+        "Tell it far and near;",
+        "Earth\u0027s darkest night will fade with the dawning,",
+        "Jesus will soon appear."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Hail Him the King of glory,",
+        "Once the Lamb for sinners slain;",
+        "Tell, tell the wondrous story,",
+        "\"Jesus comes to reign.\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nations again in strife and commotion,",
+        "Warnings by the way;",
+        "Signs in the heavens, unerring omens,",
+        "Herald the glorious day."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Children of God look up with rejoicing;",
+        "Shout and sing His praise;",
+        "Bless\u0027d are they who, waiting and watching,",
+        "Look for the dawning rays."
+      ]
+    }
+  ]
+}

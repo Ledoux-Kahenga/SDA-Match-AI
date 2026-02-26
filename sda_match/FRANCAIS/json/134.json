@@ -1,0 +1,52 @@
+{
+  "number": "134",
+  "title": "Livre saint",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Livre saint, céleste Livre,",
+        "Mon plus précieux trésor,",
+        "Guide sûr que j\u0027aime à suivre,",
+        "Tu vaux plus que beaucoup d\u0027or.",
+        "Mon plus précieux trésor, (bis)",
+        "Tu vaux plus que beaucoup d\u0027or. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est toi, Bible bien-aimée,",
+        "qui me montres mon Sauveur,",
+        "Tu peux à l\u0027âme affamée",
+        "Procurer le vrai bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O puissante et sainte épée,",
+        "Marteau brisant les rochers,",
+        "Par toi mon âme frappée",
+        "A pleuré sur ses péchés."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, dans toutes mes détresses,",
+        "Dans mes larmes, ma douleur,",
+        "Par tes divines promesses,",
+        "Tu viens consoler mon coeur."
+      ]
+    }
+  ]
+}

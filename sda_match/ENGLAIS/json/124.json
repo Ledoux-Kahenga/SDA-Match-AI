@@ -1,0 +1,39 @@
+{
+  "number": "124",
+  "title": "Away in a Manger",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Away in a manger, no crib for a bed,",
+        "The little Lord Jesus laid down His sweet head.",
+        "The stars in the sky looked down where He lay,",
+        "The little Lord Jesus asleep in the hay."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The cattle are lowing, the Baby awakes,",
+        "But little Lord Jesus no crying He makes.",
+        "I love Thee, Lord Jesus, look down from the sky",
+        "And stay by my cradle til morning is nigh."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Be near me, Lord Jesus, I ask Thee to stay",
+        "Close by me forever, and love me, I pray.",
+        "Bless all the dear children in Thy tender care,",
+        "And take us to heaven, to live with Thee there."
+      ]
+    }
+  ]
+}

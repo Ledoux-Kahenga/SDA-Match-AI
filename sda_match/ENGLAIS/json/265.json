@@ -1,0 +1,50 @@
+{
+  "number": "265",
+  "title": "Breathe on Me, Breath of God",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Breathe on me, breath of God,",
+        "Fill me with life anew,",
+        "That I may love what Thou dost love,",
+        "And do what Thou wouldst do."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Breathe on me, breath of God,",
+        "Until my heart is pure,",
+        "Until with Thee I will one will,",
+        "To do and to endure."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Breathe on me, breath of God,",
+        "Till I am wholly Thine,",
+        "Until this earthly part of me",
+        "Glows with Thy fire divine."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Breathe on me, breath of God,",
+        "So shall I constant be,",
+        "And live with Thee the perfect life",
+        "Of Thine eternity."
+      ]
+    }
+  ]
+}

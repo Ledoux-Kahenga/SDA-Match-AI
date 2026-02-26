@@ -1,0 +1,58 @@
+{
+  "number": "109",
+  "title": "Il vient, il vient...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il vient, il vient, c\u0027est notre Rédempteur :",
+        "Hausse la voix pour chanter ton Sauveur!",
+        "Jérusalem, ville de l\u0027alliance,",
+        "Dis à Juda quelle est ton espérance.",
+        "Alléluia dans le saint lieu, (bis)",
+        "Car voici Jésus notre Dieu! (ter)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Fils du Très-Haut, son nom est glorlsux!",
+        "Dieu, par sa main, fit la terre et les cieux;",
+        "Du Tout-Puissant le Parole éternelle",
+        "A tout créé; tout subsiste par elle.",
+        "Jésus est grand : le Rédempteur (bis)",
+        "Est aussi le Dieu Créateur. (ter)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Devant Jésus tout coteau croulera;",
+        "Sur les puissants son bras dominera.",
+        "Tremblez, pécheurs, redoutez sa colère :",
+        "Il a pour vous un terrible salaire;",
+        "Car si Jésus est le Sauveur, (bis)",
+        "Il est le juge et le vengeur. (ter)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Comme un berger il paitra son troupeau;",
+        "Pour la brebis et pour le faible agneau",
+        "Il est toujours dans ses bras un asile.",
+        "C\u0027est aux petits qu\u0027il offre l\u0027Évangile.",
+        "Chante, Sion, dis désormais : (bis)",
+        "Jésus est Prince de la paix. (ter)"
+      ]
+    }
+  ]
+}

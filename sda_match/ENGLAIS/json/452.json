@@ -1,0 +1,39 @@
+{
+  "number": "452",
+  "title": "What Heavenly Music",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "What heavenly music steals over the sea!",
+        "Entrancing the senses like sweet melody!",
+        "\u0027Tis the voice of the angels borne soft on the air;",
+        "For me they are singing; their welcome I hear."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "On the banks of old Jordan, here gazing I stand,",
+        "And earnestly longing, I stretch forth my hand;",
+        "Send a convoy of angels, dear Jesus, I pray!",
+        "Let me join that sweet music; come, take me away."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Though dark are the waters and rough is the wave,",
+        "If Jesus permit, the wild surges I\u0027ll brave;",
+        "For that heavenly music hath ravished me so,",
+        "I must join in that chorus! I\u0027ll go! let me go!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "580",
+  "title": "This Little Light of Mine",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "This little light of mine, I\u0027m going to let it shine, (shine)",
+        "This little light of mine, I\u0027m going to let it shine, (shine)",
+        "This little light of mine, I\u0027m going to let it shine,",
+        "Let it shine, let it shine, let it shine."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Every where I go, I\u0027m going to let it shine, (shine)",
+        "Every where I go, I\u0027m going to let it shine, (shine)",
+        "Every where I go, I\u0027m going to let it shine,",
+        "Let it shine, let it shine, let it shine."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "All through the night, I\u0027m going to let it shine, (shine)",
+        "All through the night, I\u0027m going to let it shine, (shine)",
+        "All through the night, I\u0027m going to let it shine,",
+        "Let it shine, let it shine, let it shine."
+      ]
+    }
+  ]
+}

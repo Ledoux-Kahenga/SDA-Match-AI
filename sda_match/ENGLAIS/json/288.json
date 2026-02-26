@@ -1,0 +1,66 @@
+{
+  "number": "288",
+  "title": "I Am Going to Calvary",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I am going to Calvary.",
+        "Would you like to come with Me",
+        "All the way and back again?",
+        "You must follow the Leader then.",
+        "You must follow the Leader,",
+        "You must follow the Leader,",
+        "All the way and back again,",
+        "You must follow the Leader."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "If I wear a thorny crown,",
+        "If the soldiers knock Me down",
+        "Can I really be a king?",
+        "Love will answer everything",
+        "If you follow the Leader,",
+        "If you follow the Leader,",
+        "Love will answer everything",
+        "If you follow the Leader."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "When I go along the road,",
+        "I shall lift a heavy load.",
+        "I will carry a cross for you.",
+        "You will learn to carry it too",
+        "When you follow the Leader,",
+        "When you follow the Leader,",
+        "You will learn to carry it too",
+        "If you follow the Leader."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I am going to stretch My hands,",
+        "Reaching out to all the lands.",
+        "Can I really be a king?",
+        "Love\u0027s the Lord of everything,",
+        "When you follow the Leader,",
+        "When you follow the Leader,",
+        "Love\u0027s the Lord of everything",
+        "When you follow the Leader."
+      ]
+    }
+  ]
+}

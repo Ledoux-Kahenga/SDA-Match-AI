@@ -1,0 +1,61 @@
+{
+  "number": "474",
+  "title": "Take the Name of Jesus With You",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Take the Name of Jesus with you,",
+        "Child of sorrow and of woe,",
+        "It will joy and comfort give you;",
+        "Take it then, where\u0027er you go."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Precious Name, O how sweet!",
+        "Hope of earth and joy of Heav\u0027n.",
+        "Precious Name, O how sweet!",
+        "Hope of earth and joy of Heav\u0027n."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Take the Name of Jesus ever,",
+        "As a shield from every snare;",
+        "If temptations round you gather,",
+        "Breathe that holy Name in prayer."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O the precious Name of Jesus!",
+        "How it thrills our souls with joy,",
+        "When His loving arms receive us,",
+        "And His songs our tongues employ!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "At the Name of Jesus bowing,",
+        "Falling prostrate at His feet,",
+        "King of kings in heav\u0027n we\u0027ll crown Him,",
+        "When our journey is complete."
+      ]
+    }
+  ]
+}

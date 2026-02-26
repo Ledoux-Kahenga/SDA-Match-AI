@@ -1,0 +1,45 @@
+{
+  "number": "165",
+  "title": "La semaine a fui",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La semaine a fui, Seigneur!",
+        "Du repos le jour a lui.",
+        "Nous venons remplis d\u0027ardeur",
+        "Chercher ta face aujourd\u0027hui.",
+        "Ô festin doux et joyeux, (bis)",
+        "Avant-goût déjà des cieux! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Rédempteur toujours clément,",
+        "En qui seul est le bonheur,",
+        "Reçois-nous en pardonnant,",
+        "Viens et lave notre coeur.",
+        "Nous voulons dans ton amour (bis)",
+        "Te louer en ce saint jour. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ta présence dans ces lieux",
+        "À nos coeurs se fait sentir,",
+        "Et ta gloire, ô Dieu des cieux,",
+        "À nos yeux vient resplendir.",
+        "Reste avec nous chaque jour, (bis)",
+        "Conduis-nous dans ton amour (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "number": "161",
+  "title": "Throned Upon the Awful Tree",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Throned upon the awful tree,",
+        "Lamb of God, Your grief we see.",
+        "Darkness veils Your anguished face;",
+        "None its lines of woe can trace.",
+        "None can tell what pangs unknown",
+        "Hold You silent and alone."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Silent through those three dread hours,",
+        "Wrestling with the evil powers,",
+        "Left alone with human sin,",
+        "Gloom around You and within,",
+        "Till th\u0027appointed time is nigh,",
+        "Till the Lamb of God may die."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hark, that cry that peals aloud",
+        "Upward through the whelming cloud!",
+        "You, the Father\u0027s only Son,",
+        "You, His own anointed one,",
+        "You are asking- can it be?",
+        "\"Why have You forsaken Me?\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, should fear and anguish roll",
+        "Darkly o\u0027er our sinful soul,",
+        "You, who once were thus bereft",
+        "That Your own might ne\u0027er be left,",
+        "Teach us by that bitter cry",
+        "In the gloom to know You nigh."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "number": "122",
+  "title": "Hark! the Herald Angels Sing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hark! the herald angels sing,",
+        "\"Glory to the new born King,",
+        "Peace on earth, and mercy mild,",
+        "God and sinners reconciled!\"",
+        "Joyful, all ye nations rise,",
+        "Join the triumph of the skies;",
+        "With th\u0027 angelic host proclaim,",
+        "\"Christ is born in Bethlehem!\"",
+        "Hark! the herald angels sing,",
+        "\"Glory to the new born King!\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Christ, by highest heaven adored;",
+        "Christ, the everlasting Lord;",
+        "Late in time behold him come,",
+        "Offspring of a virgin\u0027s womb.",
+        "Veiled in flesh the Godhead see;",
+        "Hail th\u0027 incarnate Deity,",
+        "Pleased with us in flesh to dwell,",
+        "Jesus, our Immanuel.",
+        "Hark! the herald angels sing,",
+        "\"Glory to the new born King!\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hail the heaven-born Prince of Peace!",
+        "Hail the Sun of Righteousness!",
+        "Light and life to all he brings,",
+        "Risen with healing in His wings.",
+        "Mild He lays His glory by,",
+        "Born that we no more may die,",
+        "Born to raise us from the earth,",
+        "Born to give us second birth.",
+        "Hark! the herald angels sing,",
+        "\"Glory to the new born King!\""
+      ]
+    }
+  ]
+}

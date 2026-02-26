@@ -1,0 +1,51 @@
+{
+  "number": "555",
+  "title": "Cherchons dès l\u0027enfance",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Cherchons dès l\u0027enfance",
+        "Tout notre bonheur",
+        "Dans l\u0027obéissance,",
+        "Dans la paix du coeur.",
+        "Cette paix profonde",
+        "De Christ est le don",
+        "En Christ elle abonde",
+        "Avec le pardon."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "On a, dans la voie",
+        "Que Jésus ouvrit,",
+        "Paix, justice et joie",
+        "Par le Saint-Esprit.",
+        "Jésus nous appelle,",
+        "Aimons tous sa loi,",
+        "Et, remplis de zèle,",
+        "Marchons par la foi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Avec confiance",
+        "Suivons son appel;",
+        "Il est de l\u0027enfance",
+        "L\u0027ami paternel;",
+        "Doux est son empire,",
+        "Son joug est léger,",
+        "Laissons-nous conduire",
+        "Par ce bon berger."
+      ]
+    }
+  ]
+}

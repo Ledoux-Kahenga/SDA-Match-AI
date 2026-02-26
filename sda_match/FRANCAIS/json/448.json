@@ -1,0 +1,39 @@
+{
+  "number": "448",
+  "title": "Elle n\u0027est plus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Elle n\u0027est plus, elle est fanée,",
+        "Cette belle et charmante fleur;",
+        "Une seule et courte journée",
+        "À terni toute sa fraîcheur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi se flétrie notre vie,",
+        "Elle s\u0027échappe sans retour;",
+        "Comme la fleur de la prairie,",
+        "Son éclat ne dure qu\u0027un jour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais lorsque la fleur ainsi passe,",
+        "Et qu\u0027à toujours meurt sa beauté,",
+        "Le Seigneur pour nous, dans sa grâce,",
+        "À préparé l\u0027éternité."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "number": "035",
+  "title": "Que ne puis-je, ô mon Dieu",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Que ne puis-je, ô mon Dieu, Dieu de ma délivrance!",
+        "Remplir de ta louange et la terre et les cieux,",
+        "Les prendre pour témoins de ma reconnaissance",
+        "Et dire au monde entier combien je suis heureux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux quand je t\u0027écoute, et que cette parole",
+        "Qui dit: \"Lumière soit!\" et la lumière fut,",
+        "S\u0027abaisse jusqu\u0027à moi, m\u0027instruit et me console,",
+        "Et me dit: \"C\u0027est ici le chemin du salut.\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux quand je te parle, et que de ma poussière",
+        "Je fais monter vers toi omn hommage ou mon voeu,",
+        "Avec la liberté d\u0027un fils devant son père",
+        "Et le saint tremblement d\u0027un pécheur devant Dieu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux quand, saus les coups de ta verge fidèle,",
+        "Avec amour battu, je souffre avec amour;",
+        "Pleurant, mais sans douter de ta main paternelle;",
+        "Pleurant, mais sous la croix, pleurant, mais pour un jour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Heureux lorsque, attaqué par l\u0027ange de la chute,",
+        "Prenant la croix pour arme et l\u0027Agneau pour sauveur,",
+        "Je triomphe à genoux, et sors de cette lutte",
+        "Vainqueur, mais tout meurtri, tout meurtri, mais vainqueur",
+        "\u003cimg src\u003d\"sounder.gif\" alt border\u003d\"0\" align WIDTH\u003d\"20\" HEIGHT\u003d\"19\"\u003e\u003c/a\u003e"
+      ]
+    }
+  ]
+}

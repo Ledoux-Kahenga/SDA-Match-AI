@@ -1,0 +1,51 @@
+{
+  "number": "638",
+  "title": "The Wise May Bring Their Learning",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The wise may bring their learning,",
+        "The rich may bring their wealth,",
+        "And some may bring their greatness,",
+        "And some their strength and health:",
+        "We too would bring our treasures",
+        "To offer to the King,",
+        "We have no wealth or learning---",
+        "What shall we children bring?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "We\u0027ll bring Him hearts that love Him,",
+        "We\u0027ll bring Him thankful praise,",
+        "And young souls meekly striving",
+        "To follow in His ways:",
+        "And these be the treasures",
+        "We offer to the King,",
+        "And these are gifts that ever",
+        "The poorest child may bring."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We\u0027ll bring the little duties",
+        "We have to do each day;",
+        "We\u0027ll try our best to please Him",
+        "At home, at school, at play:",
+        "And better are these treasures",
+        "To offer to the King",
+        "Than richest gift without them:",
+        "Yet these a child may bring."
+      ]
+    }
+  ]
+}

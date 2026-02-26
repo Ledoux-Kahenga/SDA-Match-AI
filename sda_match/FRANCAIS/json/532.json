@@ -1,0 +1,62 @@
+{
+  "number": "532",
+  "title": "Entends-tu l\u0027appel du Maître?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entends-tu l\u0027appel du Maître?",
+        "Il te veut pour moissonneur;",
+        "Réponds-lui: «Oui, je veux être,",
+        "Ô Jésus, ton serviteur.»",
+        "La moisson est déjà mûre,",
+        "Les épis dorés sont pleins;",
+        "C\u0027est l\u0027instant où la nature",
+        "Aime à nous livrer ses biens."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Entends-tu l\u0027appel du Maître?",
+        "Il te veut pour moissonneur;",
+        "Réponds-lui: «Oui, je veux être,",
+        "Ô Jésus, ton serviteur.»"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Sous le soleil de l\u0027Afrique",
+        "Le païen meurt dans la nuit;",
+        "Jésus, ton roi pacifique,",
+        "A pourtant souffert pour lui.",
+        "Quitte, ô chrétien, ta patrie,",
+        "Pour servir au loin ton Roi!",
+        "Va dire, au prix de ta vie,",
+        "Ce que Jésus fit pour toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais, dans ta mission lointaine,",
+        "Tous ne peuvent s\u0027engager;",
+        "Ceux qui vont semer la graine,",
+        "Tu dois les encourager.",
+        "Ils ont besoin d\u0027argent : donne,",
+        "De soutien: prie pour eux,",
+        "Pour que l\u0027ouvrier moissonne",
+        "D\u0027un coeur vaillant et joyeux."
+      ]
+    }
+  ]
+}

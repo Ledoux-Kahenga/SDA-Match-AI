@@ -1,0 +1,39 @@
+{
+  "number": "030",
+  "title": "Je chanterai, Seigneur...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je chanterai, Seigneur, tes oeuvres magnifiques,",
+        "Ton auguste pouvoir, ta suprême grandeur;",
+        "Aux concerts de tes saints j\u0027unirai les cantiques",
+        "Que pour toi me dicte mon coeur. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! que de l\u0027Éternel la parole est féconde!",
+        "L\u0027univers fut jadis l\u0027ouvrage de sa voix;",
+        "II dit... les éléments, le ciel, la terre et l\u0027onde",
+        "Du néant sortent à la fois. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le monde passera: ce superbe édifice",
+        "Un jour s\u0027ébranlera jusqu\u0027en ses fondements.",
+        "Ta sagesse, grand Dieu! ta bonté, ta justice",
+        "Subsisteront dans tous Ies temps. (bis)"
+      ]
+    }
+  ]
+}

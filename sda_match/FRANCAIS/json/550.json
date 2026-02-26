@@ -1,0 +1,51 @@
+{
+  "number": "550",
+  "title": "J\u0027aime du soir les pures harmonies",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027aime du soir les pures harmonies",
+        "Et les parfums qui montent vers le ciel,",
+        "J\u0027unis ma voix à ces voix réunies",
+        "Pour célébrer le Seigneur Éternel.",
+        "Avec un doux sourire,",
+        "Le ciel semble nous dire,",
+        "Dans les adieux du jourqui fuit :",
+        "Pense à Dieu, crois en lui!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La fleur alors se penche sur sa tige",
+        "Pour exhaler ses suaves senteurs,",
+        "Et moi, je sens que cette heure m\u0027oblige",
+        "À bénir Dieu pour ses tendres faveurs.",
+        "À l\u0027âme recueillie",
+        "Répond sa voix amie,",
+        "Disant avec le jour qui fuit :",
+        "Pense à Dieu, crois en lui!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand du couchant l\u0027éclat pourpré s\u0027allume,",
+        "Les monts lointains se dressent en autels,",
+        "Et des vallons effacés dans la brume",
+        "Monte un soupir au Seigneur Éternel.",
+        "Dieu de sa voix propice,",
+        "Répond au sacrifice,",
+        "Dans les rayons du jour qui fuit :",
+        "Pense à Dieu, crois en lui!"
+      ]
+    }
+  ]
+}

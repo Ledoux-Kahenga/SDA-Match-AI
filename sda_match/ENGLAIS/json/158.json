@@ -1,0 +1,62 @@
+{
+  "number": "158",
+  "title": "Were You There?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Were you there when they crucified my Lord?",
+        "Were you there when they crucified my Lord?",
+        "O! Sometimes it causes me to",
+        "tremble, tremble, tremble.",
+        "Were you there when they crucified my Lord?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Were you there when they nailed Him to the tree?",
+        "Were you there when they nailed Him to the tree?",
+        "O! Sometimes it causes me to tremble, tremble, tremble.",
+        "Were you there when they nailed Him to the tree?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Were you there when they pierced Him in the side?",
+        "Were you there when they pierced Him in the side?",
+        "O! Sometimes it causes me to tremble, tremble, tremble.",
+        "Were you there when they pierced Him in the side?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Were you there when the sun refused to shine?",
+        "Were you there when the sun refused to shine?",
+        "O! Sometimes it causes me to tremble, tremble, tremble.",
+        "Were you there when the sun refused to shine?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Were you there when they laid Him in the tomb?",
+        "Were you there when they laid Him in the tomb?",
+        "O! Sometimes it causes me to tremble, tremble, tremble.",
+        "Were you there when they laid Him in the tomb?"
+      ]
+    }
+  ]
+}

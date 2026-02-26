@@ -1,0 +1,50 @@
+{
+  "number": "041",
+  "title": "O Splendor of God\u0027s Glory Bright",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O splendor of God\u0027s glory bright,",
+        "From light eternal bringing light;",
+        "O Light of life, light\u0027s living spring,",
+        "True day, all days illumining."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O Thou true Sun, on us Thy glance",
+        "Let fall in royal radiance;",
+        "The Spirit\u0027s sanctifying beam",
+        "Upon our earthly senses stream."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O joyful be the passing day",
+        "With thoughts as clear as morning\u0027s ray,",
+        "With faith like noontide shining bright,",
+        "Our souls unshadowed by the night."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dawn\u0027s glory gilds the earth and skies;",
+        "Let Him, our perfect morn, arise;",
+        "The Father\u0027s help His children claim,",
+        "And sing the Father\u0027s glorious name. Amen."
+      ]
+    }
+  ]
+}

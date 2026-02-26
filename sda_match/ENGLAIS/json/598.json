@@ -1,0 +1,72 @@
+{
+  "number": "598",
+  "title": "Watch, Ye Saints",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Watch, ye saints, with eyelids waking;",
+        "Lo! The powers of heaven are shaking;",
+        "Keep your lamps all trimmed and burning,",
+        "Ready for your Lord\u0027s returning."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Lo! He comes, lo! Jesus comes;",
+        "Lo! He come, He comes all glorious!",
+        "Jesus comes to reign victorious,",
+        "Lo! He comes, yes, Jesus comes."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lo! the promise of your Savior,",
+        "Pardoned sin and purchased favor,",
+        "Blood-washed robes and crowns of glory;",
+        "Haste to tell redemption\u0027s story."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Kingdoms at their base are crumbling,",
+        "Hark! His chariot wheels are rumbling;",
+        "Tell, O tell of grace abounding,",
+        "While the seventh trump is sounding."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Nations wane, though proud and stately;",
+        "Christ His kingdom hasteneth greatly;",
+        "Earth her latest pangs is summing;",
+        "Shout, ye saints, your Lord is coming."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sinners, come, while Christ is pleading;",
+        "Now for you He\u0027s interceding;",
+        "Haste, ere grace and time diminished",
+        "Shall proclaim the mystery finished."
+      ]
+    }
+  ]
+}

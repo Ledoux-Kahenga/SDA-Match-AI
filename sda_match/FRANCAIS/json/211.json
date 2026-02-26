@@ -1,0 +1,39 @@
+{
+  "number": "211",
+  "title": "Viens, ô Jésus! régner...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, ô Jésus! régner sur cette terre,",
+        "Viens te montrer puissant et glorieux;",
+        "Nous t\u0027attendons : reviens du haut des cieux",
+        "Sécher nos pleurs, finir notre misère. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ta sainteté du monde est méconnue;",
+        "Ton nom, ta loi, ton pouvoir, ta grandeur",
+        "Lui sont cachés; il refuse en son coeur",
+        "De te donner la gloire qui t\u0027est due. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Viens donc, ô Dieu! faire éclater ta gloire.",
+        "Que tout pécheur, incliné devant toi,",
+        "Te rende honneur, amour, comme à son roi;",
+        "Qu\u0027heureux captif il chante ta victoire. (bis)"
+      ]
+    }
+  ]
+}

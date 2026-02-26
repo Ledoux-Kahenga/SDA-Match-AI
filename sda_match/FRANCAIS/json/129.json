@@ -1,0 +1,61 @@
+{
+  "number": "129",
+  "title": "Esprit très saint",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Esprit très saint, puissant souffle de vie!",
+        "Dont la vertu dans les coeurs glorifie",
+        "Du Rédempteur l\u0027immense charité,",
+        "Descends sur nous, Esprit de vérité! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Toi qui nous peins Jésus, l\u0027Agneau victime",
+        "S\u0027offrant à Dieu pour expier le crime,",
+        "Esprit d\u0027amour! toi qui dis au pécheur :",
+        "« Sur cette croix, reconnais le Sauveur! » (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Viens déployer ta puissante efficace",
+        "Sur tes enfants, altérés de ta grâce;",
+        "Souffle en tous lieux, ô vent de l\u0027Éternel!",
+        "Viens ranimer les os secs d\u0027Israël! (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Consolateur gue Jésus nous envoie!",
+        "Oh! remplis-nous de ta céleste joie;",
+        "Affermis-nous et nous maintiens ta paix;",
+        "Veuille en nous tous demeurer à jamais! (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Guide assuré de celui qui t\u0027écoute!",
+        "Conduis nos pas dans la divine route;",
+        "Ranime en nous ta lumière et ton feu,",
+        "Fais de nos coeurs de vrais temples de Dieu! (bis)"
+      ]
+    }
+  ]
+}

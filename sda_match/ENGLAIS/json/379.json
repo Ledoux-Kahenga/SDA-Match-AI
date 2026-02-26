@@ -1,0 +1,39 @@
+{
+  "number": "379",
+  "title": "We Give This Child to You",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We give this child to You,",
+        "Our precious gift of love.",
+        "Help us to lead each step aright",
+        "With guidance from above."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O bless each child of Yours,",
+        "And grant when they are grown,",
+        "They will have learned to love Your way,",
+        "And choose it for their own."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We give ourselves to You,",
+        "And may Your Spirit fill",
+        "Our hearts and home, that all we do",
+        "Be subject to Your will."
+      ]
+    }
+  ]
+}

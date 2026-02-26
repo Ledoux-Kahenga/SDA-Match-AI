@@ -1,0 +1,51 @@
+{
+  "number": "115",
+  "title": "La trompette a retenti",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La trompette a retenti",
+        "( Écoutez, écoutez ),",
+        "Du ciel résonne ce cri :",
+        "Le Seigneur revient!",
+        "Oh! Toi qui sommeilles",
+        "( Écoutez, écoutez ),",
+        "Viens et te réveille:",
+        "Le Seigneur revient!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Entendez-vous le clairon?",
+        "( Écoutez, écoutez ),",
+        "L\u0027Épouse en connaît le son :",
+        "Jésus vient bientôt!",
+        "Et dans l\u0027allégresse",
+        "( Écoutez, écoutez ),",
+        "Son coeur dit sans cesse :",
+        "Jésus vient bientôt!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "La trompette retentit",
+        "( Écoutez, écoutez ),",
+        "Levez-vous, il est minuit,",
+        "Voici, l\u0027Époux vient!",
+        "Au banquet de fête",
+        "( Écoutez, écoutez ),",
+        "Que chacun s\u0027apprête :",
+        "Voici, l\u0027Époux vient!"
+      ]
+    }
+  ]
+}

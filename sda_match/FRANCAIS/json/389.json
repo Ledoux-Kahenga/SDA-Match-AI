@@ -1,0 +1,61 @@
+{
+  "number": "389",
+  "title": "Céleste Canaan",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Céleste Canaan, pays de la promesse,",
+        "Objet de mes désirs, vers toi tendent mes pas.",
+        "Dans ton heureux séjour, Il n\u0027est plus de tristesse,",
+        "De douleur, de trépas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jérusalem, tes murs ruissellent de lumière.",
+        "Ce sont des diamants, tous rares et choisis.",
+        "Oh! quel ravissemont quand l\u0027esprit considère",
+        "L\u0027éclat de tes parvis!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tes chemins sont d\u0027or fin; de perles sont tes portes,",
+        "Et chez toi rien d\u0027impur ne saurait pénétrer;",
+        "Mais par le Rédempteur les heureuses cohortes",
+        "Seules pourront entrer."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027ils soient bénis les tiens, qui gardent sur la terre",
+        "Tes saints commandements, ô Dieu de vérité!",
+        "Ils goûteront du fruit de l\u0027arbre salutaire",
+        "Dans la sainte Cité."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt de Canaan j\u0027atteindrai le rivage.",
+        "En cet heureux séjour où le péché n\u0027est plus,",
+        "La joie et le repos seront mon doux partage",
+        "Auprès de toi, Jésus."
+      ]
+    }
+  ]
+}

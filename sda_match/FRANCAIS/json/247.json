@@ -1,0 +1,66 @@
+{
+  "number": "247",
+  "title": "Reviens à ton Père...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens à ton Père,",
+        "Enfant égaré!",
+        "Dis-lui ta misère,",
+        "Dis-lui : « Jai péché. »",
+        "Toujours il pardonne",
+        "À qui se repent.",
+        "Pour toi lheure sonne,",
+        "Cest toi quil attend."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens à ton Père,",
+        "Ses biens sont pour toi.",
+        "Entends sa prière,",
+        "Reviens sans effroi!",
+        "Sa main sest tendue",
+        "Vers toi maintenant;",
+        "Sa voix bien connue",
+        "Dit : « Viens, mon enfant! »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens à ton Père,",
+        "Ici, tu péris,",
+        "Son eau désaltère :",
+        "Reviens à tout prix!",
+        "Oh! crois à sa grâce;",
+        "Sa paix est pour toi.",
+        "Chez lui, prends ta place,",
+        "Deviens fils du Roi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Reviens à ton Père,",
+        "Reviens, cest le port;",
+        "Reviens, et préfère",
+        "La vie à la mort.",
+        "Vois-tu, son coeur saigne",
+        "Devant ton malheur.",
+        "Viens donc, quil tétreigne",
+        "Enfin sur son coeur!"
+      ]
+    }
+  ]
+}

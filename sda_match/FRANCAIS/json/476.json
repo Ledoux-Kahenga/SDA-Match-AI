@@ -1,0 +1,66 @@
+{
+  "number": "476",
+  "title": "Quand tu sondes ta misère",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand tu sondes ta misère,",
+        "Quand tu dis : «Je suis perdu»,",
+        "Regarde à Jésus, mon frère,",
+        "Et prends-le pour ton salut.",
+        "Prends Jésus, prends Jésus,",
+        "Quand tu dis : «Je suis perdu»,",
+        "Prends Jésus, prends Jésus,",
+        "Prends Jésus pour ton salut."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand tu vois, brebis errante,",
+        "Que pour toi tout est danger;",
+        "Quand l\u0027avenir t\u0027épouvante,",
+        "Prends Jésus pour ton berger.",
+        "Prends Jésus, prends Jésus,",
+        "Quand pour toi tout est danger,",
+        "Prends Jésus, prends Jésus,",
+        "Prends Jésus pour ton berger."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand l\u0027ennemi t\u0027environne,",
+        "Quand tu sens ton coeur plier,",
+        "Quand la force t\u0027abandonne,",
+        "Prends Jésus pour bouclier.",
+        "Prends Jésus, prends Jésus,",
+        "Quand tu sens ton coeur plier,",
+        "Prends Jésus, prends Jésus,",
+        "Prends Jésus pour bouclier."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand la route est froide et sombre,",
+        "Descendant vers le tombeau;",
+        "Quand tu vas tout seul dans l\u0027ombre,",
+        "Prends Jésus pour ton flambeau.",
+        "Prends Jésus, prends Jésus,",
+        "Quand tu vas vers le tombeau,",
+        "Prends Jésus, prends Jésus,",
+        "Prends Jésus pour ton flambeau."
+      ]
+    }
+  ]
+}

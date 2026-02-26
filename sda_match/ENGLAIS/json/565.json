@@ -1,0 +1,45 @@
+{
+  "number": "565",
+  "title": "For the Beauty of the Earth",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For the beauty of the earth,",
+        "For the glory of the skies,",
+        "For the love which from our birth",
+        "Over and around us lies;",
+        "Lord of all, to Thee we raise",
+        "This our grateful song of praise."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "For the joy of human love,",
+        "Brother, sister, parent, child,",
+        "Friends on earth and friends above,",
+        "Pleasures pure and undefiled,",
+        "Lord of all, to Thee we raise",
+        "This our grateful song of praise."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "For the gift of Thy dear Son,",
+        "For the hope of heaven at last,",
+        "For the Spirit\u0027s victory won,",
+        "For the crown when life is past,",
+        "Lord of all, to Thee we raise",
+        "Songs of gratitude and praise."
+      ]
+    }
+  ]
+}

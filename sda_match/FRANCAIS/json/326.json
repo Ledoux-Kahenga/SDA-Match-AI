@@ -1,0 +1,66 @@
+{
+  "number": "326",
+  "title": "Ah! Donne à mon âme",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! Donne à mon âme",
+        "Plus de sainteté",
+        "Plus d\u0027ardente flamme,",
+        "De sérénité.",
+        "Plus de confiance,",
+        "Pour rester debout",
+        "Plus de patience,",
+        "Pour supporter tout!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Fais que je contemple",
+        "Sans cesse l\u0027Agneau,",
+        "Son vivant exemple,",
+        "Sa croix, son tombeau;",
+        "Sa grâce fidèle,",
+        "Son immense amour,",
+        "Sa gloire éternelle,",
+        "Son prochain retour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, à mes larmes",
+        "Tu veux compatir;",
+        "De toutes tes armes",
+        "Viens me revêtir;",
+        "Par plus de prières,",
+        "De zèle et de foi,",
+        "Que dans la lumière",
+        "Je marche avec toi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Donne à ton service",
+        "Un coeur plus joyeux,",
+        "Prompt au sacrifice,",
+        "Toujours sous tes yeux;",
+        "Qui chante et qui tremble,",
+        "Humble en sa faveur,",
+        "Un coeur qui ressemble",
+        "Au tien, mon Sauveur."
+      ]
+    }
+  ]
+}

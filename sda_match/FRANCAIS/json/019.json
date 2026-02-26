@@ -1,0 +1,76 @@
+{
+  "number": "019",
+  "title": "Du rocher de Jacob...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Du rocher de Jacob",
+        "Toute l\u0027oeuvre est parfaite;",
+        "Ce que sa bouche a dit,",
+        "Sa main l\u0027accomplira.",
+        "Alléluia! Alléluia! (bis)",
+        "Car il est notre Dieu (ter)",
+        "Notre haute retraite."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est pour l\u0027éternité",
+        "Que le Seigneur nous aime;",
+        "Sa grâce en notre coeur",
+        "Jamais ne cessera.",
+        "Alléluia! Alléluia! (bis)",
+        "Car il est notre espoir (ter)",
+        "Notre bonheur suprême."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De tous nos ennemis",
+        "Il sait quel est le nombre",
+        "Son bras combat pour nous",
+        "Et nous délivrera.",
+        "Alléluia! Alléluia! (bis)",
+        "Les méchants devant lui (ter)",
+        "S\u0027enfuiront comme une ombre."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Notre sépulcre aussi",
+        "Connaîtra sa victoire;",
+        "Sa voix au dernier jour",
+        "Nous ressuscitera.",
+        "Alléluia! Alléluia! (bis)",
+        "Pour nous ses rachetés, (ter)",
+        "La mort se change en gloire."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Louons donc l\u0027Éternel,",
+        "Notre Dieu, notre Père",
+        "Le Seigneur est pour nous,",
+        "Contre nous qui sera?",
+        "Alléluia! Alléluia! (bis)",
+        "Triomphons en Jésus (ter)",
+        "Et vivrons pour lui plaire."
+      ]
+    }
+  ]
+}

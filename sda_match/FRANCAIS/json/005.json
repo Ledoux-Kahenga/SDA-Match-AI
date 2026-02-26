@@ -1,0 +1,66 @@
+{
+  "number": "005",
+  "title": "Miséricorde et grâce",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Miséricorde et grâce, ô Dieu des cieux!",
+        "Un grand pécheur implore ta clémence;",
+        "Use en ce jour de ta douceur immense",
+        "Pour abolir mes crimes odieux.",
+        "Daigne, ô Seigneur ! effacer avec soin",
+        "De mon péché la tache si profonde,",
+        "Et fais-moi grâce en ce pressant besoin;",
+        "Sur ta bonté tout mon espoir se fonde."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mon coeur, rempli de tristesse et d\u0027effroi,",
+        "Connaît sa faute et sent qu\u0027elle est énorme",
+        "Mon crime, hélas ! sous sa plus laide forme,",
+        "Me suit partout et se présente à moi.",
+        "Contre toi seul j\u0027ai commis ce forfait,",
+        "C\u0027est à toi seul de punir mon offense;",
+        "Et si tu veux me punir, en effet,",
+        "Tu paraîtras juste dans ta sentence."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De mon péché, délivre-moi, Seigneur;",
+        "Lave mon âme, efface ma souillure;",
+        "Tu te plairas à la voir ainsi pure,",
+        "Et l\u0027emportant sur la neige en blancheur.",
+        "Si ta pitié, m\u0027exaucant aujourd\u0027hui,",
+        "Scelle en mon coeur la grâce que j\u0027implore,",
+        "Mes os brisés, après un long ennui,",
+        "Pourront en toi se raffermir encore."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Pour t\u0027apaiser, s\u0027il me fallait offrir",
+        "Sur ton autel un sanglant sacrifice,",
+        "Je l\u0027offrirais, Seigneur, mais ta justice",
+        "À de tels dons ne prend point de plaisir.",
+        "L\u0027humble pécheur qui s\u0027accuse tout bas,",
+        "Voilà celui que ta pitié console ;",
+        "Ô Dieu très saint ! tu ne méprises pas",
+        "Un coeur brisé qui tremble à ta Parole."
+      ]
+    }
+  ]
+}

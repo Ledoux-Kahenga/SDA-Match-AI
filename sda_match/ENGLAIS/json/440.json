@@ -1,0 +1,50 @@
+{
+  "number": "440",
+  "title": "How Cheering Is the Christian\u0027s Hope",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "How cheering is the Christian\u0027s hope,",
+        "While toiling here below!",
+        "It bouys us up while this passing through",
+        "This wilderness of woe,"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "It bouys us up while passing through",
+        "This wilderness of woe,",
+        "It bouys us up while passing through",
+        "This wilderness of woe."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "It points us to a land of rest,",
+        "Where saints with Christ will reign;",
+        "Where we shall meet the loved of earth,",
+        "And never part again."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Fly, lingering moments, fly, O, fly,",
+        "Dear Savior, quickly come!",
+        "We long to see Thee as Thou art,",
+        "And reach that blissful home."
+      ]
+    }
+  ]
+}

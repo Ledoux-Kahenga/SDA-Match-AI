@@ -1,0 +1,71 @@
+{
+  "number": "018",
+  "title": "Dieu fort et grand!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu fort et grand, tu vois toute ma vie,",
+        "Tu m\u0027as connu, tu m\u0027as sondé des cieux.",
+        "Où puis-je fuir ta science infinie?",
+        "Éternel Roi, tu me suis en tous lieux.",
+        "Où puis-je fuir ta science infinie?",
+        "Éternel Roi, tu me suis en tous lieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Soit que je marche ou bien que je m\u0027arrête,",
+        "Voici Seigneur, tu te tiens près de moi;",
+        "Et pour parler quand ma langue s\u0027apprête,",
+        "Tout mon dessein est déjà devant toi.",
+        "Et pour parler quand ma langue s\u0027apprête,",
+        "Tout mon dessein est déjà devant toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vivant ou mort, dans les cieux, sur la terre,",
+        "Ceint de lumière ou ceint d\u0027obscurité,",
+        "Partout ta main peut me saisir, ô Père!",
+        "Partout sur moi ton oeil est arrêté.",
+        "Partout ta main peut me saisir, ô Père!",
+        "Partout sur moi ton oeil est arrêté."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta pensée est donc mystérieuse!",
+        "Je ne saurais mesurer la hauteur;",
+        "À mes regards ton oeuvre est merveilleuse,",
+        "Et, confondu, j\u0027adore ta grandeur.",
+        "À mes regards ton oeuvre est merveilleuse,",
+        "Et, confondu, j\u0027adore ta grandeur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Connaître, ô Dieu! ton amour, ta puissance,",
+        "Sur mon sentier voir briller ta splendeur,",
+        "Fonder sur toi toute mon espérance,",
+        "Sont les seuls biens que désire mon coeur.",
+        "Fonder sur toi toute mon espérance,",
+        "Sont les seuls biens que désire mon coeur."
+      ]
+    }
+  ]
+}

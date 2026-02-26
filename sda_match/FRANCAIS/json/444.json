@@ -1,0 +1,61 @@
+{
+  "number": "444",
+  "title": "Toi dont les cieux des cieux...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toi dont les cieux sont le vrai sanctuaire",
+        "Que l\u0027espace et le temps ne peuvent contenir,",
+        "Descends, par ton Esprit, dans ce temple de pierre,",
+        "Où nous viendrons prier, adorer et bénir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Que ta sainte Parole y soit seule annoncée!",
+        "Que ta voix dominant toutes les autres voix,",
+        "Troublant le coeur léger, calmant l\u0027âme angoissée,",
+        "Les amène captifs, à l\u0027ombre de la croix!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que ton nom soit chanté sous ces voûtes bénies!",
+        "Qu\u0027en y prêchant la grâce on proclame ta loi!",
+        "Qu\u0027on t\u0027aime en te craignant, ô Dieu qui nous convies",
+        "A ce suprême honneur du salut par la foi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Que le pain soit rompu sur cette table sainte,",
+        "Que la coupe sacrée abreuve les croyants;",
+        "Que leur nombre grandisse et que, dans cette enceinte,",
+        "Beaucoup d\u0027aveugles-nés deviennent des voyants!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Fais-nous goûter ici, divin Maître des âmes,",
+        "Nos plaisirs les plus saints, nos instants les meilleurs;",
+        "Sur nos fronts inclinés, fais descendre tes flammes;",
+        "Un jour dans tes parvis vaut mieux que mille ailleurs!"
+      ]
+    }
+  ]
+}

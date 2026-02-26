@@ -1,0 +1,66 @@
+{
+  "number": "243",
+  "title": "Ô vous qui n\u0027avez pas la paix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô vous qui n\u0027avez pas la paix",
+        "Venez, Jésus la donne,",
+        "Pure, profonde et pour jamais;",
+        "Venez, Jésus pardonne.",
+        "Quand Jésus remplit un coeur",
+        "Il déborde de bonheur,",
+        "Et l\u0027effroi ne l\u0027atteint plus.",
+        "Jésus, Jésus, Jésus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vous qui tombez à chaque pas,",
+        "Venez, Jésus délivre;",
+        "Celui qui se jette en ses bras",
+        "Peut à toujours le suivre.",
+        "Quand Jésus remplit un coeur",
+        "Il déborde de bonheur,",
+        "Car il ne chancelle plus.",
+        "Jésus, Jésus, Jésus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vous qui doutez du lendemain,",
+        "Venez, Jésus rassure;",
+        "Pas à pas, la main dans sa main,",
+        "La route devient sûre.",
+        "Quand Jésus remplit un coeur",
+        "Il déborde de bonheur,",
+        "La crainte ne l\u0027atteint plus.",
+        "Jésus, Jésus, Jésus!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Vous qui tremblez sous la terreur",
+        "Que la mort vous inspire,",
+        "Venez, votre Libérateur",
+        "A détruit son empire.",
+        "Avec lui nous revivrons",
+        "Avec lui nous régnerons,",
+        "Et la mort ne sera plus.",
+        "Jésus, Jésus, Jésus!"
+      ]
+    }
+  ]
+}

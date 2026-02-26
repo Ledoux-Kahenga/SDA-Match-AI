@@ -1,0 +1,50 @@
+{
+  "number": "050",
+  "title": "Abide With Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Abide with me; fast falls the eventide;",
+        "The darkness deepens; Lord with me abide!",
+        "When other helpers fail and comforts flee,",
+        "Help of the helpless, O abide with me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Swift to its close ebbs out life\u0027s little day;",
+        "Earth\u0027s joys grow dim; its glories pass away;",
+        "Change and decay in all around I see;",
+        "O Thou who changest not, abide with me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I need Thy presence every passing hour.",
+        "What but Thy grace can foil the tempter\u0027s power?",
+        "Who, like Thyself, my guide and stay can be?",
+        "Through cloud and sunshine, Lord, abide with me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I fear no foe, with Thee at hand to bless;",
+        "Ills have no weight, and tears no bitterness.",
+        "Where is death\u0027s sting? Where, grave, thy victory?",
+        "I triumph still, if Thou abide with me!"
+      ]
+    }
+  ]
+}

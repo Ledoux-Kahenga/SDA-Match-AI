@@ -1,0 +1,61 @@
+{
+  "number": "515",
+  "title": "The Lord Is My Light",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is my light; then why should I fear?",
+        "By day and by night His presence is near;",
+        "He is my salvation from sorrow and sin;",
+        "This blessed persuasion the Spirit brings in."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "The Lord is my light, my joy, and my song;",
+        "By day and by night He leads me along;",
+        "The Lord is my light, my joy, and my song;",
+        "By day and by night He leads me along."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is my light; though clouds may arise,",
+        "Faith, stronger than sight, looks up to the skies",
+        "Where Jesus forever in glory doth reign:",
+        "Then how can I ever in darkness remain?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is my light, the Lord is my strength;",
+        "I know in His might I\u0027ll conquer at length;",
+        "My weakness in mercy He covers with power,",
+        "And, walking by faith, He upholds me each hour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is my light, my all and in all;",
+        "There is in His sight no darkness at all;",
+        "He is my Redeemer, my Savior and King;",
+        "With saints and with angels His praises I sing."
+      ]
+    }
+  ]
+}

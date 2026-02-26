@@ -1,0 +1,54 @@
+{
+  "number": "637",
+  "title": "Sur nos monts",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur nos monts quand le soleil",
+        "Annonce un brillant réveil",
+        "Et prédit d\u0027un plus beau jour",
+        "Le retour,",
+        "Les beautés de la patrie",
+        "Parlent à l\u0027âme attendrie;",
+        "Au ciel montent plus joyeux, (bis)",
+        "Les accents d\u0027un coeur pieux,",
+        "Les accents d\u0027un coeur, d\u0027un coeur pieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsqu\u0027un doux rayon du soir",
+        "Joue encor dans le bois noir,",
+        "Le coeur se sent plus heureux",
+        "Près de Dieu.",
+        "Loin des vains bruits de la plaine,",
+        "L\u0027âme en paix est plus sereine;",
+        "Au ciel montent plus joyeux, (bis)",
+        "Les accents d\u0027un coeur pieux,",
+        "Les accents d\u0027un coeur, d\u0027un coeur pieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque dans la sombre nuit",
+        "La foudre éclate avec bruit,",
+        "Notre coeur pressent encor",
+        "Le Dieu fort.",
+        "Dans l\u0027orage et la détresse,",
+        "Il est notre forteresse.",
+        "Offrons-lui des coeurs pieux, (bis)",
+        "Dieu nous bénira des cieux,",
+        "Dieu nous bénira du haut des cieux."
+      ]
+    }
+  ]
+}

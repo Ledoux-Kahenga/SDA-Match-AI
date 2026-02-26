@@ -1,0 +1,50 @@
+{
+  "number": "013",
+  "title": "Je lève les yeux...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je lève les yeux vers les monts que j\u0027aime;",
+        "D\u0027où peut me venir ici les secours?",
+        "Le secours me vient de l\u0027Éternel même,",
+        "Du Dieu qui créa les nuits et les jours."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pourra-t-il souffrir que ton pied chancelle?",
+        "Ton gardien peut-il sommeiller jamais?",
+        "Non, il ne dort pas, le gardien fidèle,",
+        "Celui qui maintient Israël en paix."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour toi l\u0027Éternel est une retraite;",
+        "Il te sert à droite et d\u0027ombre et d\u0027appui :",
+        "Le soleil ne peut frapper sur ta tête,",
+        "Ni la lune à l\u0027heure où le jour a fui..."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Il te gardera de tout mal possible;",
+        "Il garde ton âme, il garde tes jours;",
+        "Il te gardera ! Rentre et sors paisible :",
+        "L\u0027Éternel sur toi veillera toujours."
+      ]
+    }
+  ]
+}

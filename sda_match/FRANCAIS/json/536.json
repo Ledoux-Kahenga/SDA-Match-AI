@@ -1,0 +1,50 @@
+{
+  "number": "536",
+  "title": "Sentinelle vigilante",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sentinelle vigilante",
+        "Qu\u0027en est-il donc de la nuit?",
+        "Dis à l\u0027âme somnolente",
+        "Que déjà le matin luit!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "La nuit passe,",
+        "Le matin du grand jour luit!",
+        "Sentinelle, sois au poste",
+        "Jour et nuit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Les gardes sur la muraille",
+        "Nous l\u0027on dit, entendez-vous?",
+        "Au loin gronde la bataille,",
+        "Tout est sombre autour de nous"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Point de repos, de relâche,",
+        "Rachetés de l\u0027Éternel.",
+        "Travaillez à votre tâche,",
+        "Car Jésus revient du ciel!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "394",
+  "title": "Far From All Care",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Far from all care we hail the Sabbath morning;",
+        "O\u0027er waving fields and from the distant sea",
+        "Swell notes of praise in harmony resounding",
+        "As all creation turns her heart to Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Though man alone, Lord, of Thy great creation",
+        "Fails now to laud Thee for Thy love and power,",
+        "Yet still a remnant love Thee and remember",
+        "Thy holy law and each sweet Sabbath hour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of the Sabbath, Savior and Creator,",
+        "Calm now the throbbings of each troubled breast.",
+        "Speak to our hearts the peace of Thy commandments,",
+        "Breathe on each soul fair Eden\u0027s hallowed rest."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Strong in Thy might and quiet in Thy meekness,",
+        "May we Thine image bear from day to day.",
+        "Then may we enter pearly gates eternal",
+        "And sing redemption\u0027s song each Sabbath day."
+      ]
+    }
+  ]
+}

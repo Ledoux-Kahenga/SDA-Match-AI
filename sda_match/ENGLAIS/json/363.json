@@ -1,0 +1,51 @@
+{
+  "number": "363",
+  "title": "Lord, Whose Love in Humble Service",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, whose love in humble service",
+        "Bore the weight of human need,",
+        "Who upon the cross, forsaken,",
+        "Worked Your mercy\u0027s perfect deed:",
+        "We, Your servants, bring the worship",
+        "Not of voice alone, but heart;",
+        "Consecrating to Your purpose",
+        "Every gift which You impart."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Still Your children wander homeless;",
+        "Still the hungry cry for bread;",
+        "Still the captives long for freedom;",
+        "Still in grief we mourn our dead.",
+        "As you, Lord, in deep compassion",
+        "Healed the sick and freed the soul,",
+        "By Your Spirit send Your power",
+        "To our world to make it whole."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "As we worship, grant us vision,",
+        "Till your love\u0027s revealing light",
+        "In its height and depth and greatness",
+        "Dawns upon our quickened sight,",
+        "Making known the needs and burdens",
+        "Your compassion bids us bear,",
+        "Stirring us to ardent service,",
+        "Your abundant life to share."
+      ]
+    }
+  ]
+}

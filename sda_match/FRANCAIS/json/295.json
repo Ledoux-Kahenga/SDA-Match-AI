@@ -1,0 +1,66 @@
+{
+  "number": "295",
+  "title": "Je dois voyager...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je dois voyager au monde",
+        "Comme un esquif sur les eaux,",
+        "Et la tempête qui gronde",
+        "Déjà fait mugir les flots.",
+        "Choeur",
+        "Christ est ma vie,",
+        "Il est mon Roi.",
+        "Toujours il prie",
+        "Notre Père pour moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il ma donné la boussole",
+        "Qui, sans erreur, pointe au port :",
+        "Cest sa vivante Parole;",
+        "Avec elle, point de mort!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si le vent m\u0027est favorable,",
+        "Si mon ciel est clair et pur,",
+        "Ce pilote charitable",
+        "Me dit : « Veille! rien nest sûr! »"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et si vient le sombre orage,",
+        "Si tout semble menacant,",
+        "Mon pilote m\u0027encourage",
+        "De son regard tout-puissant."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne crains donc ni naufrage,",
+        "Ni pirates, ni récif;",
+        "Jai déjà reçu le gage",
+        "Du salut de mon esquif."
+      ]
+    }
+  ]
+}

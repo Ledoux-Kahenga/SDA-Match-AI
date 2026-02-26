@@ -1,0 +1,61 @@
+{
+  "number": "496",
+  "title": "J\u0027entends ta douce voix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027entends ta douce voix,",
+        "Jésus, je viens à toi.",
+        "Je viens, ô Sauveur, lave-moi",
+        "Dans le sang de ta Croix!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jésus, Roi des rois,",
+        "Qui mourus pour moi,",
+        "Je veux mourir avec toi,",
+        "Avec toi sur la croix"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027entends ta douce voix,",
+        "Qui me dit: «Crois en moi!»",
+        "Je crois,Seigneur, soutiens ma foi,",
+        "Tiens-moi près de ta croix."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027entends ta douce voix,",
+        "Elle pénètre en moi",
+        "Et me dit d\u0027aimer comme toi",
+        "De l\u0027amour de la Croix!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027entends ta douce voix,",
+        "Toi qui mourus pour moi.",
+        "Seigneur, que je m\u0027unisse à toi",
+        "Dans ta mort, par la foi!"
+      ]
+    }
+  ]
+}

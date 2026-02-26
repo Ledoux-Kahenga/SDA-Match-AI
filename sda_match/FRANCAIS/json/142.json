@@ -1,0 +1,61 @@
+{
+  "number": "142",
+  "title": "L\u0027Église est étrangère...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027Église est étrangère",
+        "Maintenant, ici-bas;",
+        "Mais bientôt sur la terre",
+        "Cesseront ses combats."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oui, le repos s\u0027apprête",
+        "Et le ciel va s\u0027ouvrir;",
+        "Levons, levons la tête;",
+        "Le seigneur va venir.(bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est un époux, un frère,",
+        "C\u0027est un roi glorieux,",
+        "Éclatant de lumière,",
+        "Oui descendra des cieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quelques instants encore :",
+        "Nous verrons son retour.",
+        "Déjà blanchit l\u0027aurore",
+        "De ce bienheureux jour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Viens! ton peuple fidèle,",
+        "Les yeux fixés en haut,",
+        "Te désire et t\u0027appelle :",
+        "Viens, Jésus! viens bientôt!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "number": "120",
+  "title": "There\u0027s a Song in the Air",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s a song in the air!",
+        "There\u0027s a star in the sky!",
+        "There\u0027s a mother\u0027s deep prayer",
+        "And a baby\u0027s low cry!",
+        "And the star rains its fire",
+        "While the beautiful sing,",
+        "For the manger of Bethlehem",
+        "Cradles a King!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s a tumult of joy",
+        "O\u0027er the wonderful birth,",
+        "For the virgin\u0027s sweet boy",
+        "Is the Lord of the earth.",
+        "Aye! the star rains its fire",
+        "While the beautiful sing,",
+        "For the manger of Bethlehem",
+        "Cradles a King!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In the light of that star",
+        "Lie the ages impearled;",
+        "And that song from afar",
+        "Has swept over the world.",
+        "Every hearth is aflame",
+        "And the beautiful sing",
+        "In the homes of the nations",
+        "That Jesus is King!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "We rejoice in the light,",
+        "And we echo the song",
+        "That comes down through the night",
+        "From the heavenly throng.",
+        "Aye! we shout to the lovely evangel they bring,",
+        "And we greet in His cradle",
+        "Our Savior and King!"
+      ]
+    }
+  ]
+}

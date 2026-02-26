@@ -1,0 +1,50 @@
+{
+  "number": "416",
+  "title": "Je viens, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je viens, Seigneur, au soir d\u0027une journée",
+        "Qu\u0027en ton amour tu m\u0027as encor donnée,",
+        "Je viens chercher le regard de ta face,",
+        "Ta paix, ta grâce."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De tes bienfaits tu couronnes me vie,",
+        "Et dans ce jour ma coupe en fut remplie;",
+        "J\u0027adore, ô Dieu! ta bonté paternelle,",
+        "Ta main fidèle."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais trop souvent encore je t\u0027offense",
+        "Prolonge, ô Dieu! ta longue patience.",
+        "Vois, ton enfant à tes pieds s\u0027humilie :",
+        "Pardonne, oublie!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et quand viendra pour moi la nuit dernière,",
+        "Quand finira ma terrestre carrière,",
+        "Que je m\u0027endorme en paix, dans ta lumière.",
+        "O divin Père!"
+      ]
+    }
+  ]
+}

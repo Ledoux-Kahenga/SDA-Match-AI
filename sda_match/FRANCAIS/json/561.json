@@ -1,0 +1,50 @@
+{
+  "number": "561",
+  "title": "Je suis la lumière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je suis la lumière,",
+        "A dit le Seigneur",
+        "Avec moi, mon frère,",
+        "Ouvre-lui ton coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Le monde est plein d\u0027ombre :",
+        "Brillons, brillons bien,",
+        "Toi dans ton coin sombre,",
+        "Et moi dans le mien."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si la pure flamme",
+        "Parfois baisse un peu,",
+        "Veillons sur notre âme,",
+        "Ravivons le feu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le jour se voile",
+        "Au clair firmament,",
+        "La plus humble étoile",
+        "Brille doucement."
+      ]
+    }
+  ]
+}

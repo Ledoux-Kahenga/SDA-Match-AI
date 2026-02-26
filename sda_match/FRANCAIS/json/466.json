@@ -1,0 +1,72 @@
+{
+  "number": "466",
+  "title": "Laisse ta folie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Laisse ta folie,",
+        "Enfant égaré;",
+        "Reviens à la vie,",
+        "Sois délivré."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Âme prisonnière,",
+        "Pense à la maison",
+        "De ton Dieu, ton Père,",
+        "Crois au pardon."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu t\u0027en vas sans joie,",
+        "Sans Dieu, sans ami;",
+        "Ton âme est la proie",
+        "De l\u0027ennemi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Saisis la main forte",
+        "De Christ, le Sauveur,",
+        "Le don qu\u0027il t\u0027apporte,",
+        "C\u0027est le bonheur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le sang du calvaire",
+        "Couvre ton passé,",
+        "Brise l\u0027adversaire,",
+        "Cruel, rusé."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "À la sainte fête",
+        "Par Christ introduit,",
+        "Là, ta place est prête,",
+        "Tout près de lui."
+      ]
+    }
+  ]
+}

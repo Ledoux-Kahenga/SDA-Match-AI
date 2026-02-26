@@ -1,0 +1,28 @@
+{
+  "number": "605",
+  "title": "Louez l\u0027Éternel en tous lieux",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Louez l\u0027Éternel en tous lieux",
+        "Lui qui créa le firmament;",
+        "Louez, louez-le constamment,",
+        "Louez-le jusque dans les cieux"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Unissez aux plus belles voix",
+        "Et la trompette et le hautbois,",
+        "Faites résonner tour à tour",
+        "Et la musette et le tambour."
+      ]
+    }
+  ]
+}

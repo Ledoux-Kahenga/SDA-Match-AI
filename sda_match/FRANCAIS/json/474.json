@@ -1,0 +1,51 @@
+{
+  "number": "474",
+  "title": "Pendant les jours de ta jeunesse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pendant les jours de ta jeunesse,",
+        "Pense à ton Créateur,",
+        "Lorsque la vie en sa richesse",
+        "Est comme un arbre en feur.",
+        "Pendant que le printemps rayonne",
+        "Et que ton ciel est bleu,",
+        "Il faut qu\u0027à Dieu ton coeur se donne,",
+        "Confiant et joyeux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pendant les jours de ta jeunesse,",
+        "combats le bon combat.",
+        "Contre le mal lutte sans cesse,",
+        "Comme un vaillant soldat.",
+        "Ne laisse jamais l\u0027adversaire",
+        "Pénétrer en ton coeur;",
+        "Marche avec Dieu dans la lumière,",
+        "En lui sois vainqueur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pendant les jours de ta jeunesse,",
+        "Prépare l\u0027avenir,",
+        "Longtemps avant que le jour baisse",
+        "La moisson va venir.",
+        "Chacun récolte ce qu\u0027il sème,",
+        "Sème le bien toujours.",
+        "Mais le bien n\u0027est pas en toi-même;",
+        "Que Dieu soit ton secours."
+      ]
+    }
+  ]
+}

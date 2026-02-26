@@ -1,0 +1,66 @@
+{
+  "number": "502",
+  "title": "Oui, Jésus, c\u0027est vers toi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, Jésus, c\u0027est vers toi,",
+        "Toujours plus haut!",
+        "Que s\u0027élève ma foi,",
+        "Toujours plus haut!",
+        "Libre de tout lien,",
+        "Poursuivant le seul bien,",
+        "Mon regard sur le tien,",
+        "Toujours plus haut!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tu calmes la douleur,",
+        "Toujours plus haut!",
+        "Tu satisfais le coeur,",
+        "Toujours plus haut!",
+        "Das les rudes combats,",
+        "Les clameurs d\u0027ici-bas,",
+        "Tu diriges mes pas",
+        "Toujours plus haut!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, c\u0027est là mon soupir,",
+        "Toujours plus haut!",
+        "Tu connais mon désir,",
+        "Toujours plus haut!",
+        "Perçant l\u0027obscurité,",
+        "Montre-moi ta clarté,",
+        "Ta divine beauté,",
+        "Toujours plus haut!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Marche, me dit Jésus,",
+        "Toujours plus haut!",
+        "Oh ! ne t\u0027arrête plus,",
+        "Toujours plus haut.",
+        "Bientôt je reviendrai",
+        "Et te délivrerai.",
+        "Oui, je t\u0027introduirai",
+        "Chez moi, là-haut!"
+      ]
+    }
+  ]
+}

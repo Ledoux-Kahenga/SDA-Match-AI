@@ -1,0 +1,54 @@
+{
+  "number": "113",
+  "title": "Il revient sur la nuée",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il revient sur la nuée,",
+        "Celui qui mourut pour nous.",
+        "Des anges la sainte armée",
+        "Suit le glorieux Époux.",
+        "Alléluia! Jésus vient régner sur tous. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tout oeil peut voir le Messie",
+        "Venir en vainqueur, en roi.",
+        "Le méchant dans sa folie",
+        "Le contemple avec effroi.",
+        "Alléluia  Jésus vient régner sur moi. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Les rachetes pleins de joie",
+        "Acclament leur Rédempteur;",
+        "Ils ont retrouvé la voie",
+        "Du salut et du bonheur.",
+        "Alleluia! Jésus revient en vainqueur. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À genoux devant ton trône",
+        "Tous t\u0027adorent dans le ciel.",
+        "Prends ton sceptre et ta couronne",
+        "Pour régner, Emmanuel.",
+        "Alléluia! C\u0027est le royaume éternel!"
+      ]
+    }
+  ]
+}

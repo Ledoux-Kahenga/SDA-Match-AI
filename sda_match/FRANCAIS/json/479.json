@@ -1,0 +1,61 @@
+{
+  "number": "479",
+  "title": "Viens, viens à Jésus!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, viens à Jésus!",
+        "Il est l\u0027ami fidèle,",
+        "Il pardonne au rebelle,",
+        "Oh! viens à Jésus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, viens à Jésus!",
+        "Il est l\u0027amour suprême,",
+        "Viens à celui qui t\u0027aime,",
+        "Oh! viens à Jésus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, viens à Jésus!",
+        "Il veut sauver ton âme.",
+        "Que ton coeur le réclame,",
+        "Oh! viens à Jésus!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, viens à Jésus!",
+        "Lui-même te convie,",
+        "Lui-seul donne la vie.",
+        "Oh! viens à Jésus!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Viens, viens à Jésus!",
+        "Sa promesse est fidèle;",
+        "Fuis la mort éternelle,",
+        "Oh! viens à Jésus!"
+      ]
+    }
+  ]
+}

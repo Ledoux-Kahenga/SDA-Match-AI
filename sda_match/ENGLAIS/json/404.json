@@ -1,0 +1,50 @@
+{
+  "number": "404",
+  "title": "Now Let Us From This Table Rise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Now let us from this table rise",
+        "Renewed in body, mind, and soul;",
+        "With Christ we die and live again,",
+        "His selfless love has made us whole."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "With minds alert, upheld by grace,",
+        "To spread the word in speech and deed,",
+        "We follow in the steps of Christ,",
+        "At one with all in hope and need."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "To fill each human house with love,",
+        "It is the sacrament of care;",
+        "The work that Christ began to do",
+        "We humbly pledge ourselves to share."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Then grant us courage, Father God,",
+        "To choose again the pilgrim way",
+        "And help us to accept with joy",
+        "The challenge of tomorrow\u0027s day."
+      ]
+    }
+  ]
+}

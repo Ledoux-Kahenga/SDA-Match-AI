@@ -1,0 +1,65 @@
+{
+  "number": "453",
+  "title": "Plus de pleurs...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Plus de pleurs, plus de faux sourire,",
+        "Sur l\u0027autre bord. (bis)",
+        "Plus de terreurs, plus de délire,",
+        "Plus de luttes, plus de martyre,",
+        "Après la mort. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Repos, Amour,",
+        "Au doux séjour!",
+        "De ta venue, ô christ, hâte le jour!",
+        "(Amen !)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Plus de foudre, plus de nuage,",
+        "Sur l\u0027autre bord. (bis)",
+        "Plus de fleurs que brise l\u0027orage,",
+        "Plus de bonheurs qui font naufrage,",
+        "Après la mort. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Plus d\u0027hiver, plus de froide bise,",
+        "Sur l\u0027autre bord. (bis)",
+        "Plus d\u0027amis que le temps divise,",
+        "Plus d\u0027adieux où le coeur se brise,",
+        "Après la mort. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt Seigneur, très tôt peut-être,",
+        "Sur l\u0027autre bord! (bis)",
+        "De loin nous Te verrons paraître",
+        "Pour nous recuillir, Tendre Maître,",
+        "Après la morts. (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "number": "327",
+  "title": "Grandis en moi, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Grandis en moi, Seigneur, et que je diminue,",
+        "C\u0027est là tout mon souhait.",
+        "Hâte l\u0027oeuvre en mon coeur, car j\u0027attends ta venue,",
+        "Bientôt tu reviendras, glorieux, sur la nue,",
+        "Et je veux être prêt."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Prêt à te rencontrer, mon Sauveur adorable,",
+        "Parfait en sainteté.",
+        "Oh! quel ravissement, quelle joie ineffable,",
+        "Quand ton disciple enfin te sera fait semblable,",
+        "Contemplant ta beauté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Beauté de Jésus-Christ, perfection divine,",
+        "Je l\u0027aurai donc un jour!",
+        "Pour la gloire à venir, qu\u0027au ciel il me destine,",
+        "J\u0027accepterai joyeux la sainte discipline",
+        "Qu\u0027exerce un Dieu d\u0027amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu d\u0027amour, je me livre entre tes mains de Père",
+        "Par un élan de foi.",
+        "Dans ta fidélité, redresse, émonde, opère,",
+        "Pour me faire arriver au salut que j\u0027espère,",
+        "Saint, saint, saint comme toi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "number": "659",
+  "title": "May the Grace of Christ Our Savior",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "May the grace of Christ our Savior",
+        "And the Father\u0027s boundless love,",
+        "With the Holy Spirit\u0027s favor,",
+        "Rest upon them from above."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thus may they abide in union",
+        "With each other and the Lord,",
+        "And possess, in sweet communion,",
+        "Joys which earth cannot afford."
+      ]
+    }
+  ]
+}

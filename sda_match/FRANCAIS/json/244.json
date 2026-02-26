@@ -1,0 +1,60 @@
+{
+  "number": "244",
+  "title": "Où cherchez-vous le bonheur?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Où cherchez-vous le bonheur,",
+        "Dans ce monde où tout passe?",
+        "Avez-vous en votre coeur",
+        "Pour Jésus une place?",
+        "À votre porte il se tient;",
+        "Sans se lasser il revient...",
+        "Pour Jésus, votre Sauveur,",
+        "N\u0027avez-vous point de place?",
+        "N\u0027avez-vous point de place? (bis)",
+        "Pour Jésus, votre Sauveur,",
+        "N\u0027avez-vous point de place?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "S\u0027il a souffert, c\u0027est pour vous,",
+        "Oh!  Merveilleuse grâce!",
+        "Lorsqu\u0027il luttait à genoux,",
+        "Dieu lui voilant la face!",
+        "Ah!  De la sublime croix,",
+        "N\u0027entendez-vous pas la voix",
+        "Qui vous dit : Pauvre pécheur,",
+        "N\u0027as-tu donc point de place?",
+        "N\u0027avez-vous point de place? (bis)",
+        "Ah!  Pour l\u0027homme de douleur",
+        "N\u0027avez-vous point de place?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si le monde a votre coeur,",
+        "Croyez-vous donc qu\u0027il fasse",
+        "Jusqu\u0027au bout votre bonheur?",
+        "Vous savez que tout passe.",
+        "Oh!  Pendant qu\u0027il en est temps,",
+        "Écoutez les doux accents",
+        "De la voix du grand Vainqueur,",
+        "Et faites-lui donc place?",
+        "N\u0027avez-vous point de place? (bis)",
+        "Pour Jésus, le grand vainqueur,",
+        "N\u0027avez-vous point de place?"
+      ]
+    }
+  ]
+}

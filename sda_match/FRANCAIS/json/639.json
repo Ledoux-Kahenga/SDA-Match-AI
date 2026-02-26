@@ -1,0 +1,48 @@
+{
+  "number": "639",
+  "title": "À toi, Seigneur, à toi seul...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À toi, Seigneur, à toi seul nos louanges!",
+        "Dès le matin, ô Père, à toi ce jour!",
+        "Nous unissons nos voix au choeur des anges",
+        "Pour exalter ton grand amour. (bis)",
+        "Retentissez, ô sublimes cantiques!",
+        "Que vos accents s\u0027envolent, magnifiques,",
+        "Vers les parvis du céleste séjour. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Enfants de Dieu, rachetés par sa grâce,",
+        "Nous que Jésus a sauvés sur la croix,",
+        "Prosternons-nous, inclinons notre face",
+        "Pour adorer le Roi des rois. (bis)",
+        "Saints affranchis, rendons notre humble hommage",
+        "Au Rédempteur qui règne d\u0027âge en âge;",
+        "De son amour suivons les douces lois. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Venez sans crainte, ô lassés de la vie,",
+        "Vous qui pleurez, venez à l\u0027Éternel!",
+        "Accours aussi, jeunesse, il te convie;",
+        "Réponds, docile, à son appel. (bis)",
+        "Tous, à ses pieds, écoutons en silence,",
+        "Et que l\u0027Esprit de vie et de puissance",
+        "Ouvre nos coeurs au message du ciel. (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": "332",
+  "title": "Je suis à toi",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je suis à toi, gloire à ton nom suprême,",
+        "Ô mon Sauveur! je fléchis sous ta loi.",
+        "Je suis à toi, je t\u0027adore, je t\u0027aime;",
+        "Je suis à toi, je suis à toi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027errais, perdu dans les sentiers du doute,",
+        "Le vide au coeur et la mort devant moi,",
+        "Lorsque tu vins resplendir sur ma route;",
+        "Je suis à toi, je suis à toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jadis j\u0027étais sous l\u0027empire du monde,",
+        "Mais aujourd\u0027hui Jésus-Christ est mon roi.",
+        "Ton joug est doux et ta paix est profonde;",
+        "Je suis à toi, je suis à toi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "En te trouvant, j\u0027ai trouvé toute chose,",
+        "Et ce bonheur m\u0027est venu par la foi.",
+        "C\u0027est sur ton sein qu\u0027en paix je me repose :",
+        "Je suis à toi, je suis à toi!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Nul ne saurait m\u0027effacer de ton livre;",
+        "Nul ne saurait me soustraire à ta loi.",
+        "C\u0027est ton regard qui fait mourir et vivre;",
+        "Je suis à toi, je suis à toi!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Sur cette terre où tu veux que j\u0027habite,",
+        "Ô mon Sauveur! mon Dieu! je suis à toi.",
+        "Et dans le ciel, où ta grâce m\u0027invite,",
+        "Encore à toi, toujours à toi!"
+      ]
+    }
+  ]
+}

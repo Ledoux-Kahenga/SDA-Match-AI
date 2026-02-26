@@ -1,0 +1,50 @@
+{
+  "number": "378",
+  "title": "Go, Preach My Gospel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "\"Go, preach My gospel,\" saith the Lord;",
+        "\"Bid the whole world My grace receive;",
+        "He shall be saved who trusts My word,",
+        "And they condemned who disbelieve."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\"I\u0027ll make your great commission known,",
+        "And ye shall prove My gospel true",
+        "By all the works that I have done,",
+        "By all the wonders ye shall do."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "\"Teach all the nations My commands;",
+        "I\u0027m with you till the world shall end;",
+        "All power is vested in My hands;",
+        "I can destroy, and I defend.\""
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "He spake, and light shone round His head;",
+        "On a bright cloud to heaven He rode;",
+        "They to the farthest nations spread",
+        "The grace of their ascended Lord."
+      ]
+    }
+  ]
+}

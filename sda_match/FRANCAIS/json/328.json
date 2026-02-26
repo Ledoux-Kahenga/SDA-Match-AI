@@ -1,0 +1,61 @@
+{
+  "number": "328",
+  "title": "Je me tiendrai tout près...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je me tiendrai tout près du Maître,",
+        "Plus près jour après jour",
+        "À lui sans retour je veux être,",
+        "Gardé dans son amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en tous lieux, toujours je reflète",
+        "Les traits de mon Sauveur;",
+        "Et que bien haut ma voix répète",
+        "Qu\u0027il est le Rédempteur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que par lui je sois une source",
+        "De paix, de pureté;",
+        "Montrant tout le long de Ia course",
+        "De Christ Ia sainteté."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai soif de t\u0027aimer, divin Maître,",
+        "Jesus, puissant Sauveur.",
+        "De ton Esprit, remplis mon être,",
+        "Mets ton ciel dans mon coeur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sur mon coeur, mon âme indocile,",
+        "Sois pleinement le Roi;",
+        "Que je sois le vase d\u0027argile",
+        "Façonné seul pour toi."
+      ]
+    }
+  ]
+}

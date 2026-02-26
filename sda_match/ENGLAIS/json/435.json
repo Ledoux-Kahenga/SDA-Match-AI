@@ -1,0 +1,51 @@
+{
+  "number": "435",
+  "title": "The Glory Song",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "When all my labors and trails are o\u0027er,",
+        "And I am safe on that beautiful shore,",
+        "Just to be near the Lord I adore,",
+        "Will through the ages be glory for me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O that will be",
+        "Glory for me, Glory for me,",
+        "Glory for me; When by His grace",
+        "I shall look on His face,",
+        "That will be glory, be glory for me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "When, by the gift of His infinite grace,",
+        "I am accorded in heaven a place,",
+        "Just to be there and to look on His face,",
+        "Will through the ages be glory for me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Friends will be there I have loved long ago;",
+        "Joy like a river around me will flow,",
+        "Yet, just a smile form my Savior, I know,",
+        "Will through the ages be glory for me."
+      ]
+    }
+  ]
+}

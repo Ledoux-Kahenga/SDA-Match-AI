@@ -1,0 +1,50 @@
+{
+  "number": "570",
+  "title": "Not I, But Christ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Not I, but Christ, be honored, loved, exalted;",
+        "Not I, but Christ, be seen, be known, be heard;",
+        "Not I, but Christ, in every look and action,",
+        "Not I, but Christ, in every thought and word."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Not I, but Christ, to gently soothe in sorrow,",
+        "Not I, but Christ, to wipe the falling tear;",
+        "Not I, but Christ, to lift the weary burden,",
+        "Not I, but Christ, to hush away all fear."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Christ, only Christ! No idle words e\u0027er falling,",
+        "Christ, only Christ; no needless bustling sound;",
+        "Christ, only Christ, no self important bearing;",
+        "Christ, only Christ, no trace of \"I\" be found."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Not I, but Christ, my every need supplying,",
+        "Not I, but Christ, my strength and health to be;",
+        "Christ, only Christ, for body, soul, and spirit,",
+        "Christ, only Christ, here and eternally."
+      ]
+    }
+  ]
+}

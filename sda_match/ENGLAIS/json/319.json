@@ -1,0 +1,50 @@
+{
+  "number": "319",
+  "title": "Lord, I Want to Be a Christian",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I want to be a Christian in my heart, in my heart,",
+        "Lord, I want to be a Christian in my heart, in my heart.",
+        "In my heart, in my heart,",
+        "Lord, I want to be a Christian in my heart, in my heart."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I want to be more loving in my heart, in my heart,",
+        "Lord, I want to be more loving in my heart, in my heart.",
+        "In my heart, in my heart,",
+        "Lord, I want to be more loving in my heart, in my heart."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I want to be more holy in my heart, in my heart,",
+        "Lord, I want to be more holy in my heart, in my heart.",
+        "In my heart, in my heart,",
+        "Lord, I want to be more holy in my heart, in my heart."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, I want to be like Jesus in my heart, in my heart,",
+        "Lord, I want to be like Jesus in my heart, in my heart.",
+        "In my heart, in my heart,",
+        "Lord, I want to be like Jesus in my heart, in my heart."
+      ]
+    }
+  ]
+}

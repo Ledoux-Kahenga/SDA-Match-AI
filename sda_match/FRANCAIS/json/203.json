@@ -1,0 +1,58 @@
+{
+  "number": "203",
+  "title": "Frères, chantons...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Frères, chantons du monde la conquête",
+        "Par les soldats du Seigneur Jésus-Christ;",
+        "Et des faux dieux célébrons la défaite,",
+        "Car des faux dieux le dernier jour a lui.",
+        "Et des faux dieux célébrons la défaite,",
+        "Car des faux dieux le dernier jour a lui."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Partout, bientôt flottera la bannière",
+        "Qui porte inscrit le nom de charité;",
+        "Car le flambeau de la pure lumière",
+        "Partout déjà verse è flots sa clarté.",
+        "Car le flambeau de la pure lumière",
+        "Partout déjà verse è flots sa clarté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Partout où Christ agit avec puissance,",
+        "Du nord au sud, et de l\u0027est au couchant,",
+        "La même foi produit même espérance,",
+        "Le même amour anime tout croyant.",
+        "La même foi produit même espérance,",
+        "Le même amour anime tout croyant."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Frères, prions pour nos chers missionnaires!",
+        "Que nos efforts, à leurs efforts égaux",
+        "Fassent descendre, en réponse aux prières,",
+        "Le bon plaisir de Dieu sur leurs travaux!",
+        "Fassent descendre, en réponse aux prières,",
+        "Le bon plaisir de Dieu sur leurs travaux!"
+      ]
+    }
+  ]
+}

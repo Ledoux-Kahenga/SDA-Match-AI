@@ -1,0 +1,39 @@
+{
+  "number": "406",
+  "title": "Love Consecrates the Humblest Act",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Love consecrates the humblest act",
+        "And haloes mercy\u0027s deeds;",
+        "It sheds a benediction sweet",
+        "And hallows human needs."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "When in the shadow of the cross",
+        "Christ knelt and washed the feet",
+        "Of His disciples, He gave us",
+        "A sign of love complete."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Love serves and willing, stoops to serve;",
+        "What Christ in love so true",
+        "Has freely done for one and all,",
+        "Let us now gladly do!"
+      ]
+    }
+  ]
+}

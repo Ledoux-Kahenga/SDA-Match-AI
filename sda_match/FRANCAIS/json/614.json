@@ -1,0 +1,72 @@
+{
+  "number": "614",
+  "title": "Dans Sion, pays de gloire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans Sion, pays de gloire,",
+        "Pourrons-nous entrer un jour?",
+        "Et proclamer la victoire",
+        "De Jésus le Roi d\u0027amour?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oui, dans la sainte patrie,",
+        "Tous par Jésus-Christ lavés,",
+        "Chanteront, l\u0027âme ravie,",
+        "L\u0027amour qui les a sauvés."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Verrons-nous, joie infinie,",
+        "Nos bien-aimés disparus?",
+        "Reviendront-ils à la vie,",
+        "À l\u0027appel du Roi Jésus?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Verrons-nous le Roi de gloire,",
+        "Notre unique Rédempteur,",
+        "Jouissant de sa victoire",
+        "En puissant triomphateur?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Poursuivons tous avec zèle",
+        "Notre rude et saint labeur,",
+        "Car dans la ville éternelle",
+        "Nous attend le vrai bonheur."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Et dans la sainte patrie,",
+        "Par Jésus-Christ rachetés,",
+        "Pendant l\u0027éternelle vie,",
+        "Nous chanterons ses bontés."
+      ]
+    }
+  ]
+}

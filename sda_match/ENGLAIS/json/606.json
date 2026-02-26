@@ -1,0 +1,50 @@
+{
+  "number": "606",
+  "title": "Once to Every Man and Nation",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Once to every man and nation, Comes the moment to decide,",
+        "In the strife of truth with falsehood, For the good or evil side;",
+        "Some great cause, some great decision, Offering each the bloom or blight,",
+        "And the choice goes by forever, \u0027Twixt that darkness and that light."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Then to side with truth is noble, When we share her wretched crust,",
+        "Ere her cause bring fame and profit, And \u0027tis prosperous to be just;",
+        "Then it is the brave man chooses While the coward stands aside,",
+        "Till the multitude make virtue Of the faith they had denied."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "By the light of burning martyrs, Christ, Thy bleeding feet we track,",
+        "Toiling up new Calv\u0027ries ever With the cross that turns not back;",
+        "New occasions teach new duties, Time makes ancient good uncouth,",
+        "They must upward still and onward, Who would keep abreast of truth."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Though the cause of evil prosper, Yet the truth alone is strong;",
+        "Though her portion be the scaffold, And upon the throne be wrong;",
+        "Yet that scaffold sways the future, And behind the dim unknown,",
+        "Standeth God within the shadow, Keeping watch above His own."
+      ]
+    }
+  ]
+}

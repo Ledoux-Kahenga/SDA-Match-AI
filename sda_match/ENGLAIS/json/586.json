@@ -1,0 +1,28 @@
+{
+  "number": "586",
+  "title": "What Joy It Is to Worship Here",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "What joy it is to worship here,",
+        "And find ourselves at home,",
+        "Where God, who uses every gift,",
+        "Has room for all who come!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Yet are no two of us alike",
+        "Of all the human race,",
+        "And we must seek a common ground",
+        "If we would share His grace."
+      ]
+    }
+  ]
+}

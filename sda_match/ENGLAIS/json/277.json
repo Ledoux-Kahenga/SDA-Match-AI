@@ -1,0 +1,58 @@
+{
+  "number": "277",
+  "title": "For Your Holy Book We Thank You",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "For Your holy book we thank You,",
+        "And for all who served You well,",
+        "Writing, guarding, and translating,",
+        "That its pages might forth tell",
+        "Your strong love and tender care",
+        "For Your people everywhere."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "For Your holy book we thank You,",
+        "And for those who work today,",
+        "That the people of all nations,",
+        "Reading it and following may",
+        "Know Your love and tender care",
+        "For Your people everywhere."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "For Your holy book we thank You,",
+        "May its message be our guide,",
+        "May we understand the wisdom",
+        "Of the laws it will provide:",
+        "And Your love and tender care",
+        "For Your people everywhere."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "For Your holy book we thank You,",
+        "May its message in our hearts",
+        "Lead us now to see in Jesus",
+        "All the grace Your word imparts:",
+        "All Your love and tender care",
+        "For Your people everywhere."
+      ]
+    }
+  ]
+}

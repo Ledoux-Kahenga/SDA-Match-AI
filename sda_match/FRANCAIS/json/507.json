@@ -1,0 +1,72 @@
+{
+  "number": "507",
+  "title": "Sans Jésus, je ne peux vivre",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sans Jésus, je ne peux vivre,",
+        "Je n\u0027ose faire un seul pas;",
+        "C\u0027est lui seul que je veux suivre",
+        "Pour lui seul vivre ici-bas!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Et mon coeur n\u0027a rien à craindre",
+        "Puisque tu me conduiras",
+        "Je te suivrais sans me plaindre",
+        "En m\u0027appuyant sur ton bras."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ton amour et ta promesse",
+        "Remplissent mon coeur de foi;",
+        "Si je ne suis que faiblesse",
+        "Je puis être fort en toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Enlève toute amertume,",
+        "Tout orgueil et lâcheté,",
+        "Que l\u0027amour divin consume",
+        "Tout mon être racheté."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la nuit la plus profonde,",
+        "Quand Satan veut m\u0027assaillir,",
+        "Quand l\u0027orage au désert gronde,",
+        "Ton bras vient me secourir."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Revêtu de ta puissance",
+        "Baptisé par ton Esprit,",
+        "J\u0027annonce la délivrance",
+        "À tout coeur brisé, contrit"
+      ]
+    }
+  ]
+}

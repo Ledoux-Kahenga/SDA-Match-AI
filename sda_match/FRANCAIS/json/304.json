@@ -1,0 +1,71 @@
+{
+  "number": "304",
+  "title": "Brillante Étoile",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Brillante Étoile, Étoile du matin,",
+        "Toi, conduis-moi!",
+        "Quand tout est noir, obscur sur mon chemin,",
+        "Toi, conduis-moi!",
+        "Pourquoi vouloir sonder comme autrefois",
+        "L\u0027avenir? non : un seul pas à la fois."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans le passé je ne demandais point :",
+        "Toi, conduis-moi!",
+        "Je voulais voir s\u0027ouvrir la route au loin.",
+        "Toi, conduis-moi!",
+        "Mais maintenant, Jésus, j\u0027ai fait mon choix :",
+        "Il me suffit d\u0027un seul pas à la fois."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "À travers lande et marais et rocher,",
+        "Toi, conduis-moi!",
+        "L\u0027épais brouillard ne saurait te cacher :",
+        "Toi, conduis-moi!",
+        "Ô Guide sûr! quand je perçois ta voix,",
+        "Il me suffit d\u0027un seul pas à la fois."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la souffrance, au sein de la douleur,",
+        "Toi, conduis-moi!",
+        "Au jour de deuil, tu consoles mon coeur :",
+        "Toi, conduis-moi!",
+        "Du haut du ciel, je sais que tu me vois;",
+        "Il me suffit d\u0027un seul pas à la fois."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sur ton amour, oh! j\u0027aime à m\u0027appuyer!",
+        "Toi, conduis-moi!",
+        "Ma seule étude est de me confier :",
+        "Toi, conduis-moi!",
+        "Tout est repos, Jésus, près de ta croix :",
+        "Il me suffit d\u0027un seul pas à la fois."
+      ]
+    }
+  ]
+}

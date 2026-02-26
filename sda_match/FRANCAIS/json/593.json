@@ -1,0 +1,63 @@
+{
+  "number": "593",
+  "title": "Dans le jardin où j\u0027aime entrer",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans le jardin où j\u0027aime entrer,",
+        "À l\u0027heure douce de l\u0027aurore,",
+        "Je me rends seul pour rencontrer",
+        "Celui que mon âme adore."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Il marche avec moi,",
+        "Mon Sauveur, mon Roi.",
+        "Il me dit que je suis à Lui;",
+        "Il est mon soutien,",
+        "Il est tout mon bien,",
+        "Mon salut, mon divin appui."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il parle, et dans mon coeur, sa voix",
+        "Fait naître une joie infinie,",
+        "Les oiseaux même, au fond des bois,",
+        "Suspendent leur mélodie."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans les parterres du jardin,",
+        "Les fleurs humides de rosée",
+        "Offrent au Visiteur divin,",
+        "Leur corbeille parfumée."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le don que tu cherches, Seigneur,",
+        "Meilleur que les fruits de la terre,",
+        "C\u0027est l\u0027offrande de tout mon coeur;",
+        "Elle seule peut te plaire."
+      ]
+    }
+  ]
+}

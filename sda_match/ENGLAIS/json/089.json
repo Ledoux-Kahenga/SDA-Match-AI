@@ -1,0 +1,45 @@
+{
+  "number": "089",
+  "title": "Let All on Earth Their Voices Raise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Let all the earth their voices raise,",
+        "To sing the great Jehovah\u0027s praise,",
+        "And bless His holy name:",
+        "His glory let the people know,",
+        "His wonders to the nations show,",
+        "His saving grace proclaim."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He framed the globe; He built the sky;",
+        "He made the shining worlds on high,",
+        "And reigns in glory there:",
+        "His beams are majesty and light;",
+        "His beauties, how divinely bright!",
+        "His dwelling place, how fair!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Come, the great day, the glorious hour,",
+        "When earth shall feel His saving power,",
+        "All nations fear His name;",
+        "Then shall the race of men confess",
+        "The beauty of His holiness,",
+        "His saving grace proclaim."
+      ]
+    }
+  ]
+}

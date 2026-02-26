@@ -1,0 +1,50 @@
+{
+  "number": "512",
+  "title": "Voir mon Sauveur face à face",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Voir mon Sauveur face à face,",
+        "Voir Jésus dans sa beauté,",
+        "Ô joie! ô suprême grâce!",
+        "Ô bonheur! Félicité!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oui, dans ta magnificence",
+        "Je te verrai, divin Roi!",
+        "Pour toujours en ta présence",
+        "Je serai semblable à toi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ta gloire est encor voilée,",
+        "Ah! d\u0027un voile ensanglanté...",
+        "Bientôt sera révélée",
+        "Ton ineffable beauté"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! quels transports d\u0027allégresse,",
+        "Quand tes yeux baissés sur moi,",
+        "Me diront avec tendresse :",
+        "«Je mourus aussi pour toi!»"
+      ]
+    }
+  ]
+}

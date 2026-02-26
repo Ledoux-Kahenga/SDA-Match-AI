@@ -1,0 +1,50 @@
+{
+  "number": "597",
+  "title": "Ye Servants of the Lord",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ye servants of the Lord,",
+        "Each in his office wait,",
+        "Observant of His heavenly Word,",
+        "And watchful at His gate."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Let all your lamps be bright,",
+        "And trim the golden flame,",
+        "Gird up your loins as in His sight,",
+        "His coming thus proclaim."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Watch, \u0027tis your Lord\u0027s command,",
+        "And while we speak He\u0027s near;",
+        "Mark the first signal of His hand,",
+        "And ready all appear."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O happy servant, he,",
+        "In such a posture found!",
+        "He shall His Lord with rapture see,",
+        "And be with honor crowned."
+      ]
+    }
+  ]
+}

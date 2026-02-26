@@ -1,0 +1,56 @@
+{
+  "number": "046",
+  "title": "Abide With Me, \u0027Tis Eventide",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Abide with me, \u0027tis eventide!",
+        "The day is past and gone;",
+        "The shadows of the evening fall;",
+        "The night is coming on!",
+        "Within my heart a welcome guest,",
+        "Within my home abide;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O Savior, stay this night with me;",
+        "Behold, \u0027tis eventide!",
+        "O Savior, stay this night with me;",
+        "Behold, \u0027tis eventide."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Abide with me, \u0027tis eventide!",
+        "Thy walk today with me",
+        "Has made my heart within me burn,",
+        "As I communed with Thee.",
+        "Thy earnest words have filled my soul",
+        "And kept me near Thy side;"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Abide with me, \u0027tis eventide!",
+        "And lone will be the night,",
+        "If I cannot commune with Thee,",
+        "Nor find in Thee my light.",
+        "The darkness of the world, I fear,",
+        "Would in my home abide;"
+      ]
+    }
+  ]
+}

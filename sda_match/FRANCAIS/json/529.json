@@ -1,0 +1,61 @@
+{
+  "number": "529",
+  "title": "Debout pour la sainte guerre!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Debout pour la sainte guerre!",
+        "Le mal est grand encor;",
+        "Plus d\u0027un ami, plus d\u0027un frère",
+        "Suit un chemin de mort."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "En avant!  tous en avant!",
+        "Notre Chef est tout-puissant.",
+        "Nos armes sont la prière,",
+        "L\u0027amour persévérant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Debout pour la sainte guerre!",
+        "Ranimons notre ardeur.",
+        "Avec la croix pour bannière,",
+        "Qui ne serait vainqueur?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Debout pour la sainte guerre!",
+        "Soyons unis et forts!",
+        "Qu\u0027une charité sincère",
+        "Préside à nos efforts."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Dieu! pour la sainte guerre,",
+        "Revêts-nous tous en Christ",
+        "Des armes de la lumière,",
+        "Des dons de ton Esprit!"
+      ]
+    }
+  ]
+}

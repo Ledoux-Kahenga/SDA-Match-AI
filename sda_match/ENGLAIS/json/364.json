@@ -1,0 +1,39 @@
+{
+  "number": "364",
+  "title": "O Jesus Christ, to You",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Jesus Christ, to You may hymns be rising",
+        "In every city for Your love and care;",
+        "Inspire our worship, grant the glad surprising",
+        "That Your blest Spirit brings men everywhere."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Grant us new courage, sacrificial, humble,",
+        "Strong in Your strength to venture and to dare,",
+        "To lift the fallen, guide the feet that stumbe,",
+        "Seek out the lonely and God\u0027s mercy share."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Show us Your Spirit, brooding o\u0027er each city,",
+        "As You did weep above Jerusalem,",
+        "Seeking to gather all in love and pity,",
+        "And healing those who touch Your garment\u0027s hem."
+      ]
+    }
+  ]
+}

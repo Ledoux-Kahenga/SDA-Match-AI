@@ -1,0 +1,66 @@
+{
+  "number": "175",
+  "title": "L\u0027astre à l\u0027horizon descend",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027astre à l\u0027horizon descend",
+        "Sur les monts l\u0027ombre s\u0027étend.",
+        "Veillons pendant que la nuit",
+        "Au ciel allume sans bruit",
+        "Ses lampes d\u0027or."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Gloire, gloire à l\u0027Éternel,",
+        "Au Dieu de Paix!",
+        "Sur la terre et dans le ciel,",
+        "Tout te loue, Emmanuel,",
+        "Pour tes bienfaits."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tandis que s\u0027éteint le jour,",
+        "La prière, ô Dieu d\u0027amour!",
+        "Vers ton saint trône voilé,",
+        "Au fond du ciel étoilé,",
+        "Prend son essor."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans ton église, en tous lieux",
+        "Seigneur, sous les vastes cieux,",
+        "Rassemble tous tes enfants;",
+        "Rends-les courageux, vaillants",
+        "Sous ton drapeau"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quand tu reviendras, Jésus,",
+        "Quand le mal ne sera plus,",
+        "Tu feras luire à nos yeux",
+        "L\u0027aube du jour radieux",
+        "Qui luit là-haut."
+      ]
+    }
+  ]
+}

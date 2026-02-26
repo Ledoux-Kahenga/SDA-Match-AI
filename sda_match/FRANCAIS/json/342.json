@@ -1,0 +1,61 @@
+{
+  "number": "342",
+  "title": "Qu\u0027il fait bon à ton service",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il fait bon à ton service",
+        "Jésus mon Sauveur!",
+        "Qu\u0027il m\u0027est doux en sacrifice",
+        "De t\u0027offrir mon coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Prends, ô Jésus! prends ma vie",
+        "Elle est toute à toi!",
+        "Et dans ta grâce infinie,",
+        "Du mal sauve-moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour me posséder toi-même,",
+        "Tu m\u0027as racheté;",
+        "Fais que désormais je n\u0027aime",
+        "Que ta volonté"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Comme l\u0027ange au vol rapide,",
+        "Je veux te servir;",
+        "Je veux te suivre, ô mon guide!",
+        "Toujours t\u0027obéir."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Travaux, luttes et souffrances,",
+        "Que craindrais-je encor?",
+        "En Christ est mon espérance,",
+        "Au ciel mon trésor."
+      ]
+    }
+  ]
+}

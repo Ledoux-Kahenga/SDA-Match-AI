@@ -1,0 +1,62 @@
+{
+  "number": "555",
+  "title": "Shepherd of Tender Youth",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Shepherd of tender youth,",
+        "Guiding in love and truth,",
+        "Through devious ways;",
+        "Christ our triumphant King,",
+        "We come Thy name to sing,",
+        "Hither our children bring",
+        "To shout Thy praise."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thou are our holy Lord,",
+        "The all subduing Word,",
+        "Healer of strife;",
+        "Thou didst Thyself abase,",
+        "That from sin\u0027s deep disgrace",
+        "Thou mightest save our race,",
+        "And give us life."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Thou are the great High Priest;",
+        "Thou hast prepared the feast",
+        "Of heavenly love;",
+        "While in our mortal pain",
+        "None call on Thee in vain;",
+        "Help Thou does not disdain,",
+        "Help from above."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ever be Thou our Guide,",
+        "Our Shepherd and our pride,",
+        "Our staff and song;",
+        "Jesus, Thou Christ of God,",
+        "By Thy perennial word,",
+        "Lead us where Thou hast trod,",
+        "Make our faith strong."
+      ]
+    }
+  ]
+}

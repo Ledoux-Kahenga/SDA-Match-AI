@@ -1,0 +1,64 @@
+{
+  "number": "522",
+  "title": "Ne crains rien, je t\u0027aime",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ne crains rien, je t\u0027aime,",
+        "Je suis avec toi!",
+        "Promesse suprême,",
+        "Qui soutient ma foi.",
+        "La sombre vallée",
+        "N\u0027a plus de terreur,",
+        "L\u0027âme consolée,",
+        "Je marche avec mon Sauveur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Non, jamais tout seul  {2 fois",
+        "Jésus, mon Sauveur, me garde,",
+        "Jamais ne me laisse seul.",
+        "Non, jamais tout seul  {2 fois",
+        "Jésus, mon Sauveur, me garde,",
+        "Je ne suis jamais tout seul."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027aube matinière",
+        "Ne luit qu\u0027aux beaux jours,",
+        "Jésus, ma lumière,",
+        "M\u0027éclaire toujours.",
+        "Quand je perds de vue",
+        "L\u0027astre radieux,",
+        "À travers la nue,",
+        "Jésus me montre les cieux!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Les dangers accourent,",
+        "Subtils, inconnus :",
+        "De près ils m\u0027entourent,",
+        "Plus près est Jésus,",
+        "Qui, dans le voyage,",
+        "Me redit : « C\u0027est moi!",
+        "Ne crains rien : courage!",
+        "Je suis toujours avec toi!»"
+      ]
+    }
+  ]
+}

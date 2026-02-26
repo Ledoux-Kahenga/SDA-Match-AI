@@ -1,0 +1,51 @@
+{
+  "number": "036",
+  "title": "Trois fois saint Jéhovah!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Trois fois saint Jéhovah! (bis)",
+        "Notre âme, en ta présence,",
+        "Dans une humble assurance,",
+        "S\u0027écrie : Alléluia! (bis)",
+        "Ta gloire est immortelle,",
+        "Ta grâce est éternelle,",
+        "Ô père! ô Fils Sauveur! (ter)",
+        "Ô saint Consolateur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, nous cherchons, Seigneur, (bis)",
+        "Le regard de ta face.",
+        "Que du trône de grâce",
+        "Il vienne en notre coeur, (bis)",
+        "Qu\u0027il allume en notre âme",
+        "La pure et vive flamme",
+        "De l\u0027amour que pour toi (ter)",
+        "Doit nourrir notre foi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Amen! ô notre Dieu! (bis)",
+        "Que ta bonté fidèle",
+        "À ce Coeur qui t\u0027appelle",
+        "Réponde du saint lieu! (bis)",
+        "Et qu\u0027en ta paix parfaite",
+        "Ton Église répète :",
+        "Trois fois saint Jéhovah! (ter)",
+        "Amen! Alléluia!"
+      ]
+    }
+  ]
+}

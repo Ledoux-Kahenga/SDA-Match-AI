@@ -1,0 +1,32 @@
+{
+  "number": "419",
+  "title": "La nuit répand ses voiles...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La nuit répand ses voiles sur la terre,",
+        "Nous goûterons un sommeil salutaire,",
+        "Si ta bonté sur nous veille, ô Seigneur!",
+        "Que nous dormions à l\u0027ombre de tes ailes,",
+        "Et que d\u0027en haut tes grâces paternelles",
+        "Versent ta paix au fond de notre coeur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, que ta paix ferme notre paupière!",
+        "Et, si notre oeil doit revoir la lumière,",
+        "Ne permets pas que nos coeurs soient errants.",
+        "Pour nous guider, que ta clarté nous luise;",
+        "Que ton Esprit lui-même nous conduise",
+        "Et rende forts nos genoux chancelants."
+      ]
+    }
+  ]
+}

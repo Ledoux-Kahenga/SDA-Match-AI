@@ -1,0 +1,36 @@
+{
+  "number": "160",
+  "title": "Marcher en ta présence...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Marcher en ta présence,",
+        "Fidèle et doux Sauveur!",
+        "Dans une humble assurance",
+        "En ton bras, en ton coeur;",
+        "Ne chercher qu\u0027à te plaire",
+        "Dans tout ce que l\u0027on fait,",
+        "C\u0027est le ciel sur la terre,",
+        "C\u0027est le bonheur parfait. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ainsi, devant ta face",
+        "Conduis-nous chaque jour,",
+        "Et que l\u0027Esprit de grâce",
+        "Verse en nous ton amour.",
+        "Si le péril augmente,",
+        "Augmente-nous la foi.",
+        "Tu restes notre attente,",
+        "Ô Jésus, notre roi! (bis)"
+      ]
+    }
+  ]
+}

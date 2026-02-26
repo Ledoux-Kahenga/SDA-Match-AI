@@ -1,0 +1,50 @@
+{
+  "number": "029",
+  "title": "Grand Dieu puissant...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Grand Dieu puissant, nous célébrons",
+        "Ta gloire auguste et ta justice;",
+        "Devant ton trône nous chantons,",
+        "Rachetés par ton sacrifice."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "De tous nos coeurs s\u0027élève à toi",
+        "Un chant nouveau de délivrance;",
+        "Daigne agréer, ô divin Roi,",
+        "L\u0027hymne de la reconnaissance."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hosanna, gloire à l\u0027Éternel!",
+        "Emmanuel, Prince de vie!",
+        "Toi dont le règne est immortel,",
+        "Et la bienveillance infinie."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Au Christ louange : empire, honneur;",
+        "Alléluia! par sa croix sainte",
+        "La mort a trouvé son vainqueur.",
+        "Du mal nous braverons l\u0027atteinte."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "number": "024",
+  "title": "Every Star Shall Sing a Carol",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Every star shall sing a carol;",
+        "Every creature, high or low,",
+        "Come and praise the King of heaven",
+        "By whatever name you know."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "God above, Man below,",
+        "Holy is the name I know."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "When the King of all creation",
+        "Had a cradle on the earth,",
+        "Holy was the human body,",
+        "Holy was the human birth."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Every star and every planet,",
+        "Every creature, high or low,",
+        "Come and praise the King of heaven",
+        "By whatever name you know."
+      ]
+    }
+  ]
+}

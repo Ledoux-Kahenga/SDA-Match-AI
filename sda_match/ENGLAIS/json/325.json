@@ -1,0 +1,50 @@
+{
+  "number": "325",
+  "title": "Jesus, I My Cross Have Taken",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus, I my cross have taken, all to leave and follow Thee.",
+        "All things else I have forsaken, Thou from hence my all shall be.",
+        "Perish every fond ambition, all I\u0027ve sought or hoped or known.",
+        "Yet how rich is my condition! God and Heaven are still mine own."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Let the world despise and leave me, they have left my Savior, too.",
+        "Human hearts and looks deceive me; Thou art faithful, Thou art true.",
+        "O, \u0027tis not in grief to harm me, while Thy love is left to me;",
+        "O, \u0027twere not in joy to charm me, If that love be hid from me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Soul, then know thy full salvation; rise o\u0027er sin, and fear, and care;",
+        "Joy to find in every station something still to do or bear:",
+        "Think what Spirit dwells within thee; Think what Father\u0027s smiles are thine;",
+        "Think that Jesus died to win thee, child of heaven, canst thou repine?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Haste then on from grace to glory, armed by faith, and winged by prayer,",
+        "Heaven\u0027s eternal day\u0027s before thee, God\u0027s own hand shall guide thee there.",
+        "Soon shall close thy earthly mission, soon shall pass thy pilgrim days;",
+        "Hope soon change to glad fruition, faith to sight, and prayer to praise."
+      ]
+    }
+  ]
+}

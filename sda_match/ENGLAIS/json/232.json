@@ -1,0 +1,61 @@
+{
+  "number": "232",
+  "title": "At the Name of Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "At the name of Jesus every knee shall bow,",
+        "Every tongue confess Him King of glory now;",
+        "\"Tis the Father\u0027s pleasure we should call Him Lord,",
+        "Who from the beginning was the mighty Word."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "At His voice creation sprang at once to sight,",
+        "All the angel faces, All the hosts of light,",
+        "Thrones and dominations stars upon their way,",
+        "All the heavenly orders in their great array."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Humbled for a season, To receive a name",
+        "From the lips of sinners, Unto whom He came;",
+        "He is God the Savior, He is Christ the Lord,",
+        "Ever to be worshiped, Trusted and adored."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "In your hearts enthrone Him: There let Him subdue",
+        "All that is not holy, All that is not true;",
+        "Crown Him as your captain in temptation\u0027s hour,",
+        "Let His will enfold you in its light and power."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Surely, this Lord Jesus shall return again,",
+        "With His Father\u0027s glory, With His angel train;",
+        "For all wreaths of empire meet upon His brow,",
+        "And our hearts confess Him King of glory now."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "523",
+  "title": "My Faith Has Found a Resting Place",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My faith has found a resting place,",
+        "Not in a manmade creed;",
+        "I trust the ever living One,",
+        "That He for me will plead."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I need no other evidence,",
+        "I need no other plea;",
+        "It is enough that Jesus died,",
+        "And rose again for me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Enough for me that Jesus saves,",
+        "This ends my fear and doubt;",
+        "A sinful soul, I come to Him,",
+        "He will not cast me out."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "My soul is resting on the Word,",
+        "The living Word of God,",
+        "Salvation in my Savior\u0027s name,",
+        "Salvation through His blood."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "My great Physician heals the sick,",
+        "The lost He came to save;",
+        "For me His precious blood He shed,",
+        "For me His life He gave."
+      ]
+    }
+  ]
+}

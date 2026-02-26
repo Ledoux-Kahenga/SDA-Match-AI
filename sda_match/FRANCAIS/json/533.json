@@ -1,0 +1,61 @@
+{
+  "number": "533",
+  "title": "La voix de tes sentinelles",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La voix de tes sentinelles",
+        "Au loin déjà retentit;",
+        "Sur les cimes éternelles",
+        "L\u0027aube du matin reluit!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ô plénitude ineffable,",
+        "Transformés de jour en jour",
+        "Par ton Esprit adorable,",
+        "Nous vivons dans ton amour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ceux dont l\u0027âme est languissante,",
+        "Ceux dont le coeur est troublé",
+        "Entendront sa voix puissante",
+        "Qui nous dit: «Je t\u0027ai sauvé!»"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Avec des chants d\u0027allégresse,",
+        "Les délivrés marcheront",
+        "Vers Sion; plus de tristesse,",
+        "Mais le bonheur sur leur front."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ses promesses sont certaines,",
+        "Jésus a tout accompli;",
+        "Venez aux vives fontaines",
+        "D\u0027où le salut a jailli!"
+      ]
+    }
+  ]
+}

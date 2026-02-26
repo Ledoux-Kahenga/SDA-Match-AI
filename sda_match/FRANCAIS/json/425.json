@@ -1,0 +1,45 @@
+{
+  "number": "425",
+  "title": "Ô Dieu, que cette année",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Dieu, que cette année,",
+        "Que tu nous as donnée,",
+        "S\u0027écoule en ton amour!",
+        "Par ta grâce éternelle,",
+        "Guide, ô Berger fidèle,",
+        "Nos pas vers le divin séjour!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si sur notre humble voie",
+        "Ta main sème la joie,",
+        "Bénis notre bonheur!",
+        "Et, dans la nuit profonde,",
+        "Lorsque l\u0027orage gronde,",
+        "Dis-nous : «C\u0027est moi, n\u0027ayez point peur!»"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pendant l\u0027année entière,",
+        "Daigne, céleste Père,",
+        "Nous garder dans ta paix!",
+        "Que ta sainte Parole",
+        "Nous guide et nous console!",
+        "Bénis tes enfants à jamais!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "063",
+  "title": "Ô bonne nouvelle!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô bonne nouvelle!",
+        "Dieu donne en Jésus",
+        "La vie éternelle",
+        "Aux pécheurs perdus."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Puissance, richesse,",
+        "Force, gloire, honneur,",
+        "Louange et sagesse",
+        "À notre Sauveur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Victime innocente,",
+        "Jésus a porté",
+        "Sur la croix sanglante",
+        "Notre iniquité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans ses meurtrissures",
+        "Est notre pardon",
+        "Et dans ses blessures,",
+        "Notre guérison."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "En Christ la victoire",
+        "Et la sainteté,",
+        "La vie et la gloire",
+        "Pour l\u0027éternité."
+      ]
+    }
+  ]
+}

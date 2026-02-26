@@ -1,0 +1,39 @@
+{
+  "number": "269",
+  "title": "Ô Fils de Dieu, mon Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Fils de Dieu, mon Sauveur bien-aimé!",
+        "Toi dont la voix au bonheur me convie,",
+        "Prends en tes mains les rênes de ma vie,",
+        "Repais mon coeur, de ta grâce affamé."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus-Christ, mon Sauveur bien-aimé!",
+        "Toi dont les pas ont frayé sur la terre",
+        "Létroit sentier qui seul conduit au Père,",
+        "Soutiens mon coeur, de ton souffle animé."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Fils de Dieu, mon Sauveur bien-aimé!",
+        "Que loin de toi jamais je ne mégare;",
+        "De ton amour que rien ne me sépare;",
+        "Que pour toi seul mon coeur soit enflammé."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": "072",
+  "title": "Pour nous, Christ meurt...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour nous Christ meurt sur la croix,",
+        "Contemplez son agonie;",
+        "De sa douce et sainte voix",
+        "Pour ses meurtriers il prie.",
+        "Pécheurs, venez à Jésus;",
+        "Soyez les bienvenus !",
+        "Pécheurs, venez à Jésus;",
+        "Soyez les bienvenus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il ne mettra point dehors,",
+        "Le croyant, l\u0027âme sincère;",
+        "Recevez le Christ; alors",
+        "Il sera pour vous un frère.",
+        "Confiez-vous à Jésus;",
+        "Soyez les bienvenus!",
+        "Confiez-vous à Jésus;",
+        "Soyez les bienvenus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans son amour éternel",
+        "Jésus fait grâce et pardonne;",
+        "À tous il rouvre le ciel;",
+        "Il ne méprise personne.",
+        "Accourons tous à Jésus,",
+        "Nous serons les bienvenus!",
+        "Accourons tous à Jésus,",
+        "Nous serons les bienvenus!"
+      ]
+    }
+  ]
+}

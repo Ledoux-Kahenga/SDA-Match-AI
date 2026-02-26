@@ -1,0 +1,51 @@
+{
+  "number": "292",
+  "title": "Jésus, mon espérance",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, mon espérance,",
+        "Jésus, mon seul trésor,",
+        "Je mets ma confiance",
+        "En toi jusqu\u0027à la mort.",
+        "De toi me vient la vie,",
+        "De toi descend la paix,",
+        "En toi, joie infinie,",
+        "Je vis et pour jamais."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "S\u0027il faut, divin Modèle",
+        "Ployer sous une croix,",
+        "Rends-moi toujours fidèle,",
+        "Aimant toujours tes lois.",
+        "Jamais tu ne commandes",
+        "Ce qui serait trop lourd.",
+        "Toujours, quand tu demandes,",
+        "Ta main donne en retour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je veux, dans ta lumière,",
+        "Marcher le coeur joyeux,",
+        "Montant de la poussière",
+        "Vers toi, dans les hauts cieux.",
+        "C\u0027est là qu\u0027est ma patrie,",
+        "Pays de mes souhaits;",
+        "C\u0027est là ma bourgeoisie,",
+        "Jésus, dans ton palais."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "537",
+  "title": "Revêts tes armes, volontaire!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Revêts tes armes, volontaire!",
+        "Et plein d\u0027ardeur, pars au combat,",
+        "Fais flotter bien haut ta bannière,",
+        "Pour ton Dieu sois un bon soldat."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Sauvé du péché, mon frère,",
+        "Ta mission c\u0027est de servir;",
+        "Tu dois parcourir la terre,",
+        "Plein de foi, pour la conquérir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Proclamer le dernier message",
+        "Au monde entier: c\u0027est là ton but!",
+        "Va, jusqu\u0027au plus lointain rivage,",
+        "Vers tout peuple et toute tribu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dis au pécheur qu\u0027il se répente,",
+        "Que Christ est mort pour le sauver,",
+        "Qu\u0027il sera fort dans la tourmente",
+        "S\u0027il s\u0027appuie au divin Rocher."
+      ]
+    }
+  ]
+}

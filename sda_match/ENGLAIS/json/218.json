@@ -1,0 +1,50 @@
+{
+  "number": "218",
+  "title": "When He Cometh",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "When He cometh, when He cometh",
+        "To make up His jewels,",
+        "All His jewels, precious jewels,",
+        "His loved and His own."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Like the stars of the morning,",
+        "His brightness adorning,",
+        "They shall shine in their beauty,",
+        "Bright gems for His crown."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He will gather, He will gather",
+        "The gems for His kingdom;",
+        "All the pure ones, all the bright ones,",
+        "His loved and His own."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Little children, little children,",
+        "Who love their Redeemer,",
+        "Are the jewels, precious jewels,",
+        "His loved and His own."
+      ]
+    }
+  ]
+}

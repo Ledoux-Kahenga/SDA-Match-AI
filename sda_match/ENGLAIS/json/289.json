@@ -1,0 +1,42 @@
+{
+  "number": "289",
+  "title": "The Savior Is Waiting",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "The Savior is waiting to enter your heart",
+        "Why don\u0027t you let Him come in?",
+        "There\u0027s nothing in this world to keep you apart",
+        "What is your answer to Him?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Time after time",
+        "He has waited before",
+        "And now He is waiting again",
+        "To see if you are willing",
+        "To open the door",
+        "Oh, how He wants to come in."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "If you\u0027ll take one step",
+        "Toward the Savior, my friend,",
+        "You\u0027ll find His arms open wide.",
+        "Receive Him, and all of your darkness will end",
+        "Within your heart He\u0027ll abide."
+      ]
+    }
+  ]
+}

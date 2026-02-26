@@ -1,0 +1,50 @@
+{
+  "number": "574",
+  "title": "Tant qu\u0027il vit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tant qu\u0027il vit, tant qu\u0027il règne,",
+        "Mon tout-puissant ami,",
+        "Il n\u0027est rien que mon âme craigne;",
+        "Je me sens à l\u0027abri."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Berger fidèle et tendre,",
+        "Il conduit ses agneaux",
+        "Dans les prés où viennent s\u0027épandre",
+        "Les célestes ruisseaux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027importent la nuit sombre,",
+        "Le lion qui rugit!",
+        "Je sais que mon Berger dans l\u0027ombre",
+        "Me regarde et me suit."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Si ma route est glissante",
+        "Et mon pas incertain,",
+        "Je m\u0027appuie à sa main puissante",
+        "Et poursuis mon chemin."
+      ]
+    }
+  ]
+}

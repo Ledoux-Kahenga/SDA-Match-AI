@@ -1,0 +1,50 @@
+{
+  "number": "001",
+  "title": "Vous, qui sur la terre habitez",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Vous qui sur la terre habitez,",
+        "Chantez à haute voix, chantez!",
+        "Réjouissez-vous au Seigneur,",
+        "Par un saint hymne à son honneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "N\u0027est-il pas le Dieu souverain",
+        "Qui nous a formés de sa main,",
+        "Nous, le peuple qu\u0027il veut chérir,",
+        "Et le troupeau qu\u0027il veut nourrir?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Entrez dans son temple aujourd\u0027hui;",
+        "Venez vous présenter à lui,",
+        "Célébrez son nom glorieux,",
+        "Et l\u0027élevez jusques aux cieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est un Dieu rempli de bonté,",
+        "D\u0027une éternelle vérité,",
+        "Toujours propice à nos souhaits,",
+        "Et sa grâce dure à jamais."
+      ]
+    }
+  ]
+}

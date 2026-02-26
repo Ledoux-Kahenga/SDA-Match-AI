@@ -1,0 +1,32 @@
+{
+  "number": "079",
+  "title": "À celui qui nous a sauvés",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "À celui qui nous a sauvés",
+        "Et dont le sang nous a lavés",
+        "Soient empire et magnificence.",
+        "D\u0027esclaves il nous a faits rois;",
+        "Rendons à ses divines lois",
+        "Une parfaite obéissance."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Célébrons tous la charité",
+        "De ce Sauveur ressuscité,",
+        "Et disons avec les saints anges;",
+        "« Digne est l\u0027Agneau de recevoir",
+        "Hommage, honneur, force, pouvoir,",
+        "Gloire, richesses et louanges. »"
+      ]
+    }
+  ]
+}

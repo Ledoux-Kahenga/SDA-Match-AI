@@ -1,0 +1,54 @@
+{
+  "number": "119",
+  "title": "Seigneur Jésus! tes élus...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus! tes élus dans l\u0027attente",
+        "Ont leurs regards fixés sur l\u0027horizon.",
+        "Vois leur désir de quitter cette tente,",
+        "D\u0027être enlevés sur la nue éclatante,",
+        "D\u0027être introduits dans ta sainte maison."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus! l\u0027Église tout entière",
+        "D\u0027un même coeur s\u0027unit à l\u0027Esprit-Saint.",
+        "Entends leurs voeux, leur ardente prière,",
+        "Leur soif d\u0027amour, de paix et de lumière,",
+        "Céleste Époux! Étoile du matin!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus! l\u0027angoisse et la souffrance",
+        "Autour de nous augmentent chaque jour.",
+        "Satan fait rage et la lutte est intense,",
+        "Mais triomphant, joyeux, pleins d\u0027espérance,",
+        "Nous attendons ta gloire et ton retour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus! céleste sacrifice,",
+        "De tous nos coeurs, tu sais l\u0027amour pour toi.",
+        "Rends-nous patients, zélés danr ton service;",
+        "Viens nous vêtir du manteau de justice ;",
+        "Accorde-nous le prix de notre foi."
+      ]
+    }
+  ]
+}

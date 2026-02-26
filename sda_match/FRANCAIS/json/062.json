@@ -1,0 +1,51 @@
+{
+  "number": "062",
+  "title": "Ma richesse, ma gloire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ma richesse, ma gloire",
+        "Et ma félicité,",
+        "Ô Jésus! C\u0027est de croire",
+        "Que tu m\u0027as racheté.",
+        "Rempli de confiance",
+        "En toi, divin Sauveur,",
+        "Je vis dans l\u0027espérance",
+        "Et je marche sans peur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Rien n\u0027ôte les souillures,",
+        "Rien ne guérit le coeur,",
+        "Sinon les meurtrissures",
+        "Et le sang du Sauveur.",
+        "Oui, Jésus seul nous lave",
+        "De toute iniquité,",
+        "Et procure à l\u0027esclave",
+        "L\u0027heureuse liberté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Que toute la terre",
+        "Apporte à ce Sauveur",
+        "Ses péchés, sa misère!",
+        "Il fait grâce au pécheur.",
+        "Son amour insondable",
+        "Lui fit quitter le ciel,",
+        "Pour donner au coupable",
+        "Un salut éternel."
+      ]
+    }
+  ]
+}

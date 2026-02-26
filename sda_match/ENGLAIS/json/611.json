@@ -1,0 +1,50 @@
+{
+  "number": "611",
+  "title": "Awake, My Soul!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Awake, my soul! stretch every nerve,",
+        "And press with vigor on;",
+        "A heavenly race demands thy zeal,",
+        "And an immortal crown."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "\u0027Tis God\u0027s all animating voice",
+        "That calls thee from on high;",
+        "\u0027Tis He whose hand presents the prize",
+        "To thine aspiring eye."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "A cloud of witnesses around",
+        "Hold thee in full survey;",
+        "Forget the steps already trod,",
+        "And onward urge thy way."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Blest Savior, introduced by Thee,",
+        "Our race have we begun;",
+        "And, crowned with victory, at Thy feet",
+        "We\u0027ll lay our trophies down."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "number": "002",
+  "title": "All creatures of our God and King",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "All creatures of our God and King,",
+        "Lift up your voice with us and sing:",
+        "Alleluia! Alleluia!",
+        "O burning sun with golden beam",
+        "And silver moon with softer gleam:"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh, praise Him! Oh, praise Him!",
+        "Alleluia, alleluia, alleluia!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O rushing wind and breezes soft,",
+        "O clouds that ride the winds aloft:",
+        "Oh, praise Him! Alleluia!",
+        "O rising morn, in praise rejoice,",
+        "O lights of evening, find a voice."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O flowing waters, pure and clear,",
+        "Make music for your Lord to hear.",
+        "Oh praise Him! Alleluia!",
+        "O fire so masterful and bright,",
+        "Providing us with warmth and light."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Let all things their Creator bless,",
+        "And worship him in humbleness,",
+        "O praise him Alleluia!",
+        "Oh, praise the Father, praise the Son,",
+        "And praise the Spirit, three in One!"
+      ]
+    }
+  ]
+}

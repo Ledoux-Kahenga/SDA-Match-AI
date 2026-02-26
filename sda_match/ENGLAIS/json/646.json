@@ -1,0 +1,45 @@
+{
+  "number": "646",
+  "title": "To the Name That Brings Salvation",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "To the name that brings salvation",
+        "Let the nations bow the head;",
+        "Let them kneel in adoration",
+        "When this name of names is said;",
+        "Let them pray for restoration",
+        "Of all things in Christ the head."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He through every generation",
+        "Rules in endless majesty;",
+        "May the kings of every nation",
+        "Now foreswear their enmity,",
+        "And with humble veneration",
+        "In the love of God agree."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, we pray for upright rulers:",
+        "Guard them surely in their need",
+        "From the vanity of power",
+        "And the emptiness of greed;",
+        "Let them see the truth of lowness,",
+        "And on justice let them feed."
+      ]
+    }
+  ]
+}

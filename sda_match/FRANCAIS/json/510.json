@@ -1,0 +1,61 @@
+{
+  "number": "510",
+  "title": "Tiens dans ta main...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tiens dans ta main, ta main puissante et forte,",
+        "Ton faible enfant qui seul ne peut marcher.",
+        "Vers toi, Seigneur, tout mon désir se porte,",
+        "Sur mon chemin garde-moi de broncher!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tiens dans ta main tous les jours de ma vie,",
+        "Qu\u0027ils soient des jours de peine ou de bonheur;",
+        "Que de t\u0027aimer soit toute mon envie,",
+        "Que je sois à toi, Jésus mn Sauveur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tiens dans ta main mon coeur plein de faiblesse,",
+        "Sans ton secours je ne puis faire un pas.",
+        "Écoute-moi, regarde ma tristesse,",
+        "Viens, secours-moi, ne m\u0027abandonne pas!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tiens dans ta main ma main parfois tremblante,",
+        "Quand vient l\u0027épreuve et ses jours de douleur.",
+        "Donne à ma foi, souvent si chancelante,",
+        "Plus de douceur, de paix et de ferveur!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Tiens dans ta main mon âme toute entière;",
+        "Révèle-moi, Jésus, tout ton amour;",
+        "Sois mon rocher, mon ancre, ma lumière,",
+        "Mon Roi, mon Maître, ô Jésus, chaque jour!"
+      ]
+    }
+  ]
+}

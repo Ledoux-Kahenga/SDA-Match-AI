@@ -1,0 +1,73 @@
+{
+  "number": "151",
+  "title": "Nous t\u0027adorons...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nous t\u0027adorons, toi que notre coeur aime",
+        "Ô Rabboni!",
+        "Nous avons soif de ta sainteté même,",
+        "Maître béni!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Verse en nos coeurs, ô Christ, ta charité",
+        "Et mets sur nous ta sublime beauté!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Parfait modèle, incomparable maître,",
+        "Bénis tous!",
+        "Comme tu fus, nous voulons toujours être",
+        "Humble et doux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Donne-nous ton amour inlassable",
+        "Pour les perdus!",
+        "Cet amour vrai qui cherche le coupable,",
+        "Loin de Jésus."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en nous voyant, oublieux de nous-mêmes,",
+        "Tous pour chacun,",
+        "Le monde ému dise : \u0026quot; Oh! Combien ils s\u0027aiment",
+        "Ils sont tous un. \u0026quot;"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Ouvre le ciel, réponds à la prière",
+        "Que nous t\u0027offrons!",
+        "Imprime enfin ton divin caractère",
+        "Sur tous nos fronts.",
+        "Final",
+        "Rien ne surpasse, ô Christ, ta charité,",
+        "Rien ici-bas n\u0027égale ta beauté!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "355",
+  "title": "Where Cross the Crowded Ways of Life",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Where cross the crowded ways of life,",
+        "Where sound the cries of race and clan,",
+        "Above the noise of selfish strife,",
+        "We hear your voice, O Son of Man."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "From tender childhood\u0027s helplessness,",
+        "From woman\u0027s grief, man\u0027s burdened toil,",
+        "From famished souls, from sorrow\u0027s stress,",
+        "Your heart has never known recoil."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The cup of water given for You still",
+        "Holds the freshness of Your grace;",
+        "Yet long these multitudes to view",
+        "The sweet compassion of Your face."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "O Master, from the mountainside",
+        "Make haste to heal these hearts of pain;",
+        "Among these restless throngs abide;",
+        "O tread the city\u0027s streets again."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Till all the world shall learn Your love",
+        "And follow where Your feet have trod,",
+        "Till, glorious from Your heaven above,",
+        "Shall come the city of our God."
+      ]
+    }
+  ]
+}

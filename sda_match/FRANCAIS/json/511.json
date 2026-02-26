@@ -1,0 +1,50 @@
+{
+  "number": "511",
+  "title": "Toujours ta divine présence",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toujours ta divine présence",
+        "Jette un rayon sur mon chemin;",
+        "Et, le coeur joyeux, je m\u0027avance :",
+        "Je n\u0027ai pas peur du lendemain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Où tu voudras, je veux te suivre;",
+        "Agneau de Dieu, conduis mes pas.",
+        "Vivre sans toi, ce n\u0027est pas vivre;",
+        "Je ne puis être où tu n\u0027es pas."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh!  que jamais rien ne me voile",
+        "Ton doux regard, bien-aimé Roi!",
+        "Dans le danger, brillante Étoile,",
+        "Garde mes yeux fixés sur toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Auprès de toi, la vie est belle,",
+        "C\u0027est le bonheur, la liberté;",
+        "C\u0027est une jeunesse éternelle,",
+        "C\u0027est le ciel, la félicité."
+      ]
+    }
+  ]
+}

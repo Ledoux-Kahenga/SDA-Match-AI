@@ -1,0 +1,50 @@
+{
+  "number": "174",
+  "title": "Star of Our Hope",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Star of our hope! He\u0027ll soon appear,",
+        "The last loud trumpet speaks Him near;",
+        "Hail Him, all saints, from pole to pole-",
+        "How welcome to the faithful soul!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "From heaven angelic voices sound:",
+        "Behold the Lord of glory crowned,",
+        "Arrayed in majesty divine,",
+        "And in His highest glories shine."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "The grave yields up its precious trust,",
+        "Which long has slumbered in the dust,",
+        "Resplendent forms ascending, fair,",
+        "Now meet the Savior in the air."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Descending with His azure throne,",
+        "He claims the kingdom for His own;",
+        "The saints rejoice, they shout, they sing,",
+        "And hail Him their triumphant King."
+      ]
+    }
+  ]
+}

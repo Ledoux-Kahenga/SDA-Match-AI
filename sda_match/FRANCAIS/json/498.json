@@ -1,0 +1,51 @@
+{
+  "number": "498",
+  "title": "Jeunesse ardente",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jeunesse ardente,",
+        "L\u0027aube s\u0027argente,",
+        "Et ta voix chante,",
+        "Au clair matin.",
+        "Déjà la vie",
+        "S\u0027ouvre infinie,",
+        "Épanouie,",
+        "Dans le lointain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jeunesse éprise,",
+        "Quand vient la crise,",
+        "En Dieu seul puise",
+        "La fermeté.",
+        "Apre et tenace,",
+        "Le mal menace,",
+        "Prends pour cuirasse",
+        "La pureté."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jeunesse aimée,",
+        "Telle une armée,",
+        "Sois enflammée",
+        "Pour ton Sauveur.",
+        "Donne-toi toute,",
+        "Poursuis ta route,",
+        "Toujours écoute",
+        "Le Christ vainqueur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "number": "528",
+  "title": "Toute chaîne est enlevée",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toute chaîne est enlevée,",
+        "Toute entrave a disparu,",
+        "Oui, mon âme est libérée,",
+        "Je possède un plein salut,",
+        "Car en venant au calvaire,",
+        "Tant d\u0027amour m\u0027a convaincu."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "C\u0027est si doux de servir Jésus,",
+        "Je veux l\u0027aimer toujours plus.",
+        "C\u0027est si doux de servir Jésus,",
+        "Je veux l\u0027aimer toujours plus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si ton âme est angoissée",
+        "Par le spectre du passé,",
+        "Si ta paix est enlevée",
+        "Par le tourment du péché,",
+        "Christ apporte délivrance,",
+        "Bonheur pour l\u0027éternité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Aimer Dieu, ô quelle grâce,",
+        "Servir Christ, quel grand honneur!",
+        "Suivre de Jésus la trace,",
+        "Sur le mal être vainqueur,",
+        "Voilà du sang l\u0027efficace,",
+        "Le secret du vrai bonheur."
+      ]
+    }
+  ]
+}

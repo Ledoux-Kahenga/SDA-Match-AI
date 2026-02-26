@@ -1,0 +1,22 @@
+# ── SDA-Match AI : Dépendances ──────────────────────────────────────
+# Python 3.11+
+
+# Analyse audio
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# Lecture & analyse MIDI
+pygame>=2.5.0
+mido>=1.3.0
+
+# Analyse sémantique (IA multilingue)
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Calculs scientifiques
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Données & export
+pandas>=2.0.0
+openpyxl>=3.1.0

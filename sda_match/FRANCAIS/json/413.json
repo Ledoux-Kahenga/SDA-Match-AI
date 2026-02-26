@@ -1,0 +1,45 @@
+{
+  "number": "413",
+  "title": "Ô mon Dieu!  Je cherche ta face",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Dieu!  Je cherche ta face",
+        "Aux clartés de l\u0027aube du jour;",
+        "Je cherche ta paix et ta grâce",
+        "Le vrai bonheur dans ton amour.",
+        "Je cherche ta paix et ta grâce",
+        "Le vrai bonheur dans ton amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Dieu!  Fais luire en mon âme",
+        "Le flambeau divin de ta loi.",
+        "Oh! gagne mon coeur et l\u0027enflamme",
+        "D\u0027une vivante et sainte foi.",
+        "Oh! gagne mon coeur et l\u0027enflamme",
+        "D\u0027une vivante et sainte foi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Dieu!  Bénis mes pensées,",
+        "Mes paroles et mes travaux.",
+        "Qu\u0027après mes terrestres journées,",
+        "En toi, je trouve un doux repos.",
+        "Qu\u0027après mes terrestres journées,",
+        "En toi, je trouve un doux repos."
+      ]
+    }
+  ]
+}

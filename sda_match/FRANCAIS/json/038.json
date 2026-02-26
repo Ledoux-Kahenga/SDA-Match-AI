@@ -1,0 +1,81 @@
+{
+  "number": "038",
+  "title": "Abandonne ta vie",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Abandonne ta vie",
+        "Tes craintes et tes voeux,",
+        "À la grâce infinie",
+        "Du Souverain des cieux.",
+        "Lui qui trace la route",
+        "Aux mondes comme aux vents,",
+        "Guidera sans nul doute",
+        "Les pas de ses enfants."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027il soit ton espérance,",
+        "Si tu veux être heureux.",
+        "Pour que ton oeuvre avance,",
+        "Sur lui fixe les yeux;",
+        "Dis-lui toutes tes peines,",
+        "Remets-lui ta douleur...",
+        "Il brisera tes chaînes,",
+        "Tout est don du Seigneur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tu vois dans ta tendresse,",
+        "Père compatissant,",
+        "Ce qui guérit ou blesse",
+        "Le coeur de ton enfant;",
+        "Et ta toute puissance",
+        "Transforme en sa faveur",
+        "Le deuil  en délivrance,",
+        "La tristesse en bonheur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Espère, âme chargée!",
+        "Espère et ne crains pas!",
+        "Car la route est tracée",
+        "Devant tes faibles pas.",
+        "Ton Dieu viendra lui-même",
+        "Te prendre par la main,",
+        "Et sa grâce suprême",
+        "Changera tout en bien."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Sans trop d\u0027impatience,",
+        "Attends le jour marqué,",
+        "Le jour de délivrance",
+        "Que Dieu t\u0027a préparé.",
+        "Alors, plus de tristesse,",
+        "De deuil, d\u0027obscurité;",
+        "Tu verras l\u0027allégresse,",
+        "Le repos, la clarté."
+      ]
+    }
+  ]
+}

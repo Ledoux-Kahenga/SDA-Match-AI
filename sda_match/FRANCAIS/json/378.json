@@ -1,0 +1,39 @@
+{
+  "number": "378",
+  "title": "Ô Jésus, mon Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus, mon Sauveur, par ta douce présence,",
+        "Viens consoler mon coeur et diriger mes pas;",
+        "Ranime dans ce jour ma céleste espérance,",
+        "Relève mon courage et ne me quitte pas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand tu frappes, Seigneur, quand ta main me châtie,",
+        "Fais que je sois soumis à tes coups douloureux;",
+        "Et quand mon coeur brisé sous la croix s\u0027humilie,",
+        "Que ton regard d\u0027amour veille sur moi des cieux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque ton faible enfant, cédant à la tristesse,",
+        "Se nourrit de douleur, sans chercher le secours,",
+        "Daigne lui rappeler ta fidèle promesse",
+        "Qui soutient, qui guérit, qui console toujours."
+      ]
+    }
+  ]
+}

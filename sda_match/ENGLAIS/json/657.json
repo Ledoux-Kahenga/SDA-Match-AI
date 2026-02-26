@@ -1,0 +1,50 @@
+{
+  "number": "657",
+  "title": "O God, From Whom Mankind",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O God from whom mankind derives its name;",
+        "Whose covenant of grace remains the same,",
+        "Be with these two who now before You wait;",
+        "Enlarge the love they come to consecrate."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "May through their union other lives be blessed;",
+        "Their door be wide to stranger and to guest,",
+        "Give them the understanding that is kind,",
+        "Grant them the blessing of an open mind."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Preserve their days from inwardness of heart;",
+        "To each the gift of truthful speech impart.",
+        "Their bond be strong against all strain and strife",
+        "Amid the changes of this earthly life."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "From stage to stage on life\u0027s unfolding way",
+        "Bring to their mind the vows they make this day,",
+        "Your Spirit be their Guide in every move,",
+        "Their faith in Christ the basis of their love."
+      ]
+    }
+  ]
+}

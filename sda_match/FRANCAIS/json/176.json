@@ -1,0 +1,50 @@
+{
+  "number": "176",
+  "title": "Avec zèle à ton école...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Avec zèle à ton école",
+        "Je viens, Seigneur Jésus,",
+        "Apprends-moi par ta Parole",
+        "À t\u0027aimer toujours plus."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ô Seigneur! parle-moi",
+        "De ton amour sublime.",
+        "Conduis-moi, sainte Victime.",
+        "Jésus, je suis à toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Chère école, à ta lumière",
+        "Je contemple la croix,",
+        "Je murmure ma prière,",
+        "J\u0027entends le Roi des rois."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Parole du divin Maître,",
+        "Gloire de sa maison,",
+        "À mes yeux, tu fais paraître",
+        "Le céleste horizon."
+      ]
+    }
+  ]
+}

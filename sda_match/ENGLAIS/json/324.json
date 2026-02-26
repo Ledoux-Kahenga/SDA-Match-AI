@@ -1,0 +1,50 @@
+{
+  "number": "324",
+  "title": "Just as I Am, Thine Own to Be",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Just as I am, Thine own to be,",
+        "Friend of the young, who lovest me,",
+        "To consecrate myself to Thee,",
+        "O Jesus Christ, I come."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In the glad morning of my day,",
+        "My life to give, my vows to pay,",
+        "With no reserve and no delay,",
+        "With all my heart I come."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I would live ever in the light,",
+        "I would work ever for the right;",
+        "I would serve Thee with all my might;",
+        "Therefore, to Thee I come."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Just as I am, young, strong, and free,",
+        "To be the best that I can be",
+        "For truth, and righteousness, and Thee,",
+        "Lord of my life, I come."
+      ]
+    }
+  ]
+}

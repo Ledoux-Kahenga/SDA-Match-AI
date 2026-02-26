@@ -1,0 +1,66 @@
+{
+  "number": "145",
+  "title": "Songs of Thankfulness and Praise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Songs of thankfulness and praise,",
+        "Jesus, Lord, to You we raise,",
+        "Manifested by the star",
+        "To the sages from afar;",
+        "Branch of royal David\u0027s stem",
+        "In Your birth at Bethlehem;",
+        "Anthems be to You addressed,",
+        "God in man made manifest."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Manifest at Jordan\u0027s stream,",
+        "Prophet, Priest, and King supreme;",
+        "And at Cana, wedding guest,",
+        "In Your Godhead manifest;",
+        "Manifest in power divine,",
+        "Changing water into wine;",
+        "Anthems be to You addressed,",
+        "God in man made manifest."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Manifest in making whole",
+        "Palsied limbs and fainting soul;",
+        "Manifest in valiant fight,",
+        "Quelling all the devil\u0027s might;",
+        "Manifest in gracious will,",
+        "Ever bringing good from ill;",
+        "Anthems be to You addressed,",
+        "God in man made manifest."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Grant us grace to see You, Lord,",
+        "Mirrored in Your holy Word;",
+        "May we imitate Your way,",
+        "And be pure, as pure we may,",
+        "That we like to You may be",
+        "At Your great epiphany;",
+        "Let us praise You, ever blest,",
+        "God in man made manifest."
+      ]
+    }
+  ]
+}

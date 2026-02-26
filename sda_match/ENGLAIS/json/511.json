@@ -1,0 +1,51 @@
+{
+  "number": "511",
+  "title": "I Know Whom I Have Believed ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I know not why God\u0027s wondrous grace To me He hath made known,",
+        "Nor why, unworthy, Christ in love Redeemed me for His own."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "But \"I know whom I have believed, and am persuaded that He is able",
+        "To keep that which I\u0027ve committed Unto Him against that day.\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "I know not how this saving faith To me He did impart,",
+        "Nor how believing in His word Wrought peace within my heart."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I know not how the Spirit moves, Convincing men of sin,",
+        "Revealing Jesus through the word, Creating faith in Him."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "I know not when my Lord may come, At night or noonday fair,",
+        "Nor if I walk the vale with Him, Or meet Him in the air."
+      ]
+    }
+  ]
+}

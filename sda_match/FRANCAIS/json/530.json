@@ -1,0 +1,66 @@
+{
+  "number": "530",
+  "title": "Debout, volontaires!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Debout, volontaires!",
+        "Pour les grands combats",
+        "De la sainte guerre,",
+        "Marche et ne crains pas.",
+        "Jésus-Christ t\u0027engage",
+        "À lutter pour lui;",
+        "Rempli de courage,",
+        "Pars dès aujourd\u0027hui."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "En route pour les saints combats!",
+        "En route!",
+        "Partez, vaillants soldats!",
+        "N\u0027hésitez pas!",
+        "Le clairon sonne aux champs,",
+        "Pressez-vous dans les rangs.",
+        "En route pour les saints combats!",
+        "En route!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Partout sur la terre",
+        "Règne l\u0027ennemi.",
+        "Contre lui, mon frère,",
+        "Combats sans merci.",
+        "Et pour la victoire",
+        "Sois fort et vaillant;",
+        "Pour le Roi de gloire,",
+        "Courage, en avant!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pour le ciel, en route,",
+        "Soldat de la croix;",
+        "De ton Maître écoute",
+        "Sans cesse la voix.",
+        "Si l\u0027orage gronde,",
+        "Il te gardera;",
+        "Si l\u0027épreuve abonde,",
+        "Il te soutiendra."
+      ]
+    }
+  ]
+}

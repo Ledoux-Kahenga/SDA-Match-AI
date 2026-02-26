@@ -1,0 +1,50 @@
+{
+  "number": "361",
+  "title": "Hark! \u0027Tis the Shepherd\u0027s Voice I Hear",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hark! \u0027tis the Shepherd\u0027s voice I hear,",
+        "Out in the desert dark and drear,",
+        "Calling the sheep who\u0027ve gone astray,",
+        "Far from the Shepherd\u0027s fold away."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Bring them in, Bring them in,",
+        "Bring them in from the fields of sin;",
+        "Bring them in, Bring them in,",
+        "Bring the wanderers to Jesus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Who\u0027ll go and help the Shepherd kind,",
+        "Help Him the wandering ones to find?",
+        "Who\u0027ll bring them back into the fold,",
+        "Where they\u0027ll be sheltered from the cold?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Out in the desert hear their cry,",
+        "Out on the mountain wild and high,",
+        "Hark! \u0027tis the Master speaks to thee,",
+        "\"Go, find My sheep where \u0027er they be.\""
+      ]
+    }
+  ]
+}

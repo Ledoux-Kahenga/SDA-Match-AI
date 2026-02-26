@@ -1,0 +1,48 @@
+{
+  "number": "196",
+  "title": "Tell Me the Old, Old Story",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tell me the old, old story of unseen things above,",
+        "Of Jesus and His glory, of Jesus and His love.",
+        "Tell me the story simply, as to a little child,",
+        "For I am weak and weary, and helpless and defiled."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Tell me the old, old story, tell me the old, old story,",
+        "Tell me the old, old story, of Jesus and His love."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tell me the story softly, with earnest tones and grave;",
+        "Remember I\u0027m the sinner whom Jesus came to save.",
+        "Tell me the story always, if you would really be,",
+        "In any time of trouble, a comforter to me."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tell me the same old story when you have cause to fear",
+        "That this world\u0027s empty glory is costing me too dear.",
+        "Yes, and when that world\u0027s glory is dawning on my soul,",
+        "Tell me the old, old story: \"Christ Jesus makes thee whole.\""
+      ]
+    }
+  ]
+}

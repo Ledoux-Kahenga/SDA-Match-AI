@@ -1,0 +1,36 @@
+{
+  "number": "473",
+  "title": "Oh! qui soutiendra",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! qui soutiendra ma faiblesse,",
+        "Dans l\u0027épreuve et dans le danger?",
+        "Et qui pourra, dans la détresse,",
+        "Me secourir, me diriger,",
+        "Qui me donnera, dans la vie,",
+        "Paix, repos, lumière et bonheur?",
+        "C\u0027est l\u0027ami Divin que je prie,",
+        "C\u0027est Toi, Jésus, Toi, mon Sauveur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Toi, dont la douce voix m\u0027appelle!",
+        "Toi, qui m\u0027achetas à grand prix!",
+        "selon ta promesse fidèle,",
+        "Eclaire et garde ta brebis.",
+        "Donne-moi ta sainte assistance;",
+        "Dans tes sentiers guide mes pas :",
+        "On repose avec assurance,",
+        "Seigneur Jésus! entre tes bras."
+      ]
+    }
+  ]
+}

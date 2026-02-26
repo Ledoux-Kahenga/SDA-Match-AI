@@ -1,0 +1,80 @@
+{
+  "number": "341",
+  "title": "Ô mon Sauveur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Sauveur! à toi seul je veux être,",
+        "Viens pour toujours habiter dans mon coeur;",
+        "Brise l\u0027idole, et de ce coeur sois maître;",
+        "Rends-moi plus blanc que la neige, Seigneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oui, par ton sang lave mon coeur,",
+        "Rends-moi plus blanc que la neige,",
+        "Ô Seigneur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "En moi, Jésus, ne laisse aucune place",
+        "Où le peché se glisse en interdit.",
+        "Agneau de Dieu, que ton sang pur efface",
+        "Ce qui me vient de son pouvoir maudit."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Par ton Esprit, de ton trône de gloire",
+        "Tu viens en moi, misérable pécheur,",
+        "Pour remporter la complète victoire",
+        "Et nettoyer entièrement mon coeur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tu vois, Seigneur, j\u0027attends, plein d\u0027espérance,",
+        "Près de la croix où ton sang fut versé;",
+        "Là, j\u0027ai reçu la nouvelle naissance,",
+        "Là, mon soupir fut toujours exaucé."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Alléluia! ton image divine",
+        "En moi déjà reparaît par la foi.",
+        "Béni sois-tu! de ma sainte origine",
+        "J\u0027ai retrouvé tous les titres en toi."
+      ]
+    },
+    {
+      "order": 6,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Et, par ton sang, mon pauvre coeur",
+        "Devient plus blanc que la neige, ô Seigneur!"
+      ]
+    }
+  ]
+}

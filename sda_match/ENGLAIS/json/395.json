@@ -1,0 +1,50 @@
+{
+  "number": "395",
+  "title": "As Birds Unto the Genial Homeland",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "As birds unto the genial homeland fly,",
+        "The winter\u0027s cold and low\u0027ring skies to flee,",
+        "So seeks my soul Thy gracious presence here",
+        "And finds, O God, its rest and peace in Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Here at Thy shrine we leave all vexing care,",
+        "Forget the disappointment, grief and tear,",
+        "And on the wings of hopeful song and prayer",
+        "We rise, and rising feel Thy Spirit here."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Bless all who spend this night in pain and woe,",
+        "The burdened heart, the fainting, and distressed,",
+        "Thy comfort send to darkened homes bereaved,",
+        "Thy saving help to those by want oppressed."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Come, Sabbath joy, each trusting heart now fill,",
+        "And blissful peace within our homes abide,",
+        "May thankful praise each grateful heart now thrill,",
+        "And to God\u0027s loving care their lives confide."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "number": "504",
+  "title": "Lord Jesus, Think on Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord Jesus, think on me, And purge away my sin;",
+        "From earth-born passions set me free, And make me pure within."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord Jesus, think on me, With care and woe oppressed;",
+        "Let me Thy loving servant be, And taste Thy promised rest."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Lord Jesus, think on me, Nor let me go astray;",
+        "Through darkness and perplexity Point Thou the heavenly way."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord Jesus, think on me, That I may sing above",
+        "To Father, Spirit, and to Thee, The strains of praise and love."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "number": "143",
+  "title": "Silent Night, Holy Night",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Silent night! holy night!",
+        "All is calm, all is bright",
+        "Round yon virgin mother and Child,",
+        "Holy Infant so tender and mild,",
+        "Sleep in heavenly peace,",
+        "sleep in heavenly peace."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Silent night! holy night!",
+        "Darkness flies, all is light,",
+        "Shepherds hear the angels sing,",
+        "“Alleluia! Hail the King!”;",
+        "Christ, the Savior is born,",
+        "Christ, the Savior is born."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Silent night! holy night!",
+        "Son of God, love\u0027s pure light,",
+        "Radiant beams from Thy holy face,",
+        "With the dawn of redeeming grace,",
+        "Jesus, Lord, at Thy birth,",
+        "Jesus, Lord, at Thy birth."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Silent night, holy night,",
+        "Wondrous star, lend thy light;",
+        "With the angels let us sing,",
+        "Allelulia to our King;",
+        "Christ the Savior is born,",
+        "Christ the Savior is born."
+      ]
+    }
+  ]
+}

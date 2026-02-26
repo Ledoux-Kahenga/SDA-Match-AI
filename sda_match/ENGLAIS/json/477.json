@@ -1,0 +1,39 @@
+{
+  "number": "477",
+  "title": "Come, Ye Disconsolate",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, ye disconsolate, where\u0027er ye languish.",
+        "Come to the mercy seat, fervently kneel.",
+        "Here bring your wounded hearts, here tell your anguish;",
+        "Earth has no sorrow that heaven cannot heal."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Joy of the comfortless, light of the straying,",
+        "Hope of the penitent, fadeless and pure!",
+        "Here speaks the Comforter, tenderly saying,",
+        "\"Earth has no sorrow that heaven cannot cure.\""
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Here see the bread of life; see waters flowing",
+        "Forth from the throne of God, pure from above.",
+        "Come to the feast of love; come, ever knowing",
+        "Earth has no sorrow but heaven can remove."
+      ]
+    }
+  ]
+}

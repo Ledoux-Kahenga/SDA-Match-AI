@@ -1,0 +1,58 @@
+{
+  "number": "230",
+  "title": "Roi des rois, victime sainte...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Roi des rois, victime sainte",
+        "Qui mourus pour mes péchés,",
+        "Des disciples dans la crainte",
+        "Tu daignas laver les pieds,",
+        "Leur montrant dans ta bonté",
+        "La parfaite charité."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Saint repas! Sainte veillée",
+        "Où lon vit le Rédempteur",
+        "Donner à lâme souillée",
+        "Lespérance et le bonheur,",
+        "Et le Maître et le Seigneur",
+        "Devenir un serviteur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Craindrais-tu donc, ô mon âme!",
+        "Dimiter en vérité",
+        "Celui qui de toi réclame",
+        "Une même humilité?",
+        "La volonté de ton Roi,",
+        "Cest le vrai bonheur pour toi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Je voudrais, ô divin Maître!",
+        "Posséder ton grand amour;",
+        "Comme toi je voudrais être",
+        "Vraiment humble chaque jour.",
+        "Ô Jésus, que mon plaisir",
+        "Soit daimer et de servir!"
+      ]
+    }
+  ]
+}

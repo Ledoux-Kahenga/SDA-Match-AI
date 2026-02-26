@@ -1,0 +1,50 @@
+{
+  "number": "337",
+  "title": "Redeemed!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Redeemed, how I love to proclaim it!",
+        "Redeemed by the blood of the Lamb;",
+        "Redeemed through His infinite mercy,",
+        "His child and forever I am."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Redeemed, redeemed,",
+        "Redeemed by the blood of the Lamb;",
+        "Redeemed, redeemed,",
+        "His child and forever I am."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Redeemed, and so happy in Jesus,",
+        "No language my rapture can tell;",
+        "I know that the light of His presence",
+        "With me doth continually dwell."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "I know there\u0027s a crown that is waiting",
+        "In yonder bright mansion for me;",
+        "And soon, with the spirit made perfect,",
+        "At home with the Lord I shall be."
+      ]
+    }
+  ]
+}

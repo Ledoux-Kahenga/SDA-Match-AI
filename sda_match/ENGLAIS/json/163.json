@@ -1,0 +1,51 @@
+{
+  "number": "163",
+  "title": "At the Cross",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Alas! and did my Savior bleed,",
+        "And did my Sovereign die?",
+        "Would He devote that sacred head",
+        "For someone such as I?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "At the cross, at the cross,",
+        "Where I first saw the light,",
+        "And the burden of my heart rolled away;",
+        "It was there by faith I received my sight,",
+        "And now I am happy all the day!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Was it for crimes that I have done,",
+        "He groaned upon the tree?",
+        "Amazing pity! Grace unknown!",
+        "And love beyond degree!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "But drops of grief can ne\u0027er repay",
+        "The debt of love I owe:",
+        "Here, Lord, I give myself away;",
+        "\u0027Tis all that I can do!"
+      ]
+    }
+  ]
+}

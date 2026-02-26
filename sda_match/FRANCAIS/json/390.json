@@ -1,0 +1,61 @@
+{
+  "number": "390",
+  "title": "Au ciel est la maison du Père",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Au ciel est la maison du Père,",
+        "Étincelante de beauté.",
+        "Tout en elle est gloire et lumière,",
+        "Ineffable félicité."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Vers le ciel, vers le ciel,",
+        "Nous marchons vers le ciel.",
+        "C\u0027est au ciel, c\u0027est au ciel",
+        "Qu\u0027est notre héritage éternel."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Là, le bonheur est sans mélange,",
+        "Là, le péché ne règne plus :",
+        "C\u0027est l\u0027amour et c\u0027est la louange,",
+        "C\u0027est la présence de Jésus."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans nos fatigues sur la terre,",
+        "Dans nos combats et nos douleurs,",
+        "C\u0027est toi, douce maison du Père,",
+        "Que cherchent nos yeux et nos coeurs."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jours de peine ou jours d\u0027allégresse,",
+        "Douce brise ou vents orageux,",
+        "Poussez-nous, poussez-nous sans cesse",
+        "Vers notre demeure des cieux."
+      ]
+    }
+  ]
+}

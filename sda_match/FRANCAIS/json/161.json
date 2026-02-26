@@ -1,0 +1,45 @@
+{
+  "number": "161",
+  "title": "Immortel Roi des cieux",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Immortel Roi des cieux,",
+        "Nous t\u0027adressons nos voeux,",
+        "Écoute nos requêtes!",
+        "Repentants et confus,",
+        "À tes pieds abattus,",
+        "Nous inclinons nor têtes."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dieu saint, pardonne-nous!",
+        "Apaise ton courroux!",
+        "Jésus, sois-nous propice!",
+        "Produis dans notre coeur,",
+        "Par ta grâce, ô Seigneur!",
+        "Les fruits de la justice."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Esprit! conduis nos pas",
+        "Loin des trompeurs appâts",
+        "Du monde et de ses charmes!",
+        "Protège-nous. Dieu fort!",
+        "Prends soin de notre sort,",
+        "Et viens sécher nos larmes!"
+      ]
+    }
+  ]
+}

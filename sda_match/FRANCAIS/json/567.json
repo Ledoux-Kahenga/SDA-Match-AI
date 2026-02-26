@@ -1,0 +1,71 @@
+{
+  "number": "567",
+  "title": "David n\u0027avait rien que sa fronde",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "David n\u0027avait rien que sa fronde",
+        "Pour lutter contre le géant;",
+        "Mais au fond de son coeur d\u0027enfant",
+        "Habitait une foi profonde.",
+        "Il savait bien que l\u0027Éternel",
+        "Combattait avec lui pour sauver Israël!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il avançait ferme et tranquille",
+        "Contre le Philistin puissant,",
+        "Qui, l\u0027oeil hautain et méprisant,",
+        "Riait de son air juvenile,",
+        "Et se moquait de l\u0027Éternel,",
+        "Qui choisissait David pour sauver Israël!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais sans trembler, d\u0027une main sûre,",
+        "L\u0027enfant que son Dieu dirigeait",
+        "Fit au colosse, d\u0027un seul jet,",
+        "Une inguérissable blessure.",
+        "Et c\u0027est ainsi que l\u0027Éternel,",
+        "Selon son bon plaisir, délivrait Israël!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Comme David, tu nous appelles",
+        "À de grands combats, ô Seigneur!",
+        "Pour en sortir à ton honneur,",
+        "Comme David, rends-nous fidèles,",
+        "Et l\u0027on verra que l\u0027Éternel",
+        "Se tient auprès de nous, comme auprès d\u0027Israël."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Et si le mal nous environne,",
+        "Et s\u0027il devient plus fort que nous,",
+        "Nous t\u0027implorons à genoux,",
+        "Toi qui ne rejettes personne!",
+        "Et, répondant à notre appel,",
+        "Tu lutteras pour nous, ô Sauveur Éternel!"
+      ]
+    }
+  ]
+}

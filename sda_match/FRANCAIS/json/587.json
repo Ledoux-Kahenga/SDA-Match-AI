@@ -1,0 +1,39 @@
+{
+  "number": "587",
+  "title": "L\u0027ombre étend ses voiles",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027ombre étend ses voiles",
+        "Sur le bois bruni,",
+        "Scintillez, étoiles,",
+        "Le jour est fini."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La nuit est venue,",
+        "Et l\u0027oiseau frileux,",
+        "Désertant la nue,",
+        "Vole au nid moelleux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus! viens éclore",
+        "L\u0027oeil qui veut dormir,",
+        "Prépare l\u0027aurore",
+        "Du jour à venir.  Amen!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "number": "075",
+  "title": "The Wonder of It All",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s the wonder of sunset at evening,",
+        "The wonder as sunrise I see;",
+        "But the wonder of wonders that thrills my soul",
+        "Is the wonder that God loves me."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O, the wonder of it all!",
+        "The wonder of it all!",
+        "Just to think that God loves me.",
+        "O, the wonder of it all!",
+        "The wonder of it all!",
+        "Just to think that God loves me."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s the wonder of springtime and harvest,",
+        "The sky, the stars, the sun;",
+        "But the wonder of wonders that thrills my soul",
+        "Is the wonder that\u0027s only begun."
+      ]
+    }
+  ]
+}

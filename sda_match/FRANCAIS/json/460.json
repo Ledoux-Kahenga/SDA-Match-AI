@@ -1,0 +1,62 @@
+{
+  "number": "460",
+  "title": "Ah! sous ton rire...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! sous ton rire et sous tes chants, folle jeunesse,",
+        "Qui passes loin de Ton Sauveur,",
+        "Crois-tu voiler le noir turment de ta détresse",
+        "Et les sanglots de ta douleur?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Loin de Jésus, c\u0027est d\u0027amertume en amertume",
+        "Qu\u0027est entraîné ton pauvre coeur,",
+        "Et rien n\u0027éteint l\u0027ardente soit qui te consume,",
+        "L\u0027ardente soif d\u0027un vrai bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le fruit doré qui séduisait ton oeil avide",
+        "Ne fut que cendre entre tes mains,",
+        "Et du ruisseau qui te semblait le plus limpide,",
+        "l\u0027eau se troubla sur tes chemins."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Avec effroi, tu vois monter du fond de l\u0027ombre",
+        "La mort qui clôt tout horizon;",
+        "Demain, peut-être, elle étendra son aile sombre,",
+        "Sa grande voix dira ton nom."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus est là. Ne veux-tu pas l\u0027aimer, le suivre?",
+        "Pourquoi le faire attendre encore?",
+        "Il te dit : «Viens!» Entends sa voix.",
+        "Seul il délivre",
+        "Du mal puissant et de la mort."
+      ]
+    }
+  ]
+}

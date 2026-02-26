@@ -1,0 +1,54 @@
+{
+  "number": "573",
+  "title": "Pour le bon Dieu...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour le bon Dieu, que puis-je faire?",
+        "Je suis si petit, si petit.",
+        "Voici ce que mon coeur dit :",
+        "J\u0027aimerais bien ma bonne mère;",
+        "On peut aimer quoique petit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Avec mes soeurs, mon petit frère,",
+        "Recherchant ce qui nous unit,",
+        "Je leur céderai sans dépit",
+        "Le beau jouet que je préfère;",
+        "On peut céder quoique petit."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et puis-je faire davantage?",
+        "À l\u0027école où l\u0027on me conduit,",
+        "Attendif à tout ce qu\u0027on dit,",
+        "Je m\u0027efforcerai d\u0027être sage;",
+        "On peut l \u0027être quoique petit."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Pour Dieu que puis-je faire encore?",
+        "Puisque c\u0027est Dieu qui nous bénit,",
+        "Je prierai bien, près de mon lit,",
+        "Ce bon Dieu que ma mère adore,",
+        "On peut prier quoique petit."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "481",
+  "title": "À toi ma vie!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À toi ma vie!",
+        "Seigneur, qui m\u0027as fait voir",
+        "Ta croix bénie",
+        "Où j\u0027ai trouvé l\u0027espoir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Si tu m\u0027offrais ta grâce,",
+        "Même au plus grand pécheur,",
+        "Hélas! devant ta face",
+        "Tremblant serait mon coeur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je connais ma misère,",
+        "Mes fautes, mon péché;",
+        "Mais Jésus, comme un frère,",
+        "C\u0027est toi qui m\u0027as cherché!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pardonne mon offense,",
+        "Et subviens à ma foi!",
+        "Du mal, de sa puissance,",
+        "Ô Christ, délivre-moi!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Consacre-moi toi-même,",
+        "C\u0027est mon plus cher désir!",
+        "Je t\u0027appartiens, je t\u0027aime",
+        "Et je veux te servir."
+      ]
+    }
+  ]
+}

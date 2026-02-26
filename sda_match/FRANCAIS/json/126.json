@@ -1,0 +1,50 @@
+{
+  "number": "126",
+  "title": "Don du ciel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Don du ciel, source de vie,",
+        "Viens à nous, divin Esprit!",
+        "Oh! que ta vertu bénie",
+        "Nous révèle Jésus-Christ!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Esprit saint, divine flamme,",
+        "Devant toi, rien n\u0027est caché;",
+        "Viens, en éclairant notre âme,",
+        "Y consumer le péché."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Conduis-nous à notre Père,",
+        "Libres, confiants, joyeux;",
+        "Quand nous sommes en prière,",
+        "Forme toi-même nos voeux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "En nous viens et renouvelle",
+        "Tout à l\u0027image de Dieu;",
+        "Par ta puissance immortelle",
+        "Conduis-nous jusqu\u0027au saint lieu."
+      ]
+    }
+  ]
+}

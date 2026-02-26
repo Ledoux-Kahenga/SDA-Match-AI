@@ -1,0 +1,61 @@
+{
+  "number": "280",
+  "title": "Come, Ye Sinners",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Come, ye sinners poor and needy,",
+        "Weak and wounded, sick and sore;",
+        "Jesus ready stands to save you,",
+        "Full of pity, love, and power."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "I will arise and go to Jesus,",
+        "He will embrace me in His arms;",
+        "In the arms of my dear Savior,",
+        "O there are ten thousand charms."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Come. ye thirsty, come, and welcome,",
+        "God\u0027s free bounty glorify;",
+        "True belief and true repentance,",
+        "Every grace that brings you nigh."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Let not conscience make you linger,",
+        "Nor of fitness fondly dream;",
+        "All the fitness He requireth",
+        "Is to feel your need of Him."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lo! th\u0027 incarnate God, ascended,",
+        "Pleads the merit of His blood;",
+        "Venture on Him, venture wholly,",
+        "Let no other trust intrude."
+      ]
+    }
+  ]
+}

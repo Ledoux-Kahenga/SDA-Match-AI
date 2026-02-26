@@ -1,0 +1,72 @@
+{
+  "number": "495",
+  "title": "La voix du Seigneur m\u0027appelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La voix du Seigneur m\u0027appelle :",
+        "Prends ta croix et viens, suis-moi!",
+        "Je réponds: «Sauveur fidèle,",
+        "Me voici, je suis à toi!»"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jusqu\u0027au bout, je veux te suivre,",
+        "Dans les bons, les mauvais jours,",
+        "À toi pour mourir et vivre,",
+        "À toi, Jésus, pour toujours."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Mais le chemin du calvaire",
+        "Est étroit et périlleux,",
+        "C\u0027est un chemin solitaire,",
+        "Difficile et ténébreux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il faut quitter ceux qu\u0027on aime,",
+        "Savoir être mal jugé,",
+        "Endurer l\u0027injure même,",
+        "Du monde être méprisé."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, perdre sa propre vie,",
+        "Consentir à n\u0027être rien,",
+        "N\u0027avoir qu\u0027une seule envie :",
+        "Aimer Jésus, le seul bien!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus donne grâce et gloire",
+        "Pour le suivre pas à pas,",
+        "Avec lui, joie et victoire,",
+        "Paix et bonheur ici-bas!"
+      ]
+    }
+  ]
+}

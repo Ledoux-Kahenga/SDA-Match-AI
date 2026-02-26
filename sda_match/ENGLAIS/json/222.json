@@ -1,0 +1,51 @@
+{
+  "number": "222",
+  "title": "Hark! Ten Thousand Harps and Voices",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hark! ten thousand harps and voices",
+        "Sound the note of praise above;",
+        "Jesus reigns, and heaven rejoices,",
+        "Jesus reigns, the God of love:",
+        "See, He sits on yonder throne;",
+        "Jesus rules the world alone.",
+        "Alleluia! Alleluia!",
+        "Alleluia! Amen."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "King of glory, reign forever,",
+        "Thine an everlasting crown;",
+        "Nothing from Thy love shall sever",
+        "Those whom Thou hast made Thine own;",
+        "Happy objects of Thy grace,",
+        "Destined to behold Thy face.",
+        "Alleluia! Alleluia!",
+        "Alleluia! Amen."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Savior, hasten Thine appearing;",
+        "Bring, O bring the glorious day,",
+        "When, the awful summons hearing,",
+        "Heaven and earth shall pass away:;",
+        "Then, with golden harps we\u0027ll sing,",
+        "\"Glory, glory to our King!\"",
+        "Alleluia! Alleluia!",
+        "Alleluia! Amen."
+      ]
+    }
+  ]
+}

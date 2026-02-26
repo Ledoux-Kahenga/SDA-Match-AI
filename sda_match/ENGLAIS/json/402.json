@@ -1,0 +1,50 @@
+{
+  "number": "402",
+  "title": "By Christ Redeemed",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "By Christ redeemed, In Christ restored,",
+        "We keep the memory adored,",
+        "And show the death of our dear Lord,",
+        "Until He come."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "His broken body in our stead Is here,",
+        "In this memorial bread;",
+        "And so our feeble love is fed,",
+        "Until He come."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "His fearful drops of agony,",
+        "His life blood shed for us we see;",
+        "The wine shall tell the mystery,",
+        "Until He come."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And thus that dark betrayal night,",
+        "With the last advent unite----",
+        "The shame, the glory, by this rite,",
+        "Until He come."
+      ]
+    }
+  ]
+}

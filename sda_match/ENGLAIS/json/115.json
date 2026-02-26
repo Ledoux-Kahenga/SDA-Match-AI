@@ -1,0 +1,49 @@
+{
+  "number": "115",
+  "title": "O Come, O Come, Immanuel",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O come, O come, Immanuel,",
+        "And ransom captive Israel,",
+        "That mourns in lonely exile here",
+        "Until the Son of God appear."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Rejoice! Rejoice!",
+        "Immanuel shall come to thee,",
+        "O Israel."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O come, Thou Wisdom from on high,",
+        "And order all things far and nigh;",
+        "To us the path of knowledge show,",
+        "And cause us in her ways to go."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O come, Desire of nations, bind",
+        "All peoples in one heart and mind;",
+        "Bid envy, strife, and quarrels cease;",
+        "Fill the whole world with heaven\u0027s peace."
+      ]
+    }
+  ]
+}

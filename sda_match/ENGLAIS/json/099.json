@@ -1,0 +1,61 @@
+{
+  "number": "099",
+  "title": "God Will Take Care of You",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Be not dismayed whate\u0027er betide,",
+        "God will take care of you;",
+        "Beneath his wings of love abide,",
+        "God will take care of you."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "God will take care of you,",
+        "Through every day, o\u0027er all the way;",
+        "He will take care of you,",
+        "God will take care of you."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Through days of toil when your heart doth fail,",
+        "God will take care of you;",
+        "When dangers fierce your path assail,",
+        "God will take care of you."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "All you may need He will provide,",
+        "God will take care of you;",
+        "Nothing you ask will be denied,",
+        "God will take care of you."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "No matter what may be the test,",
+        "God will take care of you;",
+        "Lean, weary one, upon His breast,",
+        "God will take care of you."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "number": "137",
+  "title": "We Three Kings",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "We three kings of Orient are;",
+        "Bearing gifts we traverse afar",
+        "Field and fountain, moor and mountain,",
+        "Following yonder star."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "O star of wonder, star of night,",
+        "Star with royal beauty bright,",
+        "Westward leading, still proceeding,",
+        "Guide us to Thy perfect light."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Born a King on Bethlehem\u0027s plain,",
+        "Gold I bring to crown Him again,",
+        "King forever, ceasing never",
+        "Over us all to reign."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Frankincense to offer have I;",
+        "Incense owns a Deity nigh;",
+        "Prayer and praising all men raising,",
+        "Worship Him, God on high."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Myrrh is mine; its bitter perfume",
+        "Breathes a life of gathering gloom:",
+        "Sorrowing, sighing, bleeding, dying,",
+        "Sealed in the stonecold tomb."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Glorious now behold Him arise,",
+        "King and God and sacrifice;",
+        "Alleluia, Alleluia!",
+        "Sounds through the earth and skies."
+      ]
+    }
+  ]
+}

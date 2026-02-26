@@ -1,0 +1,61 @@
+{
+  "number": "220",
+  "title": "Je viens, Seigneur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je viens, Seigneur à ce baptême,",
+        "Où tu descendis avant moi,",
+        "Heureux de mourir à moi-même,",
+        "Afin de vivre comme toi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Aux plaisirs, aux gloires du monde,",
+        "Je dis un Éternel adieu;",
+        "Je livre aux profondeurs de l\u0027onde",
+        "Tout ce qui déplaît à mon Dieu."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Après tant d\u0027erreurs et de chutes,",
+        "Tant de péchés et de remords,",
+        "Je renonce à mes vaines luttes",
+        "Et me réfugie en ta mort."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est pour moi que tu l\u0027as soufferte,",
+        "Victime sainte, Agneau très doux!",
+        "Pour moo ton âme fut offerte",
+        "Et ton corps meurtri par les clous."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "À ton baptème, à ton calice,",
+        "Je veux avoir part en ce jour",
+        "Et goûter, dans le sacrifice,",
+        "La douceur de ton grand amour!"
+      ]
+    }
+  ]
+}

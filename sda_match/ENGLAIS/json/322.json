@@ -1,0 +1,50 @@
+{
+  "number": "322",
+  "title": "Nothing Between",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Nothing between my soul and my Savior,",
+        "Naught of this world\u0027s delusive dream;",
+        "I have renounced all sinful pleasure;",
+        "Jesus is mine, there\u0027s nothing between."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Nothing between my soul and my Savior,",
+        "So that His blessed face may be seen;",
+        "Nothing preventing the least of His favor;",
+        "Keep the way clear! let nothing between."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nothing between, like worldly pleasure;",
+        "Habits of life, though harmless they seem,",
+        "Must not my heart from Him ever sever;",
+        "He is my all, there\u0027s nothing between."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Nothing between, e\u0027en many hard trials,",
+        "Though the whole world against me convene;",
+        "Watching with prayer and much self denial,",
+        "Triumph at last, with nothing between."
+      ]
+    }
+  ]
+}

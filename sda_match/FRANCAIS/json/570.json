@@ -1,0 +1,51 @@
+{
+  "number": "570",
+  "title": "La bande joyeuse",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La bande joyeuse",
+        "Des petits enfants,",
+        "Souriante, heureuse,",
+        "Entonne ses chants.",
+        "Une ardeur nouvelle",
+        "Brille dans leurs yeux;",
+        "Pleins d\u0027un nouveau zèle,",
+        "Chantons avec eux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Remplis d\u0027espérance,",
+        "Joignons nos efforts;",
+        "C\u0027est l\u0027obéissance",
+        "Qui nous rendra forts.",
+        "Cherchons la sagesse",
+        "Loin des faux plaisirs;",
+        "Combattons sans cesse",
+        "Les mauvais désirs."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô notre bon Père,",
+        "Qui nous vois des cieux,",
+        "Reçois la prière",
+        "De nos coeurs joyeux;",
+        "Que ta seule crainte",
+        "Règne en nous, Seigneur,",
+        "Et que ta loi sainte",
+        "Soit notre bonheur."
+      ]
+    }
+  ]
+}

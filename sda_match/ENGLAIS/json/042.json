@@ -1,0 +1,50 @@
+{
+  "number": "042",
+  "title": "Now That the Daylight Fills the Sky",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Now that the daylight fills the sky,",
+        "We lift our hearts to God on high,",
+        "That He, in all we do or say,",
+        "Would keep us free from harm today;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Would guard our hearts and tongues from strife;",
+        "From anger\u0027s din would shield our life;",
+        "From evil sights would turn our eyes,",
+        "And close our ears to vanities;"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "So we, when this new day is gone",
+        "And night in turn is drawing on,",
+        "With conscience by the world unstained",
+        "Shall praise His name for vict\u0027ry gained."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "\"All praise to You, creator Lord!",
+        "All praise to You, eternal Word!",
+        "All praise to You, O Spirit wise!\"",
+        "We sing as daylight fills the skies."
+      ]
+    }
+  ]
+}

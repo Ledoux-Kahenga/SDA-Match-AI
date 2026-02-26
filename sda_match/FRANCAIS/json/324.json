@@ -1,0 +1,92 @@
+{
+  "number": "324",
+  "title": "Sur toi, je me repose...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur toi, je me repose,",
+        "Ô Jésus mon Sauveur!",
+        "Faut-il donc autre chose",
+        "Pour un pauvre pécheur?",
+        "Conduit par ta lumière,",
+        "Gardé par ton amour,",
+        "Vers la maison du Père",
+        "Marchant de jour en jour"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Sur toi, je me repose",
+        "Ô Jésus mon Sauveur!",
+        "Faut-il donc autre chose",
+        "Pour un pauvre pécheur?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ah ! ma misère est grande!",
+        "Mais tu m\u0027as pardonné;",
+        "Sainte et vivante offrande,",
+        "Pour moi tu t\u0027es donné;",
+        "Et de toute souillure,",
+        "Par le sang de la croix,",
+        "Mon âme devient pure :",
+        "Tu l\u0027as dit, je le crois."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Moi-même en sacrifice",
+        "Immolé désormais,",
+        "Seigneur, à ton service",
+        "Me voici pour jamais.",
+        "Qu\u0027importe ma faiblesse,",
+        "Puisque je t\u0027appartiens :",
+        "Tu n\u0027as point de richesse",
+        "Qui ne soit pour les tiens."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Au plus fort de l\u0027orage",
+        "Tu te tiens près de moi,",
+        "Ranimant mon courage",
+        "Et soutenant ma foi;",
+        "C\u0027est dans ton coeur qui m\u0027aime",
+        "Que tu sais me cacher;",
+        "En vain Satan lui-même",
+        "Voudrait m\u0027en arracher."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "En toi, j\u0027ai la victoire,",
+        "La paix, la liberté;",
+        "À toi je rendrai gloire",
+        "Durant l\u0027éternité;",
+        "Si du bonheur qui passe",
+        "La source doit tarir,",
+        "C\u0027est assez de ta grâce",
+        "Pour vivre et pour mourir"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "103",
+  "title": "O God, Our Help",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O God, our help in ages past,",
+        "Our hope for years to come,",
+        "Our shelter from the stormy blast,",
+        "And our eternal home!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Under the shadow of Thy throne,",
+        "Still may we dwell secure;",
+        "Sufficient is thine arm alone,",
+        "And our defense is sure."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Before the hills in order stood,",
+        "Or earth received her frame,",
+        "From everlasting, Thou art God,",
+        "To endless years the same."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "A thousand ages, in Thy sight,",
+        "Are like an evening gone;",
+        "Short as the watch that ends the night,",
+        "Before the rising sun."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "O God, our help in ages past,",
+        "Our hope for years to come;",
+        "Be Thou our guide while life shall last,",
+        "And our eternal home!"
+      ]
+    }
+  ]
+}

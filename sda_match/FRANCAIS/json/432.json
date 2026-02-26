@@ -1,0 +1,76 @@
+{
+  "number": "432",
+  "title": "On est bien à la maison",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "On est bien à la maison,",
+        "Quand règne l\u0027amour.",
+        "La joie est dans chaque son,",
+        "Quand règne l\u0027amour.",
+        "C\u0027est la paix, la bonne humeur,",
+        "Le véritable bonheur,",
+        "Le temps passe avec douceur,",
+        "Quand règne l\u0027amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Au foyer, chaque jour,",
+        "Le temps passe avec douceur,",
+        "Quand règne l\u0027amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Vers Dieu s\u0027élève un doux chant,",
+        "Quand règne l\u0027amour.",
+        "Point de mot rude et méchant,",
+        "Quand règne l\u0027amour.",
+        "Partout sur notre chemin",
+        "Fleurissent rose et jasmin :",
+        "La terre est un beau jardin,",
+        "Quand règne l\u0027amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Le ciel sourit, bienveillant,",
+        "Quand règne l\u0027amour.",
+        "Chacun se montre accueillant,",
+        "Quand règne l\u0027amour.",
+        "Plus gaîment chante l\u0027oiseau,",
+        "Et murmure le ruisseau,",
+        "L\u0027azur du ciel est plus beau,",
+        "Quand règne l\u0027amour."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, tout entier prends-moi,",
+        "Pour que chaque jour",
+        "Notre foyer soit par toi",
+        "Gardé dans l\u0027amour.",
+        "Tu me mettras à l\u0027abri",
+        "De tout mal, de tout souci.",
+        "Par toi je serai béni,",
+        "Jésus, Roi d\u0027amour."
+      ]
+    }
+  ]
+}

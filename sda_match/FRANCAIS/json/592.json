@@ -1,0 +1,66 @@
+{
+  "number": "592",
+  "title": "Connais-tu cette cité",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Connais-tu cette cité,",
+        "La cité céleste?",
+        "Dans ses murs tout est clarté,",
+        "Plus d\u0027ombre funeste.",
+        "Pèlerins et voyageurs,",
+        "Ici-bas dans les douleurs,",
+        "Toujours ce trésor nous reste,",
+        "La cité céleste."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Connais-tu cette cité,",
+        "La cité bénie?",
+        "Où tout est félicité,",
+        "Sublime harmonie.",
+        "L\u0027agneau seul est son soleil,",
+        "et son éclat sans pareil",
+        "Illumine et vivifie",
+        "La cité bénie."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "D\u0027or, de perles et d\u0027azur",
+        "Est notre patrie.",
+        "Connais-tu le fleuve pur,",
+        "L\u0027arbre de vie?",
+        "Plus de fardeaux à jamais,",
+        "Pour les élus tout est paix.",
+        "De Dieu la cité chérie,",
+        "C\u0027est notre patrie."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Salem, repos si doux,",
+        "Mon coeur te désire!",
+        "Après son chef, son époux,",
+        "L\u0027Église soupire!",
+        "Être à toujours devant toi,",
+        "Mon Seigneur, mon divin Roi,",
+        "Pour te chanter et te dire :",
+        "Mon coeur te désire."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "194",
+  "title": "Au sortir de ton sanctuaire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Au sortir de ton sanctuaire,",
+        "Dans la louange et la prière,",
+        "Nos coeurs s\u0027élèvent jusqu\u0027à toi,",
+        "Pour te bénir, ô notre Roi! (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous voudrions rester encore,",
+        "Sur les hauteurs où l\u0027on adore,",
+        "Bien loin du mal et de l\u0027erreur,",
+        "Bien loin d\u0027un monde séducteur. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sur la terre il faut redescendre,",
+        "Avec courage il faut reprendre,",
+        "Humblement soumis à tes lois,",
+        "Et notre tâche et notre croix. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Affermis donc notre courage,",
+        "Et, jusqu\u0027au terme du voyage,",
+        "Seigneur, dirige tous nos pas;",
+        "Assiste-nous dans nos combats. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt nous quitterons la terre :",
+        "Alors, dans le vrai sanctuaire,",
+        "Sans que rien trouble notre paix,",
+        "Nous dirons ta gloire à jamais. (bis)"
+      ]
+    }
+  ]
+}

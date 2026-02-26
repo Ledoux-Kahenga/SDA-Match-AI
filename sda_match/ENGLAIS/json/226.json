@@ -1,0 +1,61 @@
+{
+  "number": "226",
+  "title": "Lift Up Your Heads",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lift up your heads, ye mighty gates!",
+        "Behold the King of glory waits;",
+        "The King of kings is drawing near,",
+        "The Savior of the world is here."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "The Lord is just, a helper tried;",
+        "Mercy is ever at His side;",
+        "His kingly crowns is holiness,",
+        "His scepter, pity in distress."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O blest the land, the city blest,",
+        "Where Christ the Ruler is confessed!",
+        "O happy hearts and happy homes",
+        "To whom this King in triumph comes!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Fling wide the portals of your heart;",
+        "Make it a temple, set apart",
+        "From earthly use for heaven\u0027s employ,",
+        "Adorned with prayer, and love, and joy."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Redeemer, come; I open wide",
+        "My heart to Thee; here, Lord, abide.",
+        "Let me Thy inner presence feel,",
+        "Thy grace and love in me reveal."
+      ]
+    }
+  ]
+}

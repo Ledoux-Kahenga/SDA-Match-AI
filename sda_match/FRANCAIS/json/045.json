@@ -1,0 +1,71 @@
+{
+  "number": "045",
+  "title": "Oh! qu\u0027il m\u0027est doux...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! qu\u0027il m\u0027est doux de savoir que Dieu m\u0027aime,",
+        "Qu\u0027il a donné son Fils pour me sauver,",
+        "Que par Jésus, ô charité suprême!",
+        "Il me pardonne et veut toujours m\u0027aimer!",
+        "Que par Jésus, ô charité suprême!",
+        "Il me pardonne et veut toujours m\u0027aimer!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! qu\u0027il m\u0027est doux de savoir que mon Père",
+        "De son amour m\u0027accompagne en tous lieux,",
+        "Qu\u0027il me bénit chaque jour sur la terre,",
+        "Qu\u0027il va bientôt me recevoir aux cieux!",
+        "Qu\u0027il me bénit chaque jour sur la terre,",
+        "Qu\u0027il va bientôt me recevoir aux cieux!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! qu\u0027il m\u0027est doux de penser à ta grâce,",
+        "Seigneur Jésus, mon Rédempteur, mon Roi,",
+        "Quand l\u0027ennemi m\u0027accuse et me menace,",
+        "Quand mes péchés s\u0027élèvent contre moi!",
+        "Quand l\u0027ennemi m\u0027accuse et me menace,",
+        "Quand mes péchés s\u0027élèvent contre moi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Quel doux repos et quelle paix profonde",
+        "Je trouve en toi, mon bien-aimé Sauveur,",
+        "Quand sur toi seul tout mon espoir se fonde,",
+        "Quand sur toi seul se repose mon coeur!",
+        "Quand sur toi seul tout mon espoir se fonde,",
+        "Quand sur toi seul se repose mon coeur!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Aussi je veux, tous les jours de ma vie,",
+        "Puissant ami, te suivre par la foi;",
+        "Mon seul désir et ma plus chère envie,",
+        "C\u0027est de t\u0027aimer et de vivre pour toi.",
+        "Mon seul désir et ma plus chère envie,",
+        "C\u0027est de t\u0027aimer et de vivre pour toi."
+      ]
+    }
+  ]
+}

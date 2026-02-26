@@ -1,0 +1,66 @@
+{
+  "number": "379",
+  "title": "Ô jour béni!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô jour béni, jour de victoire",
+        "Que je ne saurais oublier;",
+        "J\u0027ai vu, j\u0027ai vu le Roi de gloire",
+        "Apparaissant sur mon sentier!",
+        "Sa beauté, sa gloire infinie,",
+        "De tous les côtés m\u0027entourait;",
+        "Son regard, qui porte la vie,",
+        "Sur ma pauvre âme s\u0027abaissait."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Son manteau couvrait ma misère,",
+        "Ses bras me serraient sur son coeur;",
+        "Il me portait dans sa lumière,",
+        "Loin du péché, de la douleur.",
+        "De sa main essuyant mes larmes,",
+        "Il me parlait de son amour.",
+        "« Viens, mon enfant, sois sans alarmes :",
+        "Je te prends à moi sans retour. »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il a saisi mes mains tremblantes;",
+        "J\u0027ai dit amen à ce contrat!",
+        "Il étend ses mains bénissantes,",
+        "C\u0027est en effet lui qui combat.",
+        "Il dit à mon âme ravie :",
+        "« Ne t\u0027occupe plus que de moi,",
+        "Et je dirigerai ta vie",
+        "Et je m\u0027occuperai de toi. »"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "En avant donc, avec courage,",
+        "Avec espoir, avec bonheur;",
+        "Je me consacre sans partage",
+        "À mon Dieu, mon Roi, mon Sauveur.",
+        "Et, les yeux fermés, je m\u0027avance,",
+        "Tranquille, sur le droit chemin.",
+        "J\u0027entonne un chant de délivrance;",
+        "Il peut tout, car je ne suis rien!"
+      ]
+    }
+  ]
+}

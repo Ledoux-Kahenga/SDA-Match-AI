@@ -1,0 +1,66 @@
+{
+  "number": "407",
+  "title": "Pèlerin sur cette terre",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pèlerin sur cette terre,",
+        "Je m\u0027avance vers le ciel,",
+        "Vers le pays de lumière,",
+        "Séjour éternel!",
+        "Ici d\u0027ennemis sans nombre",
+        "Je me vois environné,",
+        "Ma route souvent est sombre,",
+        "Mais je suis aimé."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Aimé du plus tendre Père",
+        "Qui m\u0027a conduit en chemin,",
+        "Et dirigé ma carrière",
+        "Par sa sûre main.",
+        "Pendant l\u0027épreuve et l\u0027orage,",
+        "Dans l\u0027angoisse et la douleur,",
+        "Sa voix me dit : «Prends courage,",
+        "Je suis ton Sauveur!»."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Travailler pour un tel Maître,",
+        "Le servir en l\u0027attendant,",
+        "Apprendre à le mieux connaître",
+        "En le contemplant!",
+        "Quel bonheur incomparable,",
+        "Et qu\u0027il est heureux mon sort!",
+        "Oui, mon Sauveur adorable",
+        "Me conduit au port!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le port, c\u0027est le doux rivage",
+        "Où cesseront tous nos pleurs,",
+        "Où de Jésus-Christ l\u0027image",
+        "Ravira nos coeurs.",
+        "Qu\u0027importe donc la souffrance,",
+        "Jésus vient!  Levons les yeux!",
+        "Bien près est la délivrance.",
+        "Ils s\u0027ouvrent les cieux."
+      ]
+    }
+  ]
+}

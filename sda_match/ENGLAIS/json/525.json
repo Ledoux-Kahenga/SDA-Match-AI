@@ -1,0 +1,49 @@
+{
+  "number": "525",
+  "title": "Hiding in Thee",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O safe to the Rock that is higher than I,",
+        "My soul in its conflicts and sorrows would fly;",
+        "So sinful, so weary, Thine, Thine, would I be;",
+        "Thou blest \"Rock of Ages,\" I\u0027m hiding in Thee."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Hiding in Thee, hiding in Thee,",
+        "Thou blest \"Rock of Ages,\"",
+        "I\u0027m hiding in Thee."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In the calm of the noontide, in sorrow\u0027s lone hour,",
+        "In times when temptation casts over me its power;",
+        "In the tempests of life, on its wide, heaving sea,",
+        "Thou blest \"Rock of Ages,\" I\u0027m hiding in Thee."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "How oft in the conflict, when pressed by the foe,",
+        "I have fled to my Refuge and breathed out my woe;",
+        "How often, when trials like sea billows roll,",
+        "Have I hidden in Thee, O Thou Rock of my soul."
+      ]
+    }
+  ]
+}

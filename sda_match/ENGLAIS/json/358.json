@@ -1,0 +1,50 @@
+{
+  "number": "358",
+  "title": "Far and Near the Fields Are Teeming",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Far and near the fields are teeming",
+        "With the sheaves of ripened grain;",
+        "Far and near their gold is gleaming",
+        "O\u0027er the sunny slope and plain."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Lord of harvest, send forth reapers!",
+        "Hear us Lord, to Thee we cry;",
+        "Send them now the sheaves to gather,",
+        "Ere the harvest-time pass by."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Send them forth with morn\u0027s first beaming,",
+        "Send them in the noon-tides\u0027s glare;",
+        "When the sun\u0027s last rays are streaming,",
+        "Bid them gather everywhere."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O thou, whom thy Lord is sending,",
+        "Gather now the sheaves of gold;",
+        "Heavenward then at evening wending",
+        "Thou shalt come with joy untold."
+      ]
+    }
+  ]
+}

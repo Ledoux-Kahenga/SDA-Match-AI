@@ -1,0 +1,45 @@
+{
+  "number": "593",
+  "title": "In Times Like These",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "In times like these you need a Savior,",
+        "In times like these you need an anchor;",
+        "Be very sure, be very sure Your anchor holds and grips the Solid rock!",
+        "This Rock is Jesus, Yes, He\u0027s the One;",
+        "This Rock is Jesus, The only One!",
+        "Be very sure, be very sure Your anchor holds and grips the Solid rock!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "In times like these you need the Bible,",
+        "In times like these O be not idle;",
+        "Be very sure, be very sure Your anchor holds and grips the Solid rock!",
+        "This Rock is Jesus, Yes, He\u0027s the One;",
+        "This Rock is Jesus, The only One!",
+        "Be very sure, be very sure Your anchor holds and grips the Solid rock!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "In times like these I have a Savior,",
+        "In times like these I have an anchor",
+        "I\u0027m very sure, I\u0027m very sure My anchor holds and grips the Solid rock!",
+        "This Rock is Jesus, Yes, He\u0027s the One;",
+        "This Rock is Jesus, The only One!",
+        "I\u0027m very sure, I\u0027m very sure My anchor holds and grips the Solid rock!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "605",
+  "title": "My Soul, Be on Thy Guard",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My soul, be on thy guard!",
+        "Ten thousand foes arise;",
+        "The hosts of sin are pressing hard",
+        "To draw thee from the skies."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O watch, and fight, and pray!",
+        "The battle ne\u0027er give o\u0027er;",
+        "Renew it boldly every day,",
+        "And help divine implore."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ne\u0027er think the victory won,",
+        "Nor lay thine armor down;",
+        "Thy arduous task will not be done",
+        "Till thou obtain the crown."
+      ]
+    }
+  ]
+}

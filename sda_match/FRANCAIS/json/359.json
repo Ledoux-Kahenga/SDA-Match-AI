@@ -1,0 +1,61 @@
+{
+  "number": "359",
+  "title": "J\u0027ai soif de ta présence",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai soif de ta présence",
+        "Divin chef de ma foi;",
+        "Dans ma faiblesse immense",
+        "Que ferais-je sans toi?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Chaque jour, à chaque heure,",
+        "Oh! j\u0027ai besoin de toi!",
+        "Viens, Jésus et demeure",
+        "Auprès de moi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Des ennemis, dans l\u0027ombre,",
+        "Rodent autour de moi;",
+        "Accablé par le nombre,",
+        "Que ferais-je sans toi?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Pendant les jours d\u0027orage,",
+        "D\u0027obscurité, d\u0027effroi,",
+        "Quand faiblit mon courage,",
+        "Que ferais-je sans toi?"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Ô Jésus! ta présence",
+        "C\u0027est la vie et la paix;",
+        "La paix dans la souffrance,",
+        "Et la vie à jamais."
+      ]
+    }
+  ]
+}

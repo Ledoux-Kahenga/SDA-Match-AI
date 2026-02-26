@@ -1,0 +1,48 @@
+{
+  "number": "530",
+  "title": "It Is Well With My Soul",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "When peace, like a river, attendeth my way,",
+        "When sorrows like sea billows roll;",
+        "Whatever my lot, Thou hast taught me to say,",
+        "It is well, it is well with my soul."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "It is well with my soul,",
+        "it is well, it is well with my soul."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My sin--oh, the joy of this glorious thought--",
+        "My sin, not in part but the whole,",
+        "Is nailed to the cross, and I bear it no more,",
+        "Praise the Lord, praise the Lord, O my soul!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "And, Lord, haste the day when my faith shall be sight,",
+        "The clouds be rolled back as a scroll;",
+        "The trump shall resound, and the Lord shall descend,",
+        "Even so, it is well with my soul."
+      ]
+    }
+  ]
+}

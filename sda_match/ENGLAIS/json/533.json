@@ -1,0 +1,61 @@
+{
+  "number": "533",
+  "title": "O for a Faith",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O, for a faith that will not shrink,",
+        "Though pressed by many a foe,",
+        "That will not tremble on the brink of poverty,",
+        "Of poverty or woe; Of poverty or woe;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "That will not murmur or complain",
+        "Beneath the chastening rod,",
+        "But in the hour of grief or pain, of grief or pain",
+        "Can lean upon its God; Can lean upon its God."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "A faith that shines more bright and clear",
+        "When tempests rage without;",
+        "That when in danger knows no fear, knows of no fear,",
+        "In darkness feels no doubt; In darkness feels no doubt."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "That bears unmoved the world\u0027s dread frown,",
+        "Nor heeds its scornful smile;",
+        "That sin\u0027s wild ocean cannot drown, no, cannot drown,",
+        "Nor its soft arts beguile; Nor its soft arts beguile."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, give me such a faith as this,",
+        "And then, whate\u0027er may come",
+        "I\u0027ll taste, e\u0027en here the hallowed bliss, the hallowed bliss",
+        "Of an eternal home; Of an eternal home."
+      ]
+    }
+  ]
+}

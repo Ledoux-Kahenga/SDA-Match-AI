@@ -1,0 +1,50 @@
+{
+  "number": "391",
+  "title": "Welcome, Welcome, Day of Rest",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Welcome, welcome, day of rest,",
+        "To the world in kindness given;",
+        "Welcome to this humble breast,",
+        "As the beaming light from heaven."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Day of calm and sweet repose,",
+        "Gently now thy moments run;",
+        "Balm to soothe our cares and woes,",
+        "Till our labor here is done."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Holy day that most we prize,",
+        "Day of solemn praise and prayer,",
+        "Day to make the simple wise,",
+        "O, how great thy blessings are!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Welcome, welcome, day of rest,",
+        "With thy influence all divine;",
+        "May thy hallowed hours be blessed",
+        "To this waiting heart of mine."
+      ]
+    }
+  ]
+}

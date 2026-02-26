@@ -1,0 +1,67 @@
+{
+  "number": "198",
+  "title": "And Can It Be?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "And can it be that I should gain",
+        "An interest in the Savior\u0027s blood!",
+        "Died he for me? Who caused His pain!",
+        "For me? who Him to death pursued?",
+        "Amazing love! How can it be",
+        "That Thou, my God, shouldst die for me?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Amazing love! How can it be",
+        "That Thou, my God, shouldst die for me?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "He left his Father\u0027s throne above",
+        "So free, so infinite His grace!;",
+        "Emptied Himself of all but love,",
+        "And bled for Adam\u0027s helpless race.",
+        "\u0027Tis mercy all, immense and free,",
+        "For O my God, it found out me!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Long my imprisoned sprit lay,",
+        "Fast bound in sin and nature\u0027s night;",
+        "Thine eye diffused a quickening ray;",
+        "I woke, the dungeon flamed with light;",
+        "My chains fell off, my heart was free,",
+        "I rose, went forth, and followed Thee."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "No condemnation now I dread;",
+        "Jesus, and all in Him, is mine;",
+        "Alive in Him, my living Head,",
+        "And clothed in righteousnes divine,",
+        "Bold I approach th\u0027 eternal throne,",
+        "And claim the crown, through Christ my own."
+      ]
+    }
+  ]
+}

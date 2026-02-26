@@ -1,0 +1,51 @@
+{
+  "number": "244",
+  "title": "My Song Shall Be of Jesus",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "My song shall be of Jesus;",
+        "His mercy crowns my days,",
+        "He fills my cup with blessings,",
+        "And tunes my heart to praise.",
+        "My song shall be of Jesus,",
+        "The precious Lamb of God,",
+        "Who gave Himself my ransom,",
+        "And bought me with His blood."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "My song shall be of Jesus",
+        "When, sitting at His feet,",
+        "I call to mind His goodness",
+        "In meditation sweet:",
+        "My song shall be of Jesus,",
+        "Whatever ill betide;",
+        "I\u0027ll sing the grace that saves me,",
+        "And keeps me at His side."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "My song shall be of Jesus",
+        "While pressing on my way",
+        "To reach the blissful kingdom",
+        "Of pure and perfect day:",
+        "And when my soul shall enter",
+        "That realm of splendor fair,",
+        "A song of praise to Jesus",
+        "I\u0027ll sing forever there."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "222",
+  "title": "Mort avec Christ",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mort avec Christ d\u0027une mort volontaire,",
+        "Je vis au ciel déjà sur cette terre;",
+        "En attendant son glorieux retour,",
+        "Je suis gardé par lui, de jour en jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jour après jour gardé par son amour,",
+        "Jour après jour à l\u0027abri de ton aile,",
+        "C\u0027est le repos et la vie éternelle...",
+        "Je t\u0027appartiens, ô Sauveur, pour toujours!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans mes combats pour le bien, pour le juste,",
+        "Flotte sur moi son étendard auguste,",
+        "Et son regard, qui me sourit des cieux,",
+        "Jour après jour me rend victorieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il n\u0027est douleurs que son coeur ne partage,",
+        "Il n\u0027est fardeaux dont il ne me soulage;",
+        "Il n\u0027est de pleurs qu\u0027il ne daigne tarir,",
+        "Il n\u0027est de maux qu\u0027il ne puisse guérir."
+      ]
+    }
+  ]
+}

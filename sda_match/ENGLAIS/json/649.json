@@ -1,0 +1,50 @@
+{
+  "number": "649",
+  "title": "Lord, While for All Mankind We Pray",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, while for all mankind we pray",
+        "Of every clime and coast,",
+        "O hear us for our native land,",
+        "The land we love the most!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "O guard our shores from every foe,",
+        "With peace our borders bless;",
+        "With prosperous times our cities crown,",
+        "Our fields with plenteousness!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Unite us in the sacred love",
+        "Of knowledge, truth, and Thee;",
+        "And let our hills and valleys shout",
+        "The songs of liberty."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Lord of the nations, thus to Thee",
+        "Our country we commend;",
+        "Be Thou her Refuge and her trust,",
+        "Her everlasting friend."
+      ]
+    }
+  ]
+}

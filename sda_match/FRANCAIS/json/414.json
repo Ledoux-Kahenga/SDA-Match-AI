@@ -1,0 +1,63 @@
+{
+  "number": "414",
+  "title": "Pour moi l\u0027aurore...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Pour moi l\u0027aurore",
+        "D\u0027un nouveau jour",
+        "Se lève encore",
+        "Dans ce séjour.",
+        "Sur ton enfant,",
+        "Dieu tout-puissant!",
+        "Dès le matin",
+        "Pose ta main;",
+        "Verse en mon âme",
+        "Ta douce paix :",
+        "Mon coeur réclame",
+        "Tous tes bienfaits."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je voudrais faire,",
+        "En ce bas lieu,",
+        "Tout pour te plaire,",
+        "Ô mon bon Dieu!",
+        "Mais le péché",
+        "Reste caché",
+        "Dans mon esprit",
+        "Et me séduit.",
+        "Vois ma faiblesse",
+        "Et me soutiens",
+        "Par ta tendresse;",
+        "Je t\u0027appartiens."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Fais-moi comprendre",
+        "Ta charité,",
+        "Et bien entendre",
+        "Ta vérité!",
+        "Loin du danger,",
+        "Divin berger!",
+        "Conduis mes pas,",
+        "Jusqu\u0027au trépas.",
+        "Que ta puissance",
+        "Soit chaque jour",
+        "Ma délivrance,",
+        "Ô Dieu d\u0027amour!"
+      ]
+    }
+  ]
+}

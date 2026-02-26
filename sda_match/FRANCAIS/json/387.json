@@ -1,0 +1,51 @@
+{
+  "number": "387",
+  "title": "Si je trouve grande ma croix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Si je trouve grande ma croix,",
+        "Bien plus grande encore est ta grâce,",
+        "Dans l\u0027orage j\u0027entends ta voix :",
+        "Rien ne peut me voiler ta face."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À l\u0027épreuve ta main mesure",
+        "Le secours qui seul me rassure.",
+        "Je te remets mon sort :",
+        "Ton amour est plus fort,",
+        "Est plus fort, plus fort que la mort."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si je passe par la douleur,",
+        "Si je bois à l\u0027amer calice,",
+        "C\u0027est peu de chose, ô mon Sauveur,",
+        "Auprès de ton cruel supplice."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si parfois mes pieds sont meurtris,",
+        "Sur l\u0027humble route où je chemine,",
+        "Combien plus, Seigneur, tu souffris",
+        "Sous ton diadème d\u0027épine!"
+      ]
+    }
+  ]
+}

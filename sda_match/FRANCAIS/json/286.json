@@ -1,0 +1,66 @@
+{
+  "number": "286",
+  "title": "Il est un nom si beau",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Il est un nom si beau, si doux",
+        "Qu\u0027on ne prononce qu\u0027à genoux,",
+        "un nom qui fait vibrer mon âme,",
+        "Un nom que l\u0027univers proclame :",
+        "C\u0027est Jésus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque j\u0027étais sans foi, ni loi,",
+        "Loin du bonheur qui n\u0027est qu\u0027en toi,",
+        "En proie au doute et solitaire,",
+        "Sur moi resplendit ta lumière,",
+        "Ô Jésus!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "En toi j\u0027ai vue la sainteté,",
+        "L\u0027amour et la félicité.",
+        "Penché sur ton oeuvre admirable,",
+        "J\u0027ai béni ton nom adorable,",
+        "Ô Jésus!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Tu m\u0027as donné ta douce paix",
+        "En me comblant de tes bienfaits;",
+        "Par toi j\u0027ai recouvré la joie,",
+        "J\u0027ai trouvé la céleste voie,",
+        "Ô Jésus!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Et depuis lors, ton nom si doux",
+        "J\u0027aime le redire à genoux,",
+        "Le cacher au fond de mon âme;",
+        "Car de toi seul je me réclame,",
+        "Ô Jésus!"
+      ]
+    }
+  ]
+}

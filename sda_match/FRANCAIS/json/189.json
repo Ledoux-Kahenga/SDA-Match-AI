@@ -1,0 +1,39 @@
+{
+  "number": "189",
+  "title": "Quand le ciel devient menaçant",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quand le ciel devient menaçant,",
+        "Parle, ô Christ, ô mon Roi!",
+        "La crainte cesse en t\u0027écoutant :",
+        "« Rassurez-vous, c\u0027est moi! »"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand les flots grondent en fureur,",
+        "Mon âme est sans effroi;",
+        "Ta voix encor dit à mon coeur :",
+        "« Rassurez-vous, c\u0027est moi! »"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand mon esquif paraît sombrer,",
+        "Soutiens, Jésus, ma foi,",
+        "Et dis au plus fort du danger :",
+        "« Rassurez-vous, c\u0027est moi! »"
+      ]
+    }
+  ]
+}

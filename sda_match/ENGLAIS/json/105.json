@@ -1,0 +1,42 @@
+{
+  "number": "105",
+  "title": "Sing to the Great Jehovah\u0027s Praise",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sing to the great Jehovah\u0027s praise!",
+        "All praise to Him belongs;",
+        "Who kindly lengthens out our days,",
+        "Inspires our choicest songs,",
+        "Inspires our choicest songs."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "His providence hath brought us through",
+        "Another various year;",
+        "We all, with vows and anthems new,",
+        "Before our God appear,",
+        "Before our God appear."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O God, Thy mercies past we own,",
+        "And Thy continued care;",
+        "To Thee presenting through Thy Son",
+        "What e\u0027er we have and are,",
+        "What e\u0027er we have and are."
+      ]
+    }
+  ]
+}

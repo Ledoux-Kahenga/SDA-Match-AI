@@ -1,0 +1,51 @@
+{
+  "number": "480",
+  "title": "Voici, je me tiens à la porte",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Voici, je me tiens à la porte de l\u0027âme,",
+        "Je frappe sans cesse avec divin espoir.",
+        "Si quelqu\u0027un m\u0027entend, s\u0027il m\u0027ouvre et me réclame,",
+        "Chez lui j\u0027entrerai, j\u0027y souperai ce soir."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Ouvre, ouvre-moi!",
+        "Si quelqu\u0027un m\u0027ouvre la porte,",
+        "Je soupe avec lui ce soir.",
+        "Si quelqu\u0027un m\u0027ouvre la porte,",
+        "Je soupe avec lui ce soir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je frappe au matin, quand toute la nature",
+        "Nous parle d\u0027un Père tendre et tout-puissant.",
+        "Je frappe à midi, quand la moisson est mûre,",
+        "Révélant l\u0027amour d\u0027un Dieu si prévoyant."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027ai frappé souvent, au jour de l\u0027allégresse,",
+        "J\u0027ai frappé de nuit, quand tu semblais si las;",
+        "Je voyais ta peine et toute ta détresse,",
+        "Je voulais t\u0027aider, mais tu ne m\u0027ouvris pas."
+      ]
+    }
+  ]
+}

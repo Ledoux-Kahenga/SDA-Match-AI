@@ -1,0 +1,81 @@
+{
+  "number": "392",
+  "title": "De Canaan, quand verrons-nous",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "De Canaan, quand verrons-nous",
+        "Le céleste rivage?",
+        "Vers le Jourdain, entendez-vous?",
+        "Christ nous appelle tous.",
+        "Près de lui, doux partage!",
+        "À l\u0027abri de l\u0027orage",
+        "Nous pourrons chanter à jamais,",
+        "Le cantique de paix."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Oh! quel parfait bonheur!",
+        "Quel bonheur! quel bonheur!",
+        "Oh! quel parfait bonheur",
+        "Après tant de labeur!",
+        "Pour toujours réunie,",
+        "L\u0027Église en sa patrie,",
+        "Entonnera; Alléluia!",
+        "Gloire à toi, Jéhovah!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Combien alors il sera beau",
+        "D\u0027écouter l\u0027harmonie",
+        "Du choeur sacré louant l\u0027Agneau",
+        "Dans un transport nouveau!",
+        "Quand notre voix unie",
+        "À cette symphonie,",
+        "Nous offrirons tous à la fois",
+        "Notre hymne au Roi des rois!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vêtus de blanc, les rachetés",
+        "De Christ, verront la gloire.",
+        "Par sa vertu ressuscités,",
+        "Ils diront ses bontés.",
+        "Célébrant sa victoire,",
+        "Son oeuvre expiatoire,",
+        "Autour de son trône avec eux,",
+        "Nous lui rendrons nos voeux."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Du grand jour de l\u0027éternité",
+        "Quand brillera l\u0027aurore,",
+        "Tous consommés dans l\u0027unité",
+        "Et dans la charité.",
+        "À Celui qu\u0027on adore",
+        "Nous redirons encore:",
+        "Digne est l\u0027Agneau de recevoir",
+        "Force, empire et pouvoir!"
+      ]
+    }
+  ]
+}

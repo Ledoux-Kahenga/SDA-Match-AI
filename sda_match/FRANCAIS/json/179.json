@@ -1,0 +1,50 @@
+{
+  "number": "179",
+  "title": "Ô chère école du sabbat",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô chère école du sabbat,",
+        "Ma joie et mon bonheur,",
+        "Tu me rends fort dans le combat,",
+        "Bouillant pour le Seigneur."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Parle-moi, Seigneur Jésus,",
+        "Viens raffermir ma foi.",
+        "À ton école près de toi,",
+        "Je ne chancelle plus."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jour après jour, par tes leçons",
+        "Viens enrichir mon coeur,",
+        "Et montre-moi les horizons",
+        "De gloire et de splendeur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que par toi le Livre de Dieu",
+        "Dévoile ses secrets,",
+        "Ô ma chère école, en tout lieu",
+        "Tu répands tes bienfaits."
+      ]
+    }
+  ]
+}

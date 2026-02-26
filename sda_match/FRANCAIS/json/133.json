@@ -1,0 +1,51 @@
+{
+  "number": "133",
+  "title": "C\u0027est dans ta Parole",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est dans ta Parole de vie,",
+        "Seigneur, que brille ton amour.",
+        "Oh ! fais que mon âme ravie",
+        "Y trouve son pain chaque jour!",
+        "Tu m\u0027es fait don de ton saint Livre,",
+        "Enseigne-moi, Seigneur Jésus,",
+        "Àsuivre tes traces. à vivre",
+        "Comme toi-même tu vécus."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, privé de ta Parole",
+        "Pour me diriger vers les cieux,",
+        "Je suis errant et sans boussole,",
+        "Et je me perds en ces bas lieux.",
+        "Que toujours elle soit le guide",
+        "De mon humble vie ici-bas;",
+        "Que du monde le flot rapide",
+        "Loin de toi ne m\u0027entraîne pas!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Quand sur mes pas gronde l\u0027orage,",
+        "Jésus dit : « Paix » à l\u0027ouragan.",
+        "Et sa Parole m\u0027encourage",
+        "Comme un phare sur l\u0027océan.",
+        "Déjà de l\u0027éternel rivage,",
+        "Par la foi, je vois l\u0027heureux port.",
+        "Guidé par toi vers cette plage,",
+        "Jésus, je ne crains point la mort."
+      ]
+    }
+  ]
+}

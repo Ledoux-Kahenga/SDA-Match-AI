@@ -1,0 +1,64 @@
+{
+  "number": "375",
+  "title": "Maître, entends-tu la tempête?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Maître, entends-tu la tempête",
+        "Et ses terribles accents?",
+        "Parle, Seigneur, et l\u0027arrête;",
+        "Sauve, sauve tes enfants!",
+        "Mais aucun bruit ne l\u0027éveille;",
+        "Il dort et nous périssons.",
+        "À nos cris prête l\u0027oreille,",
+        "Sauve-nous, nous t\u0027en prions!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Il parle aux flots en démence :",
+        "Paix vous soit!",
+        "La mer, les vents font silence;",
+        "Paix vous soit! (bis)",
+        "Il est notre délivrance;",
+        "Paix vous soit!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Maître, mon coeur qui chancelle",
+        "Traverse les grandes eaux,",
+        "Et l\u0027orage à ma nacelle",
+        "Livre de rudes assauts.",
+        "Oh! qui verra ma détresse?",
+        "D\u0027où me viendra le secours?",
+        "À toi, Seigneur, je m\u0027adresse,",
+        "C\u0027est à toi que j\u0027ai recours."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Maître, l\u0027onde est apaisée,",
+        "Le doute a quitté mon coeur,",
+        "Et mon âme consolée",
+        "A retrouvé son Sauveur.",
+        "Oh! prends en ta main ma vie,",
+        "Jusques au jour de ma mort.",
+        "En toi seul je me confie;",
+        "Tu me conduiras au port."
+      ]
+    }
+  ]
+}

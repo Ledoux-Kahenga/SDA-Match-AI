@@ -1,0 +1,50 @@
+{
+  "number": "036",
+  "title": "O Thou in Whose Presence",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Thou in whose presence my soul takes delight,",
+        "On whom in affliction I call,",
+        "My comfort by day and my song in the night,",
+        "My hope, my salvation, my all!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "His voice, as the sound of the dulcimer sweet,",
+        "Is heard through the shadows of death;",
+        "The cedars of Lebanon bow at His feet,",
+        "The air is perfumed with His breath."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "His lips, as a fountain of righteousness flow,",
+        "To water the gardens of grace;",
+        "From which their salvation the Gentiles shall know,",
+        "And bask in the smiles of His face."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "He looks, and ten thousands of angels rejoice,",
+        "And myriads wait for His word;",
+        "He speaks, and eternity, filled with His voice,",
+        "Re-echoes the praise of the Lord."
+      ]
+    }
+  ]
+}

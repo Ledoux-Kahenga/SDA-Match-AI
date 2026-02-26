@@ -1,0 +1,39 @@
+{
+  "number": "293",
+  "title": "Ô mon Sauveur!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ô mon Sauveur, ô source intarissable",
+        "De tout vrai bien, de douceur, de bonté!",
+        "Tu réunis dans ton Être adorable",
+        "Tous les trésors de la Divinité."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur Jésus, sois à jamais ma gloire;",
+        "Sois mon amour, ma joie et ma douceur;",
+        "Sois mon rempart, ma force, ma victoire,",
+        "Ma paix, mon bien, ma vie et mon bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sois à jamais toute mon espérance,",
+        "Sois mon secours, mon guide, mon Sauveur;",
+        "Sois mon trésor, ma fin, ma récompense,",
+        "Mon seul partage et le tout de mon coeur."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "number": "185",
+  "title": "Jesus Is All the World to Me",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus is all the world to me,",
+        "My life, my joy, my all;",
+        "He is my strength from day to day,",
+        "Without him I would fall.",
+        "When I am sad, to Him I go,",
+        "No other one can cheer me so;",
+        "When I am sad, He makes me glad,",
+        "He\u0027s my friend."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus is all the world to me,",
+        "My friend in trials sore;",
+        "I go to Him for blessings, and",
+        "He gives them o\u0027er and o\u0027er.",
+        "He sends the sunshine and the rain,",
+        "He sends the harvest\u0027s golden grain;",
+        "Sunshine and rain, harvest of grain,",
+        "He\u0027s my friend."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus is all the world to me,",
+        "And true to Him I\u0027ll be;",
+        "O how could I this friend deny,",
+        "When He\u0027s so true to me?",
+        "Following Him I know I\u0027m right,",
+        "He watches o\u0027er me day and night;",
+        "Following Him by day and night,",
+        "He\u0027s my friend."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Jesus is all the world to me,",
+        "I want no better friend;",
+        "I trust Him now, I\u0027ll trust Him when",
+        "Life\u0027s fleeting days shall end.",
+        "Beautiful life with such a friend,",
+        "Beautiful life that has no end;",
+        "Eternal life, eternal joy,",
+        "He\u0027s my friend."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "number": "192",
+  "title": "Seigneur, ce que je réclame",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, ce que je réclame,",
+        "C\u0027est ce riche don d\u0027amour.",
+        "Que cette céleste flamme",
+        "En moi brûle nuit et jour!",
+        "Cet amour si fort, si tendre,",
+        "Amour qui supporte tout,",
+        "Qui ne veut pas se défendre,",
+        "Prêt à souffrir jusqu\u0027au bout."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour les autres, il s\u0027oublie",
+        "Il ne veut être envieux,",
+        "Tout éloge l\u0027humilie,",
+        "Jamais il n\u0027est orgueilleux.",
+        "Cet amour peut vaincre et fondre",
+        "Les coeurs méchants, durs, glacés;",
+        "Ils ne peuvent rien répondre,",
+        "L\u0027amour les a terrassés."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Devant la vaste souffrance",
+        "Qui s\u0027étend de jour en jour,",
+        "Il faut un remède immense,",
+        "Il faut un immense amour.",
+        "Que jusqu\u0027à la mort, fidèle,",
+        "Priant, luttant en tout lieu,",
+        "Ma vie entière révèle",
+        "L\u0027amour sublime de Dieu."
+      ]
+    }
+  ]
+}

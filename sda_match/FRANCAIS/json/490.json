@@ -1,0 +1,61 @@
+{
+  "number": "490",
+  "title": "Entendez-vous l\u0027appel du Maître?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entendez-vous l\u0027appel du Maître?",
+        "Il dit : Jeune homme, lève-toi!",
+        "Nous voici tous :  nous voulons être",
+        "Dociles à ta sainte loi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "À toi, Jésus, notre jeunesse!",
+        "À toi, l\u0027ardeur de notre amour!",
+        "À toi, malgré notre faiblesse!",
+        "À toi, jusques au dernier jour!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Nous avons soif de ta lumière,",
+        "Soif d\u0027amour et de  sainteté,",
+        "Et nous voulons, sous ta bannière",
+        "Combattre, sans timidité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! Tends-nous donc ta main  puissante",
+        "Pour nous conduire pas à pas,",
+        "Et quand soufflera la tourmente",
+        "Protèges-nous entre tes bras!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Rends-nous vaillants comme nos pères,",
+        "Animés de la même foi,",
+        "Vivant comme eux, chrétiens austères,",
+        "Et s\u0027il le faut, mourant pour toi!"
+      ]
+    }
+  ]
+}

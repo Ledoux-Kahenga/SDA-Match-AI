@@ -1,0 +1,51 @@
+{
+  "number": "315",
+  "title": "Sauveur toujours fidèle...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sauveur toujours fidèle,",
+        "Ami divin,",
+        "Que ta main fraternelle",
+        "Tienne ma main.",
+        "Prends-moi sous ton égide,",
+        "Conduis mes pas,",
+        "Que ton Esprit me guide",
+        "Jusqu\u0027au trépas."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans les jours d\u0027allégresse",
+        "Ou de douleur,",
+        "Seigneur, dans ta tendresse",
+        "Garde mon coeur.",
+        "Ta divine clémence,",
+        "Jour après jour,",
+        "Me donne l\u0027assurance",
+        "De ton amour."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Si quelque noir nuage",
+        "Voile à mon coeur",
+        "Ton adorable image,",
+        "O mon Sauveur,",
+        "Ma prière fervente",
+        "Monte vers toi,",
+        "Et ta voix consolante",
+        "Me dit : « C\u0027est moi! »"
+      ]
+    }
+  ]
+}

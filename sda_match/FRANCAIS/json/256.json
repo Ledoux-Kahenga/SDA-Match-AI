@@ -1,0 +1,66 @@
+{
+  "number": "256",
+  "title": "Toi dont lâme est tourmentée",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Toi dont lâme est tourmentée",
+        "Aux approches de la mort,",
+        "Toi dont la nef ballottée",
+        "Ne sait où trouver le port.",
+        "Regarde, à travers tes larmes,",
+        "Ce phare, qui tant de fois",
+        "A brillé dans tes alarmes :",
+        "Cest la croix! Cest la croix!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ô toi quassaille le doute,",
+        "Toi que le monde a séduit,",
+        "Toi qui marches sur la route",
+        "Dans la nuit et vers la nuit,",
+        "Même en doutant, prie, adore",
+        "Celui qui meurt sur le bois;",
+        "Regarde, oh! regarde encore",
+        "Vers la croix! Vers la croix!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Sur la croix où Christ expire,",
+        "La mort succombe avec lui :",
+        "Cen est fait de son empire,",
+        "Le jour de la vie a lui!",
+        "Péchés, doutes et souffrance",
+        "Demeurent cloués au bois :",
+        "Ô sublime délivrance",
+        "De la croix! De la croix!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Au pied de ta croix bénie,",
+        "Signe auguste et méprisé",
+        "De triomphe et dagonie,",
+        "Japporte mon coeur brisé.",
+        "Ô Jésus, sois ma lumière!",
+        "Je veux vivre sous tes lois",
+        "Et mourir sous la bannière",
+        "De la croix! De la croix!"
+      ]
+    }
+  ]
+}

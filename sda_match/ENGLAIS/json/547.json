@@ -1,0 +1,50 @@
+{
+  "number": "547",
+  "title": "Be Thou My Vision",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Be Thou my Vision, O Lord of my heart;",
+        "Naught be all else to me, Save that Thou art",
+        "Thou my best Thought, By day or by night,",
+        "Waking or sleeping, Thy presence my light."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Be Thou my Wisdom, And Thou my true Word;",
+        "I ever with Thee Thou with me, Lord;",
+        "Thou my great Father, I Thy true son;",
+        "Thou in me dwelling, and I with Thee one."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Riches I heed not, Nor man\u0027s empty praise,",
+        "Thou mine Inheritance, Now and always:",
+        "Thou and Thou only, First in my heart,",
+        "High King of Heaven, My Treasure Thou art."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "High King of Heaven, When victory won,",
+        "May I reach Heaven\u0027s joys, O bright Heaven\u0027s Sun!",
+        "Heart of my own heart, Whatever befall,",
+        "Still be my Vision, O Ruler of all."
+      ]
+    }
+  ]
+}

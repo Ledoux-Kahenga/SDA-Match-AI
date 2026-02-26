@@ -1,0 +1,81 @@
+{
+  "number": "181",
+  "title": "Repose ton âme",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Repose ton âme",
+        "Dans la sainteté,",
+        "De ton Dieu proclame",
+        "La fidélité;",
+        "La sainte Parole",
+        "Dont il te nourrit,",
+        "Condamne et console,",
+        "Blesse mais guérit."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Repose ton âme",
+        "Dans la sainteté",
+        "Ne crains ni le blâme,",
+        "Ni l\u0027adversité;",
+        "Tout près de ton guide,",
+        "La main dans la main,",
+        "Le désert aride",
+        "Fleurira soudain."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Repose ton âme",
+        "Dans la sainteté,",
+        "L\u0027Esprit-saint réclame",
+        "Ton activité;",
+        "Jésus, par sa grâce",
+        "Demeurant en toi,",
+        "Choisira ta place",
+        "Pour l\u0027oeuvre du Roi."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Repose ton âme",
+        "Dans la sainteté,",
+        "Entretiens la flamme",
+        "De la charité.",
+        "En suivant le Maître",
+        "Doux, humble de coeur,",
+        "Tu feras connaître,",
+        "La grâce au pécheur."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Repose ton âme",
+        "Dans la sainteté,",
+        "Quand la foule acclame",
+        "La mondanité;",
+        "Pense à la couronne",
+        "Promise au vainqueur.",
+        "Va, le ciel l\u0027ordonne,",
+        "Servir ton Sauveur!"
+      ]
+    }
+  ]
+}

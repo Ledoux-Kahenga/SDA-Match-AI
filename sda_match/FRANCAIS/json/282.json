@@ -1,0 +1,49 @@
+{
+  "number": "282",
+  "title": "Roc séculaire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Roc séculaire,",
+        "Frappé pour moi",
+        "Sur le Calvaire,",
+        "Je viens à toi.",
+        "Tu sais mes chutes,",
+        "Ô mon Sauveur!",
+        "Tu vois mes luttes",
+        "Et ma douleur.",
+        "Choeur",
+        "Roc séculaire,",
+        "Frappé pour moi",
+        "Sur le Calvaire,",
+        "Je viens à toi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! purifie,",
+        "Lave, Seigneur,",
+        "Et sanctifie",
+        "Mon pauvre coeur,",
+        "Ma main tremblante",
+        "Ne toffre rien;",
+        "Ta croix sanglante",
+        "Est mon seul bien.",
+        "Dans la détresse",
+        "Sois mon berger,",
+        "Ma forteresse",
+        "Dans le danger,",
+        "Et qu\u0027à toute heure,",
+        "Que chaque jour,",
+        "Mon coeur demeure",
+        "En ton amour."
+      ]
+    }
+  ]
+}

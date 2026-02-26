@@ -1,0 +1,65 @@
+{
+  "number": "541",
+  "title": "Volontaires, au combat!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Volontaires, au combat!",
+        "Debout pour Jésus!",
+        "Fidèles à notre mandat,",
+        "Partons, n\u0027hésitons plus!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Volontaires, volontaires,",
+        "Luttons pour Jésus.",
+        "Volontaires, volontaires,",
+        "Oh! Ne tardons plus.",
+        "Qu\u0027une sainte ardeur anime",
+        "Tous nos jeunes coeurs,",
+        "Qu\u0027en Jésus, sainte Victime,",
+        "Nous soyons vainqueurs!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "À l\u0027oeuvre pour le Seigneur,",
+        "Tandis qu\u0027il est jour.",
+        "Parlons de Jésus au pécheur,",
+        "De son immense amour."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus nous appelle tous",
+        "À vaincre pour lui,",
+        "À vaincre en luttant à genoux,",
+        "Il sera notre appui."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "À l\u0027oeuvre jusqu\u0027au matin",
+        "Du jour éternel.",
+        "Bientôt, bientôt viendra la fin",
+        "Et nous serons au ciel."
+      ]
+    }
+  ]
+}

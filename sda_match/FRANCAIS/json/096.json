@@ -1,0 +1,50 @@
+{
+  "number": "096",
+  "title": "Je suis scellé pour la gloire",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Je suis scellé pour la gloire,",
+        "J\u0027avance vers mon pays;",
+        "Écoutez-tous mon histoire",
+        "Et l\u0027amour de Jésus-Christ:"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jésus, mon ami suprême,",
+        "Sur moi veille, il l\u0027a promis;",
+        "J\u0027aime Jésus, Jésus m\u0027aime",
+        "Comme un berger sa brebis."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "J\u0027étais mort dans ma misère,",
+        "Sans Dieu, sans espoir, sans foi;",
+        "Un jour j\u0027appris, ô mystère,",
+        "Que Jésus est mort pour moi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Son amour, que rien n\u0027arrête,",
+        "Brisa mon coeur endurci;",
+        "Maintenant ce coeur souhaite",
+        "D\u0027en guider d\u0027autres vers Lui."
+      ]
+    }
+  ]
+}

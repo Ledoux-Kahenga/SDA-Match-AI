@@ -1,0 +1,54 @@
+{
+  "number": "649",
+  "title": "Suivons...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Suivons, oh! suivons du Maître la trace,",
+        "Aimons dun amour divinement pur;",
+        "Gagnons, oui, gagnons, pendant que Dieu passe",
+        "Toute âme à Jésus, lAmi tendre et sûr!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Seigneur je taime,",
+        "Oui, jentends, oui jentends ta voix,",
+        "Appel suprême",
+        "Qui vient de la croix.",
+        "Oh! prends ma vie,",
+        "Me voici, me voici mon Roi,",
+        "Ma seule envie,",
+        "Cest de vivre en toi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Prions, oh! prions.  Le Sauveur demande",
+        "Des intercesseurs luttant avec Dieu;",
+        "Croyons, oui, croyons, cest lui qui commande,",
+        "Il répond aux cris des siens en tout lieu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Montons, oh! montons sur laile puissante",
+        "De la foi sainte, gage du salut;",
+        "Sauveur, doux Sauveur, que notre voix chante",
+        "Tes mille bienfaits, toi notre seul but!"
+      ]
+    }
+  ]
+}

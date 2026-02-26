@@ -1,0 +1,39 @@
+{
+  "number": "450",
+  "title": "Beautiful Zion",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Beautiful Zion, built above,",
+        "Beautiful city that I love,",
+        "Beautiful gates of pearly white,",
+        "Beautiful temple, God its light."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Beautiful trees forever there,",
+        "Beautiful fruit they always bear,",
+        "Beautiful rivers gliding by,",
+        "Beautiful fountains never dry."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Beautiful crowns on every brow,",
+        "Beautiful palms the conquerors show,",
+        "Beautiful robes the ransomed wear,",
+        "Beautiful all who enter there."
+      ]
+    }
+  ]
+}

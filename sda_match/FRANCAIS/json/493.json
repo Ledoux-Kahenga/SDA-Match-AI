@@ -1,0 +1,50 @@
+{
+  "number": "493",
+  "title": "Mon coeur te cherche...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon coeur te cherche au point du jour,",
+        "Ô Jésus, mon ami suprême!",
+        "Toi qui m\u0027as aimé, je t\u0027aime,",
+        "Et je vis de ton amour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Mon âme est attachée à toi,",
+        "Et tu fais ta demeure en moi,",
+        "Je sens ton coeur battre en mon coeur,",
+        "Et ta présence est mon bonheur."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour moi, sur la terre étranger",
+        "Ton amour vaut mieux que la vie.",
+        "Jésus, pour mon âme ravie,",
+        "N\u0027es-tu pas le bon berger?"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Devant ton merveilleux amour,",
+        "En t\u0027adorant mon âme heureuse",
+        "Triomphe et célèbre, joyeuse,",
+        "Tes bontés de chaque jour."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "number": "262",
+  "title": "Sweet, Sweet Spirit",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "£",
+        "There\u0027s a sweet, sweet spirit in this place,",
+        "And I know that it\u0027s the spirit of the Lord;"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Sweet Holy Spirit, Sweet Heavenly Dove,",
+        "Stay right here with us Filling us with Your love,",
+        "And for these blessings we lift our hearts in praise,",
+        "Without a doubt we\u0027ll know that we have been revived",
+        "When we shall leave this place."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "There are sweet expressions on each face",
+        "And I know they feel the presence of the Lord."
+      ]
+    }
+  ]
+}

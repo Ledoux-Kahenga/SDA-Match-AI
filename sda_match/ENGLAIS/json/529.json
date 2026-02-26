@@ -1,0 +1,50 @@
+{
+  "number": "529",
+  "title": "Under His Wings",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Under His wings I am safely abiding;",
+        "Though the night deepens and tempests are wild,",
+        "Still I can trust Him; I know He will keep me;",
+        "He has redeemed me, and I am His child."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Under His wings, under His wings,",
+        "Who from His love can sever?",
+        "Under His wings, my soul shall abide,",
+        "Safely abide forever."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Under His wings, what a refuge in sorrow!",
+        "How the heart yearningly turns to its rest!",
+        "Often when earth has no balm for my healing,",
+        "There I find comfort, and there I am blest."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Under His wings, O what precious enjoyment!",
+        "There will I hide till life\u0027s trials are over;",
+        "Sheltered, protected, no evil can harm me;",
+        "Resting in Jesus I\u0027m safe evermore."
+      ]
+    }
+  ]
+}

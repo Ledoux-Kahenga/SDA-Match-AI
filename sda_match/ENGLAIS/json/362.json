@@ -1,0 +1,54 @@
+{
+  "number": "362",
+  "title": "Lift High the Cross",
+  "verses": [
+    {
+      "order": 0,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Lift high the cross, the love of Christ proclaim,",
+        "Till all the world adore His sacred Name.",
+        "",
+        "Come, Christians, follow where our Captain trod,",
+        "Our King victorious, Christ, the Son of God."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Led on their way by this triumphant sign,",
+        "The hosts of God in conquering ranks combine."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "All newborn soldiers of the Crucified",
+        "Bear on their brows the seal of Him Who died."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O Lord, once lifted on the glorious tree,",
+        "As Thou hast promised, draw us all to Thee."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "So shall our song of triumph ever be:",
+        "Praise to the Crucified for victory!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "626",
+  "title": "In a Little While We\u0027re Going Home",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Let us sing a song that will cheer us by the way,",
+        "In a little while we\u0027re going home.",
+        "For the night will end in the everlasting day,",
+        "In a little while we\u0027re going home."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "In a little while, In a little while,",
+        "We shall cross the billow\u0027s foam;",
+        "We shall meet at last, When the stormy winds are past,",
+        "In a little while we\u0027re going home."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "We will do the work that our hands may find to do,",
+        "In a little while we\u0027re going home.",
+        "And the grace of God will our daily strength renew,",
+        "In a little while we\u0027re going home."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "We will smooth the path for some weary, wayworn feet,",
+        "In a little while we\u0027re going home.",
+        "And may loving hearts spread around an influence sweet!",
+        "In a little while we\u0027re going home."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "There\u0027s a rest beyond, there\u0027s relief from every care,",
+        "In a little while we\u0027re going home;",
+        "And no tears shall fall in that city bright and fair,",
+        "In a little while we\u0027re going home."
+      ]
+    }
+  ]
+}

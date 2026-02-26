@@ -1,0 +1,51 @@
+{
+  "number": "564",
+  "title": "Le Seigneur Jésus...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le Seigneur Jésus est mon frère,",
+        "Bonne maman me l\u0027a dit.",
+        "C\u0027est l\u0027ami que je préfère,",
+        "Lui qui toujours compatit.",
+        "Ô bonheur! Ô bonheur!",
+        "Jésus, tu fus l\u0027ami des enfants.",
+        "Ô bonheur! Ô bonheur!",
+        "Jésus, je le sais, tu me comprends."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Tout petit enfant sur la terre,",
+        "Le doux Jésus s\u0027amusait,",
+        "Mais il aimait bien sa mère",
+        "Et toujours obéissait.",
+        "Ô bonheur! Ô bonheur!",
+        "Jésus, tu me rends obéissant,",
+        "Ô bonheur! Ô bonheur!",
+        "Jésus, par ton Esprit tout-puissant."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Après l\u0027enfance, le Calvaire...",
+        "Jésus au ciel est monté.",
+        "Se chargeant de ma misère",
+        "Et m\u0027offrant l\u0027éternité.",
+        "Ô bonheur! Ô bonheur!",
+        "Jésus, tu versas ton sang pour moi.",
+        "Ô bonheur! Ô bonheur!",
+        "Jésus, je veux me donner à toi."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "number": "086",
+  "title": "Ah! Si ton sang...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Ah! Si ton sang, si ta mort, si ta vie,",
+        "Ne me disaient ta clémence infinie,",
+        "Où trouverais-je, au sein de ma misère,",
+        "Force et lumière?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Où trouverais-je une telle tendresse?",
+        "À quel ami confier ma tristesse?",
+        "C\u0027est en toi seul que j\u0027ai mon espérance,",
+        "Dans ma souffrance."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je te bénis de ta grâce éternelle,",
+        "Toi qui m\u0027élus, toi mon Sauveur fidèle",
+        "Qui veux conduire à la paix glorieuse",
+        "Mon âme heureuse."
+      ]
+    }
+  ]
+}

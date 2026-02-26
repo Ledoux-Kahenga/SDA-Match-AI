@@ -1,0 +1,52 @@
+{
+  "number": "300",
+  "title": "Vaillants soldats...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Vaillants soldats de Jésus-Christ,",
+        "D\u0027un coeur toujours joyeux, toujours contrit,",
+        "Par la vertu de son Esprit,",
+        "Marchons avec persévérance!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Par la foi, par la foi,",
+        "Sans trêve et sans effroi,",
+        "Par la foi, par la foi,",
+        "Nous suivrons notre Roi;",
+        "Bientôt, Seigneur, auprès de toi,",
+        "Nous chanterons la délivrance!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si nous rencontrons sur nos pas",
+        "Labeur, fatigue et périlleux combats,",
+        "Ne craignons rien ne cédons pas,",
+        "Ne perdons point notre assurance!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Et si, pour te gagner les coeurs,",
+        "Il faut passer par le sentier des pleurs,",
+        "Ton bras nous rend plus que vainqueurs",
+        "Et ton ciel est notre espérance."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "number": "105",
+  "title": "Sauveur divin",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sauveur divin, ton amour précieux",
+        "T\u0027a fait quitter le ciel,",
+        "Le bonheur éternel,",
+        "pour me rendre joyeux.",
+        "Choeur",
+        "Divin Sauveur,",
+        "Je te livre mon coeur,",
+        "Oh! prends ma vie,",
+        "Elle est à toi;",
+        "Jusqu\u0027à la mort,",
+        "Tu seras mon lieu fort,",
+        "Ta croix bénie",
+        "Soutient ma foi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Agneau parfait, tu te laissas meurtrir,",
+        "Ah! pourquoi, Dieu Sauveur,",
+        "Pour moi, pauvre pécheur,",
+        "Fallait-il tant souffrir?"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Suprême Ami, tu vainquis le tombeau,",
+        "Sur ton oeuvre d\u0027amour,",
+        "Au céleste séjour,",
+        "L\u0027Éternel mit son sceau."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Rédempteur, ne viendras-tu pas",
+        "Prendre bientôt à toi,",
+        "Au grand jour de ma foi,",
+        "Ton faible enfant si las?"
+      ]
+    }
+  ]
+}

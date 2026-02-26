@@ -1,0 +1,58 @@
+{
+  "number": "509",
+  "title": "Sois ma lumière",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sois ma lumière, ô Dieu, sois mon salut,",
+        "Et vers le but,",
+        "Conduis mes pas au sein de la nuit sombre!",
+        "J\u0027erre dans l\u0027ombre...",
+        "Je suis bien las, je suis bien triste et j\u0027ai peur,",
+        "Et du bercail je suis si loin, Seigneur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Pour me guider en mon obscur chemin,",
+        "Tends-moi la main!",
+        "Comme un enfant, à toi je m\u0027abandonne",
+        "Et je me donne.",
+        "Ma route, hélas! j\u0027ai voulu la choisir;",
+        "Mais aujourd\u0027hui, je ne veux qu\u0027obéir."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Je fus l\u0027objet de ton fidèle amour",
+        "Jusqu\u0027à ce jour :",
+        "Oh! prends encor pitié de ma pauvre âme",
+        "Qui te réclame",
+        "Dans le péril, dans mes heures d\u0027effroi.",
+        "Pour me garder, tiens-toi bien près de moi!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Bien près de moi, jusqu\u0027à l\u0027heure où la nuit",
+        "S\u0027efface et fuit!",
+        "Mais viens bientôt, mon coeur lassé t\u0027appelle,",
+        "Aube éternelle,",
+        "Et ce sera le ciel et ses splendeurs,",
+        "Les bras du Père et la fin de nos pleurs!"
+      ]
+    }
+  ]
+}

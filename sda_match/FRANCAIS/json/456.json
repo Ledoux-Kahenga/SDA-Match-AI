@@ -1,0 +1,51 @@
+{
+  "number": "456",
+  "title": "La route est glissante",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "La route est glissante",
+        "Où tu vas joyeux,",
+        "Et sombre est la pente,",
+        "Voilée à tes yeux.",
+        "Jésus t\u0027appelle...",
+        "Reviens à lui!",
+        "Son amour fidèle",
+        "T\u0027invite aujourd\u0027hui."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quel fardeau t\u0027oppresse,",
+        "Quel poids sur ton coeur!",
+        "Toi qui, dans l\u0027ivresse,",
+        "Cherches le bonheur!",
+        "Jésus soulage,",
+        "Jésus guérit.",
+        "Oh! quel doux message!",
+        "Viens à Jésus-christ."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Que de fleurs fanées,",
+        "De moments maudits,",
+        "Pendant tant d\u0027années",
+        "Près des faux amis!",
+        "Mais Jésus t\u0027aime",
+        "D\u0027un pur Amour.",
+        "Donne-lui toi-même",
+        "Ton coeur en ce jour!"
+      ]
+    }
+  ]
+}

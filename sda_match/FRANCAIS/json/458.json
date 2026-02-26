@@ -1,0 +1,57 @@
+{
+  "number": "458",
+  "title": "Père, ô bon Père",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Père, ô bon Père, écoute-moi :",
+        "J\u0027entends sonner une heure.",
+        "Je ne veux pas revir sans toi",
+        "Notre triste demeure.",
+        "Chez nous on veille en t\u0027attendant;",
+        "Maman pleure et s\u0027agite;",
+        "Petit frère est presque mourant;",
+        "Viens, oh! reviens bien vite.",
+        "Reviens! reviens! reviens!",
+        "Reviens, ô Père, auprès des tiens!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Père, ô bon Père, écoute-moi :",
+        "J\u0027entends sonner deux heures.",
+        "Maman se demande pourquoi",
+        "Loin d\u0027elle Tu demeures.",
+        "Bientôt il ne sera plus temps",
+        "Pour revoir petit frère.",
+        "Viens, ô bon père, je t\u0027attends.",
+        "Pitié pour notre mère!",
+        "Reviens! reviens! reviens!",
+        "Reviens, ô Père, auprès des tiens!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il est trois heures maintment :",
+        "La nuit est froide et sombre.",
+        "Tout est fini pour notre enfant,",
+        "Il dort là-bas dans l\u0027ombre.",
+        "Tu ne l\u0027as donc pas entendu?",
+        "Il appelait son Père.",
+        "Pourquoi ne t\u0027être pas rendu",
+        "À sa douce prière?",
+        "Reviens! reviens! reviens!",
+        "Reviens, ô Père, auprès des tiens!"
+      ]
+    }
+  ]
+}

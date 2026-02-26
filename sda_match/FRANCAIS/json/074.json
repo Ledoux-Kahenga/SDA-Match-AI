@@ -1,0 +1,45 @@
+{
+  "number": "074",
+  "title": "Sur cette terre",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Sur cette terre,",
+        "Ô divin Frère!",
+        "Jésus tu vins subir la mort.",
+        "De moi, coupable",
+        "Et misérable,",
+        "Tu voulus partager le sort."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ta croix bénie",
+        "Donne la vie,",
+        "C\u0027est pour sauver que tu souffris.",
+        "Ton sacrifice",
+        "Est ma justice;",
+        "Pour les pécheurs tu répondis."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ce saint mystère",
+        "Que je révère,",
+        "Oh! je ne pourrais le sonder.",
+        "Pour tout comprendre.",
+        "Il faut attendre;",
+        "Mais, Rédempteur! je puis t\u0027aimer."
+      ]
+    }
+  ]
+}

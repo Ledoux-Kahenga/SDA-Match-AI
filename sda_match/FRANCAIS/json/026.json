@@ -1,0 +1,50 @@
+{
+  "number": "026",
+  "title": "Gloire à toi, Dieu puissant!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à toi, Dieu puissant! gloire à toi, Dieu le Père,",
+        "Qui de tant de bienfaits sèmes notre carrière!",
+        "Ta grâce et ton amour se montrent en tous lieux;",
+        "Tu nous donnas ton Fils, tu nous ouvres les cieux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à toi, Jésus-Christ! ô Fils du Dieu suprême!",
+        "Homme-Dieu, qui pour nous voulus mourir toi-même!",
+        "Tu sortis du tombeau; tu règnes dans les cieux.",
+        "Ressuscités par toi, nous vivrons bienheureux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire au divin Esprit qui répand dans nos âmes",
+        "De l\u0027amour éternel les salutaires flammes!",
+        "Et qui produit en nous des fruits de sainteté,",
+        "De joie et de ferveur, de paix, de charité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire au Dieu trois fois saint! à l\u0027exemple des anges,",
+        "Venez, venez chrétiens! célébrons ses louanges.",
+        "Le Père nous aima, le Fils s\u0027est immolé,",
+        "L\u0027Esprit veut nous conduire en toute vérité."
+      ]
+    }
+  ]
+}

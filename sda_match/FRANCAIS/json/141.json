@@ -1,0 +1,42 @@
+{
+  "number": "141",
+  "title": "O Dieu de vérité",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "O Dieu de vérité, pour qui seul je soupire!",
+        "Unis mon coeir à toi par de forts et doux noeuds.",
+        "Je me lasse d\u0027ouïr, je me lasse de lire,",
+        "Mais non pas de te dire : (bis)",
+        "C\u0027est toi seul que je veux. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Parle seul à mon coeur, et qu\u0027aucune prudence,",
+        "Qu\u0027aucun autre docteur ne m\u0027explique tes lois;",
+        "Que toute créature, en ta sainte présence,",
+        "S\u0027impose le silence (bis)",
+        "Et laisse agir ta voix. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Tiens-toi près de mon âme, et dans ma solitude,",
+        "Viens remplir de ta paix le vide de mon coeur.",
+        "Dissipe mes ennuis et toute inquiétude,",
+        "Et que ma seule étude (bis)",
+        "Soit de t\u0027aimer, Seigneur! (bis)"
+      ]
+    }
+  ]
+}

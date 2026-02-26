@@ -1,0 +1,51 @@
+{
+  "number": "091",
+  "title": "Tout mon bonheur, Christ...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Tout mon bonheur, Christ me le donne.",
+        "Christ pour moi, pour moi!",
+        "Hors de Jésus je n\u0027ai personne.",
+        "Christ pour moi, pour moi!",
+        "Il est mon Roi, mon divin docteur.",
+        "Il est mon saint sacrificateur.",
+        "À son amour je m\u0027abandonne.",
+        "Christ pour moi, pour moi!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lui seul est la vie éternelle.",
+        "Christ pour moi, pour moi!",
+        "De Dieu la splendeur immortelle.",
+        "Christ pour moi, pour moi!",
+        "Il est le Fils du divin amour,",
+        "L\u0027héritier du glorieux séjour;",
+        "Il vint sauver l\u0027homme rebelle.",
+        "Christ pour moi, pour moi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Dans la santé la maladie,",
+        "Christ pour moi, pour moi!",
+        "Dans tous les moments de la vie,",
+        "Christ pour moi, pour moi!",
+        "Et lorsqu\u0027un jour il faudra partir,",
+        "Laisser la terre et son avenir,",
+        "Je ne craindrai point l\u0027agonie.",
+        "Christ pour moi, pour moi!"
+      ]
+    }
+  ]
+}

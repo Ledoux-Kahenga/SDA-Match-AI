@@ -1,0 +1,39 @@
+{
+  "number": "114",
+  "title": "Quel bonheur! Jésus vient!",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quel bonheur! Jésus vient! Sa voix se fait entendre;",
+        "Les ténèbres s\u0027en vont, voici le point du jour.",
+        "Qu\u0027il nous trouve veillant, les reins ceints pour l\u0027attendre,",
+        "Portant du fruit pour lui, heureux dans son amour!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Bientôt près de son trône, où notre âme ravie",
+        "Goûtera le repos du séjour glorieux,",
+        "Nos yeux contempleront le Prince de la vie,",
+        "Celui qui s\u0027abaissa pour nous ouvrir les cieux."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Alors éclatera l\u0027hymne de l\u0027allégresse;",
+        "Nos lèvres s\u0027ouvriront dans un parfait bonheur,",
+        "Et tous, à l\u0027unisson, répéteront sans cesse",
+        "Les gloires de l\u0027Agneau, du divin Rédempteur."
+      ]
+    }
+  ]
+}

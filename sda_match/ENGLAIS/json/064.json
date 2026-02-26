@@ -1,0 +1,32 @@
+{
+  "number": "064",
+  "title": "Lord, Dismiss Us With Thy Blessing",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, dismiss us with thy blessing;",
+        "fill our hearts with joy and peace;",
+        "let us each, thy love possessing,",
+        "triumph in redeeming grace.",
+        "O refresh us, O refresh us,",
+        "traveling through this wilderness."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Thanks we give and adoration",
+        "for thy gospel\u0027s joyful sound.",
+        "May the fruits of thy salvation",
+        "in our hearts and lives abound;",
+        "ever faithful, ever faithful",
+        "to the truth may we be found."
+      ]
+    }
+  ]
+}

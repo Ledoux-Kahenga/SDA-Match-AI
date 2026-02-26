@@ -1,0 +1,61 @@
+{
+  "number": "464",
+  "title": "Entends l\u0027écho de la voix",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entends l\u0027écho de la voix qui t\u0027appelle,",
+        "Avec Amour, avec Amour.",
+        "Le sombre orage en ton ciel s\u0027amoncelle :",
+        "Viens à Jésus dès ce jour."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Viens à Jésus,",
+        "Ne tarde plus;",
+        "Vois, la nuit tombe,",
+        "La nuit où le plus fort succombe."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Assez de pas déjà marquent ta vie,",
+        "Que tardes-tu, que tardes-tu?",
+        "Viens au repos où Jésus te convie,",
+        "Revêts-toi de sa vertu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Les bras du Christ s\u0027ouvrent pour toi, mon frère,",
+        "Viens à la croix, viens à la croix!",
+        "Mets à ses pies ton fardeau, ta  misère;",
+        "Sans douter, oh! viens et crois!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Réponds enfin à sa voix qui supplie :",
+        "Ouvre ton coeur, ouvre ton coeur!",
+        "Et s\u0027il devient ton trésor et ta vie,",
+        "Lève-toi, pars en vainqueur."
+      ]
+    }
+  ]
+}

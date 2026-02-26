@@ -1,0 +1,51 @@
+{
+  "number": "582",
+  "title": "Entrons à l\u0027école",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Entrons à l\u0027école,",
+        "Au jour du Seigneur,",
+        "Lisons sa Parole",
+        "De tout notre coeur.",
+        "Dès notre jeune âge",
+        "Marchons vers les cieux,",
+        "Car un enfant sage",
+        "Est toujours heureux."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Ouvrons le saint livre,",
+        "Prions le Sauveur,",
+        "Dont la mort délivre",
+        "Le pauvre pécheur.",
+        "Jésus, qui proclame",
+        "La paix par la foi,",
+        "Veut former notre âme",
+        "Par sa sainte loi."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Il a dit lui-même :",
+        "Venez, mes enfants.",
+        "Sa bonté suprême",
+        "Accueille nos chants.",
+        "Chantons sa victoire",
+        "Pendant ce saint jour;",
+        "Vhantons à la gloire",
+        "Du Dieu plein d\u0027amour."
+      ]
+    }
+  ]
+}

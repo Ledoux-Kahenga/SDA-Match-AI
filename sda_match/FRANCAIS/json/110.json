@@ -1,0 +1,61 @@
+{
+  "number": "110",
+  "title": "Levons-nous, frères",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Levons-nous, frères, levons-nous!",
+        "Car voici notre Maître.",
+        "Il est minuit, voici l\u0027Époux :",
+        "Jésus-Christ va paraître. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Avec les siens il vient régner",
+        "Et délivrer l\u0027Église;",
+        "Bientôt il va la couronner",
+        "De la gloire promise. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ne crains donc point, petit troupeau,",
+        "Toi que chérit le Père!",
+        "Que toujours la croix de l\u0027Agneau",
+        "Soit ta seule bannière. (bis)"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et si le monde est contre toi,",
+        "Ses mépris sont ta gloire;",
+        "L\u0027amour, l\u0027espérance et la foi",
+        "Te donnent la victoire. (bis)"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Gloire à Jésus-Christ, mon Sauveur,",
+        "Car en lui seul j\u0027espère!",
+        "Heureux celui qui dans son coeur",
+        "L\u0027adore et le révère! (bis)"
+      ]
+    }
+  ]
+}

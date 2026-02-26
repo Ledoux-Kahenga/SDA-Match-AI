@@ -1,0 +1,51 @@
+{
+  "number": "545",
+  "title": "Dans l\u0027ombre et le silence",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans l\u0027ombre et le silence",
+        "La cloche retentit;",
+        "Sa paisible cadence",
+        "Me dit : Voici la nuit!",
+        "Regagne ta demeure;",
+        "Le ciel a sonné l\u0027heure",
+        "Où succède aux travaux  (bis)",
+        "Un doux repos. (bis)"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "La cloche, voix céleste,",
+        "Nous vient parler de paix,",
+        "Et du Seigneur atteste",
+        "Les soins et les bienfaits!",
+        "Avec reconnaissance,",
+        "En toute confiance,",
+        "Laissons soucis, travaux, (bis)",
+        "Pour le repos. (bis)"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "La cloche à la prière",
+        "Invite les mortels :",
+        "Laissons un peu la terre",
+        "Pour les biens éternels!",
+        "Ici-bas tout s\u0027efface,",
+        "Oublions ce qui passe!",
+        "Après tous les travaux (bis)",
+        "Reste un repos. (bis)"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "number": "339",
+  "title": "Mon Sauveur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon Sauveur, mon divin Maître,",
+        "Pour toujours je suis à toi,",
+        "Tu possèdes tout mon être,",
+        "Purifie et blanchis-moi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Dans la parfaite lumière,",
+        "Fais-moi marcher avec toi;",
+        "Règne sur ma vie entière,",
+        "Pour toujours sois tout pour moi!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans l\u0027heureuse bergerie,",
+        "J\u0027apprends à me décharger",
+        "Des fardeaux de cette vie,",
+        "Sur ton coeur, ô bon Berger!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Jésus, Sauveur adorable,",
+        "Que j\u0027avance chaque jour",
+        "Sur le chemin véritable,",
+        "Dans la joie et dans l\u0027amour!"
+      ]
+    }
+  ]
+}

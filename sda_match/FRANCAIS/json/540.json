@@ -1,0 +1,51 @@
+{
+  "number": "540",
+  "title": "Lorsque Dieu nous appelle",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lorsque Dieu nous appelle",
+        "À travailler pour lui,",
+        "Soyons remplis de zèle,",
+        "Demain comme aujourd\u0027hui.",
+        "Grande est notre faiblesse",
+        "À semer le bon grain.",
+        "Mais Dieu, dans sa tendresse,",
+        "Dirige notre main."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Si sa force est la nôtre,",
+        "S\u0027il est notre recours,",
+        "Que nous faudrait-il d\u0027autre?",
+        "Prions, luttons toujours!",
+        "Notre victoire est sûre :",
+        "Livrons de saints combats!",
+        "Que la foi soit l\u0027armure",
+        "Qui protège nos pas."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Semons, car le jour baisse",
+        "Et la nuit va venir;",
+        "Semons, car la jeunesse",
+        "Renferme l\u0027avenir!",
+        "Ô notre Dieu. restaure",
+        "Nos forces, notre foi,",
+        "Et permets-nous encore",
+        "D\u0027être ouvriers pour toi!"
+      ]
+    }
+  ]
+}

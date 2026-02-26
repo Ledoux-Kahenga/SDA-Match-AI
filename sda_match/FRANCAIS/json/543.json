@@ -1,0 +1,72 @@
+{
+  "number": "543",
+  "title": "Amis, chantons ensemble",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Amis, chantons, chantons ensemble",
+        "Une heure joyeuse a sonné.",
+        "Ah !  qu\u0027un même élan nous rassemble,",
+        "Ce jour, c\u0027est Dieu qui l\u0027a donné."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Célébrons avec allégresse",
+        "Celui qui sauve les pécheurs.",
+        "Oh!  que sa charité nous presse :",
+        "En haut!  amis, en haut les coeurs!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Travaillant pour la même cause",
+        "N\u0027ayant qu\u0027un Maître dans les cieux,",
+        "Qu\u0027aucun de nous ne se repose",
+        "Avant d\u0027être victorieux."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Mais pour marcher à la bataille",
+        "Soyons les membres d\u0027un seul corps!",
+        "Qu\u0027on s\u0027aime, et joyeux qu\u0027on s\u0027en aille",
+        "En rangs serrés, humbles et forts."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Sainte victime du Calvaire,",
+        "Enflamme nos coeurs et nos voix!",
+        "Fais de nous ton vrai sanctuaire,",
+        "Tiens-nous tous au pied de ta croix!"
+      ]
+    },
+    {
+      "order": 5,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Aimons jusqu\u0027à l\u0027heure suprême,",
+        "Dans les larmes, dans les combats.",
+        "Aimons comme Jésus nous aime;",
+        "C\u0027est notre trésor ici-bas."
+      ]
+    }
+  ]
+}

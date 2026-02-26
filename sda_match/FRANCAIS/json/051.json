@@ -1,0 +1,61 @@
+{
+  "number": "051",
+  "title": "Hosanna! Béni soit...",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Hosanna! Béni soit ce Sauveur débonnaire",
+        "Qui vers nous, plein d\u0027amour, descend du sein du Père!",
+        "Béni soit le Seigneur qui vient des plus hauts cieux",
+        "Apporter aux humains un salut glorieux, un salut glorieux!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Hosanna! Béni soit ce Prince de la vie!",
+        "Que de joie, en son nom, notre âme soit ravie ;",
+        "Qu\u0027en des chants tout nouveaux elle éclate aujourd\u0027hui ;",
+        "Que tout enfant de Dieu trésaille devant lui, trésaille devant lui!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Hosanna! Béni soit cet ami charitable",
+        "Que le plus grand pécheur va trouver favorable!",
+        "Humble et sans apparat, sous notre humanité",
+        "Il a voilé l\u0027éclat de sa divinité, de sa divinité."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Hosanna! Béni soit Jésus notre justice!",
+        "Pour nous, pour nos péchés, il s\u0027offre en sacrifice.",
+        "Ce Seigneur tout-puissant, ce Roi de tous les rois",
+        "Pour nous, pauvres pécheurs, vient mourir sur la croix, vient mourir sur la croix."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Hosanna! Hosanna dans son heureuse Église!",
+        "Elle est en liberté; Jésus se l\u0027est acquise.",
+        "Ces transports sont permis: c\u0027est le chant de la foi,",
+        "Et tes enfants, Seigneur, l\u0027entonnent devant toi, l\u0027entonnent devant toi."
+      ]
+    }
+  ]
+}

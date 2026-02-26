@@ -1,0 +1,50 @@
+{
+  "number": "447",
+  "title": "Reverra-t-il cette terre chérie?",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Reverra-t-il cette terre chérie,",
+        "Le messager que nous voyons partir?",
+        "Ou devra-t-il, bien loin de sa patrie,",
+        "Cueillir là-bas les palmes du martyr?"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Il poursuivra sa pénible carrière",
+        "Sous l\u0027oeil de Dieu qui veille sur son sort :",
+        "Il a promis à la terre étrangère",
+        "Tout, sans réserve, et sa vie et sa mort."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Ô vous, amis du Maître qui l\u0027envoie,",
+        "Dites-lui donc un tendre et saint adieu,",
+        "Et donnez-lui rendez-vous avec joie",
+        "Au dernier jour, aux pieds de votre Dieu."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Garde, Seigneur, et bénis notre frère;",
+        "Dresse au combat ses bras faibles encor;",
+        "Entre ses mains que ton oeuvre prospère,",
+        "Et dans tes cieux qu\u0027il s\u0027amasse un trésor."
+      ]
+    }
+  ]
+}

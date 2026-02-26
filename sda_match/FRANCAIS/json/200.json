@@ -1,0 +1,51 @@
+{
+  "number": "200",
+  "title": "Dans le vaste champs du monde",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Dans le vaste champs du monde,",
+        "Où sont-ils les moissonneurs?",
+        "En tout lieu l\u0027ouvrage abonde,",
+        "Rares sont les travailleurs.",
+        "Et ceux qui sont à l\u0027ouvrage,",
+        "Défrichant péniblement,",
+        "Sentent faiblir leur courage,",
+        "Dans leur morne isolement."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Souffrant de la solitude,",
+        "D\u0027un infructueux labeur,",
+        "Une immense lassitude",
+        "Envahit parfois leur coeur.",
+        "Loin, bien loin est la patrie.",
+        "Que fait-on pour eux, là-bas?",
+        "Oh! qu\u0027ils sachent que l\u0027on prie.",
+        "Fortifie, ô Dieu, leurs bras!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, Seigneur, nous voulons être",
+        "Tous ouvriers avec toi,",
+        "Désireux, ô divin Maître,",
+        "De te voir acclamer Roi!",
+        "Nous voici pour ton service.",
+        "Viens mettre en nos coeurs à tous",
+        "Ton esprit de sacrifice.",
+        "Daigne disposer de nous."
+      ]
+    }
+  ]
+}

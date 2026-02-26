@@ -1,0 +1,50 @@
+{
+  "number": "039",
+  "title": "Lord, in the Morning",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, in the morning Thou shalt hear",
+        "My voice ascending high;",
+        "To Thee will I direct my prayer,",
+        "To Thee lift up mine eye-"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Up to the hills where Christ is gone",
+        "To plead for all His saints,",
+        "Presenting at His Father\u0027s throne",
+        "Our songs and our complaints."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "O may Thy Spirit guide my feet",
+        "In ways of righteousness;",
+        "Make every path of duty straight",
+        "And plain before my face."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "The men that love and fear Thy name",
+        "Shall see their hopes fulfilled;",
+        "The mighty God will compass them",
+        "With favor as a shield."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "number": "226",
+  "title": "Céleste voix, tu nous convies",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Céleste voix, tu nous convies",
+        "Au festin de la charité,",
+        "Tu remplis nos âmes ravies,",
+        "D\u0027une sainte félicité.",
+        "Nous venons, Seigneur, à la table",
+        "Où tu veux nourrir notre foi,",
+        "Pour goûter ta grâce ineffable",
+        "Et pour nous consacrer à toi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Approchez, âmes accablées,",
+        "Sous le fardeau de vos péchés;",
+        "Approchez, soyez consolées :",
+        "Voici les biens que vous cherchez.",
+        "Ne craignez point Jésus pardonne",
+        "Au coeur contrit et pénitent,",
+        "Et la gloire qui l\u0027environne",
+        "N\u0027empêche pas qu\u0027il soit clément."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Vous qu\u0027abandonne l\u0027espérance,",
+        "Vous qui marchez tristes et las,",
+        "Vous dont le deuil ou l\u0027indigence",
+        "Est la lourde part ici-bas,",
+        "Approchez : Jésus voit vos larmes;",
+        "Qu\u0027elles coulent plus doucement;",
+        "Le Dieu qui connaît vos alarmes",
+        "Se donne à vous en ce moment."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Chrétiens, célébrons la mémoire",
+        "D\u0027un bienfaiteur si généreux,",
+        "Jusqu\u0027au jour où, brillant de gloire,",
+        "Il viendra nous ouvrir les cieux.",
+        "Là nous chanterons les louanges",
+        "Devant le trône du Dieu fort,",
+        "O Roi des hommes et des anges,",
+        "Qui nous as sauvés par ta mort!"
+      ]
+    }
+  ]
+}

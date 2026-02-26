@@ -1,0 +1,81 @@
+{
+  "number": "250",
+  "title": "Possèdes-tu, pauvre pécheur",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Possèdes-tu, pauvre pécheur,",
+        "La vive et joyeuse espérance?",
+        "As-tu trouvé, plein dassurance,",
+        "Un appui ferme pour ton coeur?",
+        "Pour moi, jai mon Sauveur,",
+        "Mon Sauveur. mon Sauveur",
+        "Pour moi, jai mon Sauveur;",
+        "En lui jai mis ma confiance."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Quand ton esprit est abattu,",
+        "Quand ta vaine gaité senvole,",
+        "Quelle voix alors te console?",
+        "Et pour ami qui donc as-tu?",
+        "Pour moi, jai mon Sauveur,",
+        "Mon Sauveur. mon Sauveur",
+        "Pour moi, jai mon Sauveur;",
+        "Oh! quelle est douce sa Parole."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "De ton présent, de ton passé",
+        "Quand tu sens la triste folie,",
+        "Quand tu prends en dégoût la vie,",
+        "Qui soutient ton coeur oppressé?",
+        "Pour moi, jai mon Sauveur,",
+        "Mon Sauveur. mon Sauveur",
+        "Pour moi, jai mon Sauveur;",
+        "Sa grâce au repos me convie."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Et quand la nuit de lavenir",
+        "Sur toi déjà jette son voile,",
+        "Quand lhorizon pour toi se voile,",
+        "Doù le jour te peut-il venir?",
+        "Pour moi, jai mon Sauveur,",
+        "Mon Sauveur. mon Sauveur",
+        "Pour moi, jai mon Sauveur,",
+        "Du matin la brillante étoile!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! si tu voulais dans les bras",
+        "De Jésus aussi prendre place!",
+        "Si tu voulais saisir sa grâce!",
+        "Viens à lui, frère, et tu vivras!",
+        "Pour moi, jai mon Sauveur,",
+        "Mon Sauveur. mon Sauveur",
+        "Oh! gloire à mon Sauveur!",
+        "Heureux qui contemple sa face!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "number": "171",
+  "title": "Quel bonheur, quand faisant trève",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Quel bonheur, quand faisant trève",
+        "Un moment à nos labeurs,",
+        "L\u0027aube du saint jour se lève",
+        "Dans le ciel et dans nos coeurs.",
+        "Dès le matin plus légère,",
+        "L\u0027âme s\u0027élève au Seigneur",
+        "Sur l\u0027aile de la prière.",
+        "Quel bonheur! Quel bonheur!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027été, la nature en fête",
+        "Élève ensuite sa voix,",
+        "On l\u0027entend, où qu\u0027on s\u0027arrête,",
+        "Dans les champs et dans les bois.",
+        "L\u0027oiseau, la fleur, le brin d\u0027herbe",
+        "Chante aussi bien son Auteur",
+        "Que la montagne superbe.",
+        "Quel bonheur! Quel bonheur!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "L\u0027hiver, voici la demeure",
+        "Du pauvre et de l\u0027orphelin,",
+        "Où l\u0027on a froid, où l\u0027on pleure :",
+        "Oh! Prenons-en le chemin.",
+        "À soulager la souffrance,",
+        "À faire en leur triste coeur",
+        "Luire un rayon d\u0027espérance,",
+        "Quel bonheur! Quel bonheur!"
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "Le soir, quand la lampe brille,",
+        "On lit ou l\u0027on cause un peu,",
+        "Puis le père de famille",
+        "Ouvre le livre de Dieu;",
+        "Et, sous la garde invisible",
+        "De son ange protecteur,",
+        "Le foyer s\u0027endort paisible.",
+        "Quel bonheur! Quel bonheur!"
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, quel bonheur dans la vie,",
+        "Dans ses travaux, ses combats,",
+        "Que cette halte bénie,",
+        "Reflet du ciel ici-bas.",
+        "En attendant, au ciel même,",
+        "Dans la gloire du Seigneur,",
+        "Le jour du repos suprême.",
+        "Quel bonheur! Quel bonheur!"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "number": "184",
+  "title": "Jesus Paid It All",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "I hear the Savior say,",
+        "\"Thy strength indeed is small;",
+        "Child of weakness, watch and pray,",
+        "Find in Me thine all in all.\""
+      ]
+    },
+    {
+      "order": 1,
+      "number": "Refrain",
+      "isChorus": true,
+      "stanzas": [
+        "Jesus paid it all,",
+        "All to Him I owe;",
+        "Sin had left a crimson stain,",
+        "He washed it white as snow."
+      ]
+    },
+    {
+      "order": 2,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Lord, now indeed I find",
+        "Thy power and Thine alone,",
+        "Can change the leper\u0027s spots",
+        "And melt the heart of stone."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Since nothing good have I",
+        "Whereby Thy grace to claim,",
+        "I\u0027ll wash my garments white",
+        "In the blood of Calv\u0027ry\u0027s Lamb."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "And when before the throne",
+        "I stand in Him complete,",
+        "I\u0027ll lay my trophies down",
+        "All down at Jesus\u0027 feet."
+      ]
+    }
+  ]
+}

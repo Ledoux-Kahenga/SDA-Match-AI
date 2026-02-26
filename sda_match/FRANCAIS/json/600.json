@@ -1,0 +1,48 @@
+{
+  "number": "600",
+  "title": "Le ciel pâlit à l\u0027orient",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Le ciel pâlit à l\u0027orient",
+        "Qu\u0027embaume au loin la myrrhe.",
+        "Tu dors tranquille et souriant,",
+        "À l\u0027heure où l\u0027ombre expire.",
+        "Va! prends nos coeurs, ô doux Jésus",
+        "Nos coeurs joyeux, nos coeurs décus,",
+        "Prends-Ies pour un sourire!"
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Dans l\u0027humble crèche, pauvrement,",
+        "Sans gloire tu reposes,",
+        "Et nous baisons pieusement",
+        "Tes pieds mignons et roses,",
+        "Nous adorons, ô Roi clément,",
+        "Ton oeil d\u0027azur, ton front charmant,",
+        "Et tes paupières closes!"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Oh! dors malgré le jour qui luit,",
+        "Baigné d\u0027un flot d\u0027aurore.",
+        "Tes yeux verraient, perçant la nuit,",
+        "La Croix que l\u0027aube dore.",
+        "Sommeille en paix, Agneau tremblant,",
+        "Agneau très pur, Agneau très blanc,",
+        "Longtemps, longtemps encore!"
+      ]
+    }
+  ]
+}

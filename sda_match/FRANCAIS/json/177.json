@@ -1,0 +1,83 @@
+{
+  "number": "177",
+  "title": "Mon âme en silence",
+  "verses": [
+    {
+      "order": 0,
+      "number": "1",
+      "isChorus": false,
+      "stanzas": [
+        "Mon âme en silence",
+        "Se tient devant toi.",
+        "Oh! Rends ta présence",
+        "Sensible à ma foi."
+      ]
+    },
+    {
+      "order": 1,
+      "number": "2",
+      "isChorus": false,
+      "stanzas": [
+        "Je ne veux connaître",
+        "Aucune autre voix.",
+        "Que la tienne, ô Maître,",
+        "Toi seul, parle-moi"
+      ]
+    },
+    {
+      "order": 2,
+      "number": "3",
+      "isChorus": false,
+      "stanzas": [
+        "Parole bénie",
+        "De mon Rédempteur,",
+        "Parole de vie,",
+        "Pénètre en mon coeur."
+      ]
+    },
+    {
+      "order": 3,
+      "number": "4",
+      "isChorus": false,
+      "stanzas": [
+        "C\u0027est toi la lumière",
+        "Qui brille en la nuit,",
+        "L\u0027eau qui désaltère,",
+        "Le pain qui nourrit."
+      ]
+    },
+    {
+      "order": 4,
+      "number": "5",
+      "isChorus": false,
+      "stanzas": [
+        "Seigneur, je t\u0027écoute,",
+        "Seigneur, parle-moi!",
+        "Sans crainte, ni doute,",
+        "Je m\u0027attends à toi."
+      ]
+    },
+    {
+      "order": 5,
+      "number": "6",
+      "isChorus": false,
+      "stanzas": [
+        "Oui, daigne m\u0027instruire",
+        "Et dis tout, Seigneur,",
+        "Ce que je dois dire",
+        "À ton serviteur."
+      ]
+    },
+    {
+      "order": 6,
+      "number": "7",
+      "isChorus": false,
+      "stanzas": [
+        "Qu\u0027en moi, ta voix fasse",
+        "Abonder toujours",
+        "Les fruits de la grâce,",
+        "Les fruits de l\u0027amour."
+      ]
+    }
+  ]
+}
